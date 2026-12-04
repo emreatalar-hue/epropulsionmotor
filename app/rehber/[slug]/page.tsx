@@ -7,8 +7,9 @@ import { BASE_OG, OG_IMAGE, ORG_ID, breadcrumbLd, ld } from '@/lib/seo';
 
 export const revalidate = 3600;
 // Sunucuda (Node.js / Docker) gelecek tarihli yazılar tarihi gelince istek anında üretilir.
-// Statik dışa aktarımda yalnızca derleme anında yayında olanlar üretilir; yenileri için yeniden derleyin.
-export const dynamicParams = process.env.STATIC_EXPORT !== '1';
+// Next.js bu ayarın sabit olmasını ister. Statik dışa aktarım (STATIC_EXPORT=1) yapacaksanız bunu false yapın;
+// o kurulumda yalnızca derleme anında yayında olan yazılar üretilir, yenileri için yeniden derleyin.
+export const dynamicParams = true;
 
 type Params = { params: Promise<{ slug: string }> };
 

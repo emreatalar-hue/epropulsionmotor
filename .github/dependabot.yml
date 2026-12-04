@@ -8,6 +8,10 @@ updates:
     open-pull-requests-limit: 5
     allow:
       - dependency-type: development
+    # ana sürüm atlamaları (TypeScript 7, ESLint 10, @types/node 26 …) otomatik önerilmez
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }

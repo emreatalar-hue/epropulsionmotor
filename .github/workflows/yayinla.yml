@@ -24,10 +24,11 @@ jobs:
       # bilinen kritik güvenlik açığı varsa yayın durur
       - run: npm audit --omit=dev --audit-level=critical
       - run: node scripts/validate-content.mjs
+      # önce gerçek Next.js derlemesi (Easypanel'deki Dockerfile ile aynı komut)
+      - run: npm run build
       - name: Test araçları
         run: npm i --no-save --no-audit --no-fund esbuild playwright && npx playwright install --with-deps chromium
       - run: npm test
-      - run: npm run build
       - name: Canlı sunucu denemesi (next start)
         run: |
           NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
