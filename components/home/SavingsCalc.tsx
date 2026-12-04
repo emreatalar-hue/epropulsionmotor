@@ -1,5 +1,10 @@
 'use client';
 import { useMemo, useState, type ChangeEvent } from 'react';
+import FUEL from '@/data/fuel.json';
+
+const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+const fuelDate = (() => { const [y, m, d] = FUEL.checked.split('-').map(Number); return `${d} ${AYLAR[m - 1]} ${y}`; })();
+const fuelTL = String(FUEL.price).replace('.', ',');
 
 /** [etiket, benzinli L/saat, elektrikli ort. kW, yıllık bakım TL] */
 export type Preset = [string, number, number, number];
@@ -27,7 +32,7 @@ export default function SavingsCalc({ presets }: { presets: Preset[] }) {
   const [pi, setPi] = useState(1);
   const [hrs, setHrs] = useState(100);
   const [lph, setLph] = useState(presets[1][1]);
-  const [fuel, setFuel] = useState(73);
+  const [fuel, setFuel] = useState(FUEL.price);
   const [kw, setKw] = useState(presets[1][2]);
   const [elec, setElec] = useState(3.5);
   const [srv, setSrv] = useState(presets[1][3]);
@@ -54,7 +59,7 @@ export default function SavingsCalc({ presets }: { presets: Preset[] }) {
       <div className="wrap">
         <h2>Benzinliye göre ne kadar tasarruf edersin?</h2>
         <p className="lead">
-          Bir karşılaştırma seç ya da kendi değerlerini gir. Benzin fiyatı Aralık 2026 pompa fiyatına göre yaklaşık 73 TL/litre kabul edildi; tüm değerleri değiştirebilirsin.
+          Bir karşılaştırma seç ya da kendi değerlerini gir. Benzin fiyatı {fuelDate} pompa fiyatına göre yaklaşık {fuelTL} TL/litre kabul edildi; tüm değerleri değiştirebilirsin.
         </p>
         <div className="presets" role="group" aria-label="Hazır karşılaştırmalar">
           {presets.map((p, i) => (

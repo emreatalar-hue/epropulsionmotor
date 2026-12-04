@@ -144,9 +144,11 @@ for (const l of internalLinks) {
   await page.click('#tasarruf .presets button:has-text("Navy 6.0 Evo")');
   check((await page.inputValue('#lph')) === '3.5' && (await page.inputValue('#kw')) === '4', 'tasarruf hazır karşılaştırma değerleri');
   const save1 = await page.textContent('#save');
-  // 100 sa × 3,5 L × 73 TL + 8000 = 33.550; elektrik 100 × 4 × 1,1 × 3,5 = 1.540 → 32.010
-  check(save1 === '32.010 TL', `tasarruf hesabı doğru (bulunan ${save1})`);
-  await page.fill('#diff', '64020');
+  // 100 sa × 3,5 L × benzin + 8000; elektrik 100 × 4 × 1,1 × 3,5 = 1.540 (benzin fiyatı data/fuel.json'dan)
+  const FUEL = JSON.parse(readFileSync(join(ROOT, 'data/fuel.json'), 'utf8'));
+  const expSave = Math.round(100 * 3.5 * FUEL.price + 8000 - 1540);
+  check(save1 === `${expSave.toLocaleString('tr-TR')} TL`, `tasarruf hesabı doğru (bulunan ${save1})`);
+  await page.fill('#diff', String(expSave * 2));
   check((await page.textContent('#payback')) === '2 yıl', 'geri ödeme süresi');
   await page.fill('#hrs', '200');
   check((await page.textContent('#save')) !== save1, 'saat değişince hesap güncellenir');

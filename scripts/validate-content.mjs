@@ -77,5 +77,11 @@ for (const x of ig) {
   for (const s of x.products || []) if (!bySlug[s]) bad(`instagram ${x.id}: ürün ${s}`);
 }
 
+// benzin fiyatı (tasarruf hesabı)
+const fuel = J('data/fuel.json');
+if (!(typeof fuel.price === 'number' && fuel.price >= 20 && fuel.price <= 300)) bad('fuel.json: price 20–300 TL arası sayı olmalı');
+if (!iso(fuel.checked) || fuel.checked > today) bad('fuel.json: checked tarihi');
+if (!/^https:\/\//.test(fuel.source || '')) bad('fuel.json: kaynak adresi');
+
 if (errs.length) { console.error('✗ ' + errs.join('\n✗ ')); process.exit(1); }
 console.log(`İçerik denetimi geçti: ${products.length} ürün, ${blog.length} yazı, ${reviews.length} yorum, ${ig.length} Instagram paylaşımı`);

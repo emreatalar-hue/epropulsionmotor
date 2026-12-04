@@ -43,6 +43,13 @@ Commit mesajları Türkçe ve kısa olur (ör. `rehber: Spirit 2 ile göl gezisi
 
 Fotoğraflar yalnızca epropulsion.com (üretici) ve Erke Marine'in kendi materyallerinden alınır; başka bayi sitelerinin fotoğrafları kullanılmaz (telif).
 
+## 3. Benzin fiyatı (2 haftada bir)
+
+- Tasarruf hesaplayıcısının varsayılan benzin fiyatı `data/fuel.json` dosyasındadır: `price` (TL/litre), `checked` (kontrol tarihi), `basis`, `source`.
+- Güncel kurşunsuz benzin (95 oktan) pompa fiyatını güvenilir bir kaynaktan bul (akaryakıt dağıtım şirketlerinin resmi fiyat sayfaları ya da EPDK/haber kaynakları). İstanbul ve İzmir fiyatlarının ortalamasını al, tam sayıya yuvarla.
+- Fiyat değişmişse `price`, `checked` ve `source`'u güncelle; değişmemişse yalnızca `checked`'i güncelle. Fiyatı bulamıyorsan dosyaya dokunma.
+- Rehber yazılarındaki örnek hesaplar yazıldıkları tarihin fiyatıyla kalır; onları değiştirme.
+
 ## Görev raporu
 
 Her çalışmanın sonunda kısa bir özet yazılır: ne eklendi (başlık, ürün, kaynak adresleri), neyin atlandığı ve nedeni. Hiçbir şey bulunamadıysa bu da belirtilir ve commit yapılmaz.
