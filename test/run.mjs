@@ -280,6 +280,9 @@ for (const l of internalLinks) {
   const html = (await page.content()).toLowerCase();
   check(!html.includes('torqeedo') && !/daha iyi|üstün/.test(await page.textContent('#karsilastirma')), 'karşılaştırmada rakip adı ve üstünlük sıfatı yok');
   await page.close();
+  const { page: p3 } = await openPage('/urun/elite');
+  check(((await p3.textContent('#karsilastirma')) || '').includes('Rakibi yok') && !(await p3.$('#karsilastirma table')), 'eLite: rakibi yok notu');
+  await p3.close();
   const { page: p2 } = await openPage('/urun/vaquita');
   check(!(await p2.$('#karsilastirma')), 'eşdeğeri olmayan üründe karşılaştırma yok');
   await p2.close();

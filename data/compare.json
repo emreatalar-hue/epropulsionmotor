@@ -4,28 +4,9 @@
   "note": "Rakip verileri üreticinin resmi broşür ve kılavuzlarından (Kasım 2025 broşürleri, 2026 kılavuzları). Kaynak adresleri iç kayıt içindir; sitede rakip adı gösterilmez. Değerler değişirse tabloyu güncelleyin."
  },
  "elite": {
-  "cls": "700 W sınıfı",
-  "rows": [
-   {
-    "label": "Nominal güç",
-    "ep": "500 W (Sport: 750 W, 1 dk)",
-    "comp": "700 W giriş gücü",
-    "src": "https://www.torqeedo.com/us/en-us/products/outboards/travel/travel-xs-s/1169-00.html"
-   },
-   {
-    "label": "Batarya",
-    "ep": "378 Wh, motora entegre",
-    "comp": "648 Wh, ayrı (harici) batarya",
-    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
-   },
-   {
-    "label": "Toplam ağırlık (batarya dahil)",
-    "ep": "7,9 kg",
-    "comp": "18,3 kg (motor 11,6 kg + batarya 6,7 kg)",
-    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
-   }
-  ],
-  "note": "Rakip modelin gücü daha yüksektir ve bataryası ayrıdır; ağırlık farkının bir kısmı bundan kaynaklanır."
+  "cls": "~0,5 HP sınıfı",
+  "rows": [],
+  "none": "eLite yaklaşık 0,5 HP sınıfında bir motordur; bu güç sınıfında doğrudan bir rakip model bulunmadığı için karşılaştırma yapılmamıştır."
  },
  "spirit-1-plus": {
   "cls": "1 kW sınıfı",

@@ -2,7 +2,7 @@ import raw from '@/data/compare.json';
 import { trDate } from '@/lib/blog';
 
 interface Row { label: string; ep: string; comp: string; src: string }
-interface Entry { cls: string; rows: Row[]; note: string }
+interface Entry { cls: string; rows: Row[]; note?: string; none?: string }
 const DATA = raw as unknown as Record<string, Entry> & { _meta: { checked: string } };
 
 /**
@@ -11,7 +11,18 @@ const DATA = raw as unknown as Record<string, Entry> & { _meta: { checked: strin
  */
 export default function Compare({ slug, name }: { slug: string; name: string }) {
   const e = slug === '_meta' ? undefined : DATA[slug];
-  if (!e || !e.rows?.length) return null;
+  if (!e) return null;
+  if (e.none) {
+    return (
+      <section className="band" id="karsilastirma">
+        <div className="wrap">
+          <h2>{name}: rakip karşılaştırması</h2>
+          <p className="lead">Rakibi yok. {e.none}</p>
+        </div>
+      </section>
+    );
+  }
+  if (!e.rows?.length) return null;
   return (
     <section className="band" id="karsilastirma">
       <div className="wrap">
