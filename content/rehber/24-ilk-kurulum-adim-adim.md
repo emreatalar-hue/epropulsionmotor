@@ -1,7 +1,7 @@
 ---
 title: "Elektrikli dıştan takma motorun ilk kurulumu: adım adım"
 slug: ilk-kurulum-adim-adim
-date: 2026-07-22
+date: 2027-01-08
 cat: Bakım ve kullanım
 excerpt: Motor kutudan çıktı. Tekneye takmadan önce şarj, montaj yüksekliği, trim ve ilk deneme için izlemeniz gereken sıra.
 products: spirit-1-plus, spirit-2, elite

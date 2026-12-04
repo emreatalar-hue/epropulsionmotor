@@ -1,7 +1,7 @@
 ---
 title: "Hidrojenerasyon nedir? Yelkenle seyrederken bataryayı şarj etmek"
 slug: hidrojenerasyon-nedir
-date: 2026-09-15
+date: 2026-12-26
 cat: Batarya ve menzil
 excerpt: Bazı ePropulsion motorları yelkenle seyrederken pervanenin suyla dönmesinden elektrik üretebilir. Nasıl çalıştığını, ne kadar enerji ürettiğini ve hangi modellerde bulunduğunu anlatıyoruz.
 products: spirit-2, spirit-1-evo, navy-3, navy-6-evo

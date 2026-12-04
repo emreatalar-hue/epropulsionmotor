@@ -1,7 +1,7 @@
 ---
 title: "Elektrikli motoru taşıma ve depolama: arabaya, bota, eve"
 slug: motor-tasima-ve-depolama
-date: 2026-11-13
+date: 2027-01-15
 cat: Bakım ve kullanım
 excerpt: Taşınabilir motorların en büyük avantajı kolay taşınmalarıdır. Arabada, yatta ve evde güvenle taşımak ve saklamak için pratik öneriler.
 products: spirit-tasima-cantasi, spirit-1-plus, elite

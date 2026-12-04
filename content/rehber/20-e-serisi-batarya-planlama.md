@@ -1,7 +1,7 @@
 ---
 title: "Navy için batarya planlama: kaç Wh'e ihtiyacınız var?"
 slug: e-serisi-batarya-planlama
-date: 2026-10-03
+date: 2026-12-29
 cat: Batarya ve menzil
 excerpt: Navy serisi harici 48 V bataryayla çalışır. Günlük kullanım sürenize ve seyir gücünüze göre batarya kapasitesini nasıl hesaplayacağınızı örneklerle anlatıyoruz.
 products: navy-3, navy-6-evo, navy-batarya

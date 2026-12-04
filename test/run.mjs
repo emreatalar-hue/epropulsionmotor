@@ -253,6 +253,22 @@ for (const l of internalLinks) {
         return out;
       });
       check(bad.length === 0, `${route} ${w}px: tüm görseller, ikonlar yüklü, taşma yok ${bad.slice(0, 3).join(', ')}`);
+      if (w === 360) {
+        // sunucudaki yazı tipleri daha geniş olabilir: geniş bir yazı tipiyle de taşma ve kutudan taşan uzun metin aranır
+        await page.addStyleTag({ content: '*{font-family:"DejaVu Sans",sans-serif!important}' });
+        await page.waitForTimeout(50);
+        const wide = await page.evaluate(() => {
+          const out = [];
+          if (document.documentElement.scrollWidth > window.innerWidth) out.push('sayfa ' + document.documentElement.scrollWidth);
+          for (const e of document.querySelectorAll('main div, main p, main li, main dd, main td, footer div, footer p')) {
+            const st = getComputedStyle(e);
+            if (st.overflowX !== 'visible' || !e.offsetParent || e.closest('.scroll,.gthumbs,.yrs')) continue;
+            if (e.scrollWidth > e.clientWidth + 2 && e.clientWidth > 0) out.push((e.className || e.tagName) + ': ' + (e.textContent || '').trim().slice(0, 40));
+          }
+          return out;
+        });
+        check(wide.length === 0, `${route} 360px geniş yazı tipi: taşma yok ${wide.slice(0, 3).join(' | ')}`);
+      }
       await page.close();
     }
   }

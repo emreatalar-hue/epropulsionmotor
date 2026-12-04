@@ -1,7 +1,7 @@
 ---
 title: "Elektrikli motorun bakım maliyeti neden bu kadar düşük?"
 slug: elektrikli-motorda-bakim-maliyeti
-date: 2026-03-31
+date: 2027-01-20
 cat: Maliyet ve çevre
 excerpt: Yağ, buji, filtre, karbüratör, kışlık bakım. Benzinli motorun yıllık bakım kalemlerini elektrikli motorla yan yana koyduk.
 products: spirit-1-plus, navy-6-evo, x20

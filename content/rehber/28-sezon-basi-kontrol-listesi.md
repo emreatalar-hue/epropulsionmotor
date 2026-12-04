@@ -1,7 +1,7 @@
 ---
 title: "Sezon başı kontrol listesi: elektrikli motorunuzu denize hazırlayın"
 slug: sezon-basi-kontrol-listesi
-date: 2026-03-17
+date: 2027-01-18
 cat: Bakım ve kullanım
 excerpt: Kış boyunca bekleyen motorunuzu ilk seyirden önce kontrol etmek on beş dakikanızı alır. Batarya, pervane, anot, kablolar ve güvenlik için kontrol listesi.
 products: spirit-1-plus, spirit-2, navy-3

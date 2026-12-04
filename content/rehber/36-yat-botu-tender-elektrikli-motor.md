@@ -1,7 +1,7 @@
 ---
 title: "Yat botu (tender) için elektrikli motor: neden bu kadar popüler?"
 slug: yat-botu-tender-elektrikli-motor
-date: 2026-06-03
+date: 2027-02-07
 cat: Seyir ve rota
 excerpt: Yat ile kıyı arasında günde birkaç kez gidip gelen bir bot için elektrikli motor neredeyse ideal. Yatta yakıt taşımamak, kolay şarj ve sessizlik.
 products: spirit-1-plus, spirit-2, spirit-sarj-12v

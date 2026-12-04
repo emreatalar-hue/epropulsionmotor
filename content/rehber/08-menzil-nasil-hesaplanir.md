@@ -1,7 +1,7 @@
 ---
 title: "Elektrikli tekne motorunda menzil nasıl hesaplanır? Wh, hız ve süre"
 slug: menzil-nasil-hesaplanir
-date: 2026-02-23
+date: 2026-12-04
 cat: Batarya ve menzil
 excerpt: Bataryanın Wh değerini bilmek, kaç saat ve kaç kilometre gidebileceğinizi kabaca hesaplamaya yeter. Basit formülü ve gerçek hayattaki sapmaları anlatıyoruz.
 products: spirit-1-plus, spirit-2, navy-3

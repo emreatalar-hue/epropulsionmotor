@@ -1,7 +1,7 @@
 ---
 title: "SUP ve kanoya motor: Vaquita ve eLite karşılaştırması"
 slug: sup-icin-motor
-date: 2026-10-11
+date: 2027-02-22
 cat: Seyir ve rota
 excerpt: Kürek sörfü (SUP) ve kano için iki farklı yaklaşım. Tahtanın altına takılan Vaquita ile kıç tarafa takılan eLite arasındaki farklar.
 products: vaquita, elite, vaquita-batarya
@@ -13,7 +13,7 @@ SUP ve kano kullanıcıları için motor fikri ilk anda tuhaf gelebilir; sonuçt
 [Vaquita](/urun/vaquita), SUP, kano ve kayakların altındaki fin (salma) yuvasına takılan 300 W'lık kompakt bir motordur. Kablosuz uzaktan kumandayla kontrol edilir.
 
 - **Güç:** 300 W
-- **Azami hız:** 9 km/s (5 knot)
+- **Azami hız:** yaklaşık 9–11 km/s (üretici en fazla 11 km/s belirtir)
 - **Tam hızda süre:** yaklaşık 70 dakika
 - **Yarım hızda süre:** yaklaşık 5 saat
 - **Kumanda:** Kablosuz, 8 hız kademesi

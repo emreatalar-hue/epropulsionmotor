@@ -1,7 +1,7 @@
 ---
 title: "Tuzlu suda kullanım sonrası 5 dakikalık bakım rutini"
 slug: tuzlu-su-sonrasi-bakim
-date: 2026-08-15
+date: 2026-12-31
 cat: Bakım ve kullanım
 excerpt: Elektrikli motorlar az bakım ister ama deniz suyu her metal parçanın düşmanıdır. Her kullanım sonrası yapmanız gereken basit adımlar.
 products: spirit-1-plus, spirit-2, navy-3

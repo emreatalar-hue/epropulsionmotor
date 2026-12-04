@@ -1,7 +1,7 @@
 ---
 title: "Güneş paneliyle teknede şarj: ne kadar gerçekçi?"
 slug: gunes-paneli-ile-teknede-sarj
-date: 2026-05-06
+date: 2026-12-19
 cat: Batarya ve menzil
 excerpt: Türkiye'nin güneşli kıyılarında teknede güneş paneliyle şarj cazip bir fikir. Panel gücü, şarj süresi ve beklentiler hakkında gerçekçi bir bakış.
 products: elite, spirit-1-plus, navy-batarya

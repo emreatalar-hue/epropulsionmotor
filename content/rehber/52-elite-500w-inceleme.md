@@ -1,7 +1,7 @@
 ---
 title: "eLite 500 W yakından: en hafif ePropulsion'ın artıları ve sınırları"
 slug: elite-500w-inceleme
-date: 2026-08-20
+date: 2027-03-19
 cat: Seçim rehberi
 excerpt: Dahili bataryası, 6,7 kg ağırlığı ve ayarlanabilir şaftıyla eLite, küçük teknelerin pratik motoru. Teknik özelliklerini ve kimlere uygun olduğunu inceledik.
 products: elite

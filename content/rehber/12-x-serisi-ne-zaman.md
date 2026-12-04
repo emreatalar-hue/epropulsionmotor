@@ -1,7 +1,7 @@
 ---
 title: "X-Serisi'ne ne zaman geçmeli? X12, X20 ve X40'ı tanıyalım"
 slug: x-serisi-ne-zaman
-date: 2026-04-08
+date: 2026-12-09
 cat: Seçim rehberi
 excerpt: 12 kW'tan 40 kW'a uzanan X-Serisi, gezi tekneleri ve ticari kullanım için tasarlanmış 96 V'luk akıllı sistemlerdir. Hangi teknede hangi model mantıklı?
 products: x12, x20, x40

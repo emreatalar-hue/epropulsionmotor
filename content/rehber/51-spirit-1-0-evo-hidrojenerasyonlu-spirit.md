@@ -1,7 +1,7 @@
 ---
 title: "Spirit 1.0 Evo: hidrojenerasyonlu ve uzaktan kumandalı Spirit"
 slug: spirit-1-0-evo-hidrojenerasyonlu-spirit
-date: 2026-07-01
+date: 2027-03-16
 cat: Seçim rehberi
 excerpt: Spirit 1.0 Plus'ın kardeşi Spirit 1.0 Evo, hidrojenerasyon, Evo kumanda sistemi ve uzaktan kumanda seçeneği getiriyor. Kimler için daha doğru tercih?
 products: spirit-1-evo, spirit-1-plus, spirit-plus-batarya

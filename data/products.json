@@ -319,7 +319,7 @@
    },
    {
     "q": "Hangi şaft boyunu seçmeliyim?",
-    "a": "Ayna yüksekliği 35 cm ve altıysa ekstra kısa, yaklaşık 38 cm ise kısa, 50 cm civarıysa uzun şaft seçin."
+    "a": "Üreticinin önerisine göre ayna yüksekliği 30–40 cm ise ekstra kısa, 40–50 cm ise kısa, 50 cm'den yüksekse uzun şaft seçin. Yeni Spirit 1 ve Spirit 2'deki 14/15/20 inç ölçüleri bu model için geçerli değildir."
    }
   ],
   "videos": [
@@ -350,7 +350,7 @@
   "new": true,
   "tag": "Spirit'in iki kat güçlüsü: 2 kW sürekli, 3 kW boost, renkli ekran ve hidrojenerasyon.",
   "intro": [
-   "Spirit 2, yeni nesil Spirit ailesinin güçlü üyesidir. 2 kW sürekli güç verir; yekeli sürümde boost moduyla 3 kW'a çıkar ve 21 km/s'ye kadar hız yapar.",
+   "Spirit 2, yeni nesil Spirit ailesinin güçlü üyesidir. 2 kW sürekli güç verir; yekeli sürümde boost moduyla bir seferde en fazla 1 dakika (batarya en az %20 doluyken) 3 kW'a çıkar ve 21 km/s'ye kadar hız yapar.",
    "1.539 Wh'lik bataryası hızlı şarj cihazıyla yaklaşık 2 saatte dolar; Type-C çıkışıyla cihazlarınızı da şarj eder. Yelkenlilerde hidrojenerasyon özelliği, yelkenle seyrederken bataryayı yeniden doldurur."
   ],
   "keys": [
@@ -374,7 +374,7 @@
    ],
    [
     "Boost modu",
-    "Yekeli sürümde 3 kW'a kadar kısa süreli ek güç."
+    "Yalnızca yekeli sürümde, bir seferde en fazla 1 dakika ve batarya en az %20 doluyken 3 kW'a kadar ek güç."
    ],
    [
     "Hidrojenerasyon",
@@ -382,7 +382,7 @@
    ],
    [
     "Katlanır yeke",
-    "90° katlanan, dört kilit konumlu yeke ve 13,5 cm uzatma; taşıma sapı olarak da kullanılır."
+    "Katlanabilen yeke; taşıma sapı olarak da kullanılır."
    ],
    [
     "Sığ su modu",
@@ -400,7 +400,7 @@
    ],
    [
     "Boost güç",
-    "3 kW (yalnızca yekeli sürüm)"
+    "3 kW (yalnızca yekeli sürüm; en fazla 1 dk, batarya ≥ %20)"
    ],
    [
     "Motor ağırlığı",
@@ -496,7 +496,7 @@
   "faq": [
    {
     "q": "Boost modu nedir?",
-    "a": "Yekeli sürümde kısa süreli 3 kW'a kadar ek güç verir; akıntıya veya dalgaya karşı ya da kalkışta işe yarar. Üretici testinde boost ile ~21 km/s."
+    "a": "Yalnızca yekeli sürümde, bir seferde en fazla 1 dakika ve batarya en az %20 doluyken 3 kW'a kadar ek güç verir; akıntıya veya dalgaya karşı ya da kalkışta işe yarar. Üretici testinde boost ile ~21 km/s."
    },
    {
     "q": "Batarya ne kadar sürede dolar?",
@@ -535,7 +535,7 @@
   "new": true,
   "tag": "Yeni nesil Spirit: 1 kW sürekli, 1,5 kW boost, renkli ekran ve 1.539 Wh batarya.",
   "intro": [
-   "Spirit 1, yenilenen Spirit ailesinin 1 kW'lık modelidir. Spirit 2 ile aynı yeni gövdeyi, renkli ekranı ve 1.539 Wh'lik bataryayı paylaşır; yekeli sürümde boost moduyla 1,5 kW'a çıkar.",
+   "Spirit 1, yenilenen Spirit ailesinin 1 kW'lık modelidir. Spirit 2 ile aynı yeni gövdeyi, renkli ekranı ve 1.539 Wh'lik bataryayı paylaşır; yekeli sürümde boost moduyla bir seferde en fazla 1 dakika (batarya en az %20 doluyken) 1,5 kW'a çıkar.",
    "Motor kısa şaftta yalnızca 9,4 kg'dır. 500 W'ta yaklaşık 27 km menzil sunar; hızlı şarj cihazıyla batarya yaklaşık 2 saatte dolar. Yelkenlilerde hidrojenerasyon ile seyir sırasında batarya şarj edilebilir."
   ],
   "keys": [
@@ -559,7 +559,7 @@
    ],
    [
     "Boost modu",
-    "Yekeli sürümde 1,5 kW'a kadar kısa süreli ek güç."
+    "Yalnızca yekeli sürümde, bir seferde en fazla 1 dakika ve batarya en az %20 doluyken 1,5 kW'a kadar ek güç."
    ],
    [
     "Hidrojenerasyon",
@@ -567,7 +567,7 @@
    ],
    [
     "Katlanır yeke",
-    "Dört kilit konumlu katlanır yeke; taşıma sapı olarak da kullanılır."
+    "Katlanabilen yeke; taşıma sapı olarak da kullanılır."
    ],
    [
     "Type-C çıkışı",
@@ -585,7 +585,7 @@
    ],
    [
     "Boost güç",
-    "1,5 kW (yalnızca yekeli sürüm)"
+    "1,5 kW (yalnızca yekeli sürüm; en fazla 1 dk, batarya ≥ %20)"
    ],
    [
     "Motor ağırlığı",
@@ -681,7 +681,7 @@
   "faq": [
    {
     "q": "Spirit 1.0 Plus'tan farkı ne?",
-    "a": "Yeni Spirit 1; daha büyük 1.539 Wh batarya, yekeli sürümde 1,5 kW boost, renkli ekran, hidrojenerasyon ve kısa şaftta 9,4 kg ile daha hafif motor sunar."
+    "a": "Yeni Spirit 1; daha büyük 1.539 Wh batarya, yekeli sürümde 1,5 kW boost (bir seferde en fazla 1 dakika, batarya en az %20 doluyken), renkli ekran, hidrojenerasyon ve kısa şaftta 9,4 kg ile daha hafif motor sunar."
    },
    {
     "q": "Menzili ne kadar?",
@@ -809,7 +809,7 @@
   "faq": [
    {
     "q": "Hangi teknelere uygun?",
-    "a": "6 HP benzinliye denk itkisiyle 4–6 metre tekneler, balıkçı tekneleri ve yelkenliler için uygundur."
+    "a": "6 HP benzinliye denk itkisiyle 4–6 metre motorlu tekneler, balıkçı tekneleri ve yaklaşık 5–7 metre, 1,5 tona kadar yelkenliler için uygundur. Üretici Navy serisini 5 tona kadar deplasmanlı tekneler için uygun görür."
    },
    {
     "q": "Batarya ile mi geliyor?",
@@ -842,7 +842,7 @@
   ],
   "photo": "photo-navy",
   "new": true,
-  "tag": "9,9 HP benzinliye denk 6 kW güç; 5–7 metre tekneler ve yelkenliler için.",
+  "tag": "9,9 HP benzinliye denk 6 kW güç; 5–7 metre tekneler ve 7–10 metre yelkenliler için.",
   "intro": [
    "Navy 6.0 Evo, ePropulsion'ın 6 kW'lık dıştan takma motorudur ve 9,9 HP benzinli motora denk itki üretir. Harici 48 V E-Serisi bataryalarla çalışır; kapasiteyi teknenize göre seçersiniz.",
    "Elektrikli start, ileri-geri yumuşak gaz, ayarlanabilir azami güç ve hidrojenerasyon ile günübirlik tekneler, balıkçı tekneleri ve yelkenliler için sessiz ve güçlü bir çözümdür. Kısa şaft modelde yeke kolu, gaz kolu ve batarya ayrıca satılır."
@@ -945,7 +945,7 @@
    },
    {
     "q": "Hangi teknelere uygun?",
-    "a": "9,9 HP benzinliye denk 6 kW gücüyle 5–7 metre motorlu tekneler ve 7–10 metre yelkenliler için uygundur."
+    "a": "9,9 HP benzinliye denk 6 kW gücüyle yaklaşık 5–7 metre motorlu tekneler ve yaklaşık 7–10 metre yelkenliler için uygundur. Üretici Navy serisini 5 tona kadar deplasmanlı tekneler için uygun görür."
    },
    {
     "q": "Hangi bataryayı kullanmalıyım?",
@@ -1464,7 +1464,7 @@
   ],
   "tag": "Navy motorlar için 48 V ePropulsion bataryası.",
   "intro": [
-   "Navy 3.0 ve Navy 6.0 motorlar için önerilen 48 V ePropulsion bataryası. Motorla iletişim kurarak kalan süre ve batarya seviyesinin ekranda doğru gösterilmesini sağlar.",
+   "Navy 3.0 Evo ve Navy 6.0 Evo motorlar için önerilen 48 V ePropulsion bataryası. Motorla iletişim kurarak kalan süre ve batarya seviyesinin ekranda doğru gösterilmesini sağlar.",
    "Kapasite ve teknik ayrıntılar için mağazadaki ürün sayfasına bakın."
   ],
   "keys": [
@@ -1474,11 +1474,11 @@
    ],
    [
     "Navy",
-    "3.0 / 6.0 uyumlu"
+    "3.0 Evo / 6.0 Evo uyumlu"
    ],
    [
-    "LiFePO4",
-    "Kimya"
+    "Akıllı",
+    "Motorla haberleşir"
    ]
   ],
   "feats": [
@@ -1487,8 +1487,8 @@
     "Navy motorlarla haberleşir, ekranda doğru veri."
    ],
    [
-    "Uzun ömür",
-    "LiFePO4 kimya."
+    "Teknik ayrıntı",
+    "Hücre kimyası, kapasite ve ağırlık mağazadaki ürün sayfasında."
    ],
    [
     "Güvenli",
@@ -1502,7 +1502,7 @@
    ],
    [
     "Uyumlu motorlar",
-    "Navy 3.0 · Navy 6.0"
+    "Navy 3.0 Evo · Navy 6.0 Evo"
    ],
    [
     "Kapasite",
@@ -1529,7 +1529,7 @@
    },
    {
     "q": "Hangi motorlarla uyumlu?",
-    "a": "Navy 3.0 ve Navy 6.0 motorlar ile uyumludur."
+    "a": "Navy 3.0 Evo ve Navy 6.0 Evo motorlar ile uyumludur."
    },
    {
     "q": "Kapasitesi ne kadar?",
@@ -1565,7 +1565,7 @@
    ],
    [
     "Navy",
-    "3.0 / 6.0 uyumlu"
+    "3.0 / 6.0 Evo uyumlu"
    ],
    [
     "İleri-geri",
@@ -1589,7 +1589,7 @@
   "specs": [
    [
     "Uyumlu motorlar",
-    "Navy 3.0 · Navy 6.0"
+    "Navy 3.0 · Navy 6.0 Evo"
    ]
   ],
   "variants": [
@@ -1612,7 +1612,7 @@
    },
    {
     "q": "Hangi motorlarla uyumlu?",
-    "a": "Navy 3.0 ve Navy 6.0 motorlar ile uyumludur."
+    "a": "Navy 3.0 ve Navy 6.0 Evo motorlar ile uyumludur."
    },
    {
     "q": "Ekranı var mı?",
@@ -1728,7 +1728,7 @@
   "photo": "hero",
   "tag": "Hidrojenerasyonlu 1 kW Spirit: yekeli ya da uzaktan kumandalı, yüzen 1.276 Wh batarya ile.",
   "intro": [
-   "Spirit 1.0 Evo, 3 HP benzinli motora denk 1 kW'lık doğrudan tahrikli (direct drive) bir elektrikli dıştan takma motordur. Spirit 1.0 Plus'tan farklı olarak hidrojenerasyon özelliğine sahiptir: yelkenle seyrederken bataryayı şarj eder.",
+   "Spirit 1.0 Evo, 3 HP benzinli motora denk 1 kW'lık bir elektrikli dıştan takma motordur. Spirit 1.0 Plus gibi doğrudan tahriklidir; ondan farklı olarak hidrojenerasyon özelliğine sahiptir (yelkenle seyrederken bataryayı şarj eder), Evo kumanda sistemiyle gelir ve 85°'ye kadar yatırılır (Plus'ta 70°).",
    "Yekeli sürümde Evo Tiller, uzaktan kumandalı (Remote) sürümde Evo Top Mount kumanda ile gelir; 1.276 Wh yüzebilir lityum batarya ve 220 V şarj cihazı pakete dahildir."
   ],
   "keys": [
@@ -1751,8 +1751,8 @@
     "Yelken altında bataryayı yeniden şarj eder."
    ],
    [
-    "Doğrudan tahrik",
-    "Dişli kutusu yok; daha az hareketli parça, daha sessiz."
+    "85° yatırma",
+    "Spirit 1.0 Plus'taki 70°'ye karşı 85°'ye kadar yatırılır; motoru sudan çıkarmak kolaylaşır."
    ],
    [
     "İki kumanda seçeneği",
@@ -1778,7 +1778,15 @@
    ],
    [
     "Tahrik",
-    "Doğrudan tahrik (direct drive)"
+    "Doğrudan tahrik (tüm Spirit 1.0 modellerinde olduğu gibi)"
+   ],
+   [
+    "Motor ağırlığı",
+    "11,3 kg (yeke) · 10,6 kg (Remote), kısa şaft"
+   ],
+   [
+    "Yatırma açısı",
+    "85° (Spirit 1.0 Plus: 70°)"
    ],
    [
     "Batarya",
@@ -1833,11 +1841,15 @@
   "faq": [
    {
     "q": "Spirit 1.0 Plus'tan farkı ne?",
-    "a": "Aynı 1 kW güç ve 1.276 Wh yüzen batarya; ek olarak hidrojenerasyon (yelkendeyken şarj) ve Evo kumanda sistemi vardır."
+    "a": "İkisi de 1 kW, doğrudan tahrikli ve aynı 1.276 Wh yüzen bataryayı kullanır. Evo'da ek olarak hidrojenerasyon (yelkendeyken şarj), Evo kumanda sistemi (yeke ya da uzaktan kumanda) ve 85° yatırma (Plus'ta 70°) vardır."
    },
    {
     "q": "Yekeli mi, Remote mu almalıyım?",
     "a": "Motoru kıçtan kullanacaksanız yekeli (Evo Tiller), teknenin konsolundan kullanacaksanız Remote (Evo Top Mount) sürümü seçin."
+   },
+   {
+    "q": "Hangi şaft boyunu seçmeliyim?",
+    "a": "Üreticinin önerisine göre ayna yüksekliği 40–50 cm ise kısa, 50 cm'den yüksekse uzun şaft seçin. Evo'da ekstra kısa şaft seçeneği yoktur."
    },
    {
     "q": "Pakete neler dahil?",
@@ -1963,7 +1975,7 @@
   ],
   "tag": "SUP, kano ve kayak için 300 W'lık, kablosuz kumandalı elektrikli motor.",
   "intro": [
-   "Vaquita, SUP ve kanolar için tasarlanmış kompakt bir elektrikli motordur. 300 W'lık motoru kullanıcıyı 9 km/s (5 knot) hıza kadar çıkarır ve bu hızda yaklaşık 70 dakika seyir sağlar.",
+   "Vaquita, SUP ve kanolar için tasarlanmış kompakt bir elektrikli motordur. 300 W'lık motoru kullanıcıyı yaklaşık 9–11 km/s hıza kadar çıkarır (üretici en fazla 11 km/s belirtir); tam hızda yaklaşık 70 dakika seyir sağlar.",
    "Hızın yarısında seyir süresi yaklaşık 5 saate çıkar. Kablosuz uzaktan kumandası ile hız kademelerini elinizden ayarlayabilirsiniz."
   ],
   "keys": [
@@ -1972,8 +1984,8 @@
     "Motor gücü"
    ],
    [
-    "9 km/s",
-    "Azami hız"
+    "9–11 km/s",
+    "Azami hız (yaklaşık)"
    ],
    [
     "~5 saat",
@@ -2001,7 +2013,7 @@
    ],
    [
     "Azami hız",
-    "9 km/s (5 knot)"
+    "Yaklaşık 9–11 km/s (üretici: en fazla 11 km/s)"
    ],
    [
     "Tam hızda süre",
@@ -2032,7 +2044,7 @@
   "faq": [
    {
     "q": "Ne kadar süre gider?",
-    "a": "9 km/s (5 knot) azami hızda yaklaşık 70 dakika, bu hızın yarısında yaklaşık 5 saat gider."
+    "a": "Tam hızda (yaklaşık 9–11 km/s) yaklaşık 70 dakika, yarım hızda yaklaşık 5 saat gider."
    },
    {
     "q": "Nasıl kontrol edilir?",
@@ -2394,7 +2406,7 @@
   ],
   "tag": "Spirit Plus bataryasını teknedeki 10–30 V kaynaktan şarj eden 70 W DC/DC şarj cihazı.",
   "intro": [
-   "Spirit 1.0 Plus bataryasının 10–30 V güç kaynağından (örneğin tekne aküsü) şarj edilmesini sağlayan 70 W DC/DC şarj cihazı. Ürün kodu SP-C002-00."
+   "Spirit 1.0 Plus bataryasının 12 V ya da 24 V DC sistemlerden (10–30 V giriş; örneğin tekne veya araç aküsü) şarj edilmesini sağlayan 70 W DC/DC şarj cihazı. Spirit 1.0 Evo aynı bataryayı kullandığı için Evo ile de kullanılabilir. Ürün kodu SP-C002-00."
   ],
   "keys": [
    [
@@ -2413,7 +2425,7 @@
   "feats": [
    [
     "Teknede şarj",
-    "Tekne aküsünden veya araçtan şarj."
+    "12 V veya 24 V tekne aküsünden ya da araçtan şarj."
    ],
    [
     "Verimli",
@@ -2459,7 +2471,7 @@
    ],
    [
     "Uyumlu",
-    "Spirit Battery Plus"
+    "Spirit Battery Plus (Spirit 1.0 Plus · Spirit 1.0 Evo)"
    ]
   ],
   "variants": [
@@ -2478,7 +2490,7 @@
   "faq": [
    {
     "q": "Hangi kaynaktan şarj eder?",
-    "a": "10–30 V DC kaynaklardan, örneğin tekne aküsünden veya araçtan şarj eder."
+    "a": "12 V veya 24 V DC sistemlerden (10–30 V giriş), örneğin tekne aküsünden veya araçtan şarj eder."
    },
    {
     "q": "Ne kadar güçlü?",
@@ -2486,7 +2498,7 @@
    },
    {
     "q": "Hangi bataryayla uyumlu?",
-    "a": "Spirit Battery Plus (Spirit 1.0 Plus bataryası) ile uyumludur. Ürün kodu SP-C002-00."
+    "a": "Spirit Battery Plus ile uyumludur; bu batarya hem Spirit 1.0 Plus hem Spirit 1.0 Evo'da kullanılır. Ürün kodu SP-C002-00."
    }
   ],
   "videos": []
@@ -2503,7 +2515,7 @@
   ],
   "tag": "Spirit 1.0 Plus bataryası için 220 V standart şarj cihazı (52,2 V / 3,5 A).",
   "intro": [
-   "Spirit 1.0 Plus elektrikli motor bataryası için standart şarj cihazı. Ev prizinden (220 V AC) şarj eder."
+   "Spirit 1.0 Plus elektrikli motor bataryası için standart şarj cihazı. Ev prizinden (220 V AC) şarj eder. Spirit 1.0 Evo aynı bataryayı kullandığı için Evo ile de uyumludur."
   ],
   "keys": [
    [
@@ -2530,7 +2542,7 @@
    ],
    [
     "Uyumlu",
-    "Spirit Plus bataryası."
+    "Spirit 1.0 Plus ve Spirit 1.0 Evo bataryası."
    ]
   ],
   "specs": [
@@ -2544,7 +2556,7 @@
    ],
    [
     "Uyumlu",
-    "Spirit 1.0 Plus bataryası"
+    "Spirit 1.0 Plus ve Spirit 1.0 Evo bataryası"
    ]
   ],
   "variants": [
@@ -2567,11 +2579,11 @@
    },
    {
     "q": "Hangi bataryayla uyumlu?",
-    "a": "Spirit 1.0 Plus bataryası ile uyumludur."
+    "a": "Spirit 1.0 Plus bataryası ile uyumludur; aynı batarya Spirit 1.0 Evo'da da kullanıldığı için Evo sahipleri de kullanabilir."
    },
    {
     "q": "Teknede şarj için ne kullanmalıyım?",
-    "a": "Tekne aküsünden şarj için Spirit 1.0 Plus 12 V DC/DC şarj cihazını kullanabilirsiniz."
+    "a": "Tekne aküsünden şarj için Spirit 1.0 Plus 12 V DC/DC şarj cihazını kullanabilirsiniz; 12 V ve 24 V sistemlerle (10–30 V) çalışır."
    }
   ],
   "videos": []
@@ -2593,7 +2605,7 @@
   "keys": [
    [
     "Navy",
-    "3.0 / 6.0 uyumlu"
+    "3.0 / 6.0 Evo uyumlu"
    ],
    [
     "Ekranlı",

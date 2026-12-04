@@ -1,7 +1,7 @@
 ---
 title: Şişme bota hangi elektrikli motor? 2,5–4 metre botlar için seçim rehberi
 slug: sisme-bota-hangi-elektrikli-motor
-date: 2026-01-09
+date: 2026-12-04
 cat: Seçim rehberi
 excerpt: Şişme botunuz için doğru elektrikli motoru seçerken bakmanız gereken dört şey: bot boyu, ayna yüksekliği, günlük kullanım süresi ve taşıma kolaylığı.
 products: spirit-1-plus, spirit-1, spirit-2, elite

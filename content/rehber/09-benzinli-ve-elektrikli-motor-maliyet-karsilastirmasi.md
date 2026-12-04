@@ -1,7 +1,7 @@
 ---
 title: "Benzinli mi, elektrikli mi? Tekne motorunda yıllık maliyet karşılaştırması"
 slug: benzinli-ve-elektrikli-motor-maliyet-karsilastirmasi
-date: 2026-02-27
+date: 2026-12-04
 cat: Maliyet ve çevre
 excerpt: Benzin yaklaşık 73 TL/litre iken 3 HP'lik bir motorla yılda 100 saat kullanımda yakıt ve bakım masrafı ne tutar? Aynı hesabı elektrikli motorla yan yana koyduk.
 products: spirit-1-plus, navy-3, navy-6-evo

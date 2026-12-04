@@ -98,7 +98,7 @@
   "rows": [
    {
     "label": "Sürekli güç",
-    "ep": "1 kW (yekeli sürümde kısa süreli boost 1,5 kW)",
+    "ep": "1 kW (yekeli sürümde 1 dk'ya kadar boost 1,5 kW, en az %20 şarjla)",
     "comp": "1.100 W (sürekli giriş)",
     "src": "https://media.torqeedo.com/downloads/manuals/torqeedo-travel-xp-manual-EN.pdf"
    },
@@ -128,7 +128,7 @@
   "rows": [
    {
     "label": "Sürekli giriş gücü",
-    "ep": "2 kW (yekeli sürümde boost 3 kW, 1 dk)",
+    "ep": "2 kW (yekeli sürümde 1 dk'ya kadar boost 3 kW, en az %20 şarjla)",
     "comp": "1.600 W",
     "src": "https://media.torqeedo.com/downloads/manuals/torqeedo-travel-xp-manual-EN.pdf"
    },

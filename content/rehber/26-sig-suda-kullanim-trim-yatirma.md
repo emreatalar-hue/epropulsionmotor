@@ -1,7 +1,7 @@
 ---
 title: "Sığ suda kullanım: trim ve yatırma ayarları"
 slug: sig-suda-kullanim-trim-yatirma
-date: 2026-09-21
+date: 2027-01-13
 cat: Bakım ve kullanım
 excerpt: Kumsala yanaşırken ya da sığ bir koya girerken pervaneyi dibe vurdurmamak için motorunuzun sığ su modunu ve yatırma ayarlarını nasıl kullanacağınızı anlatıyoruz.
 products: spirit-2, elite, navy-3

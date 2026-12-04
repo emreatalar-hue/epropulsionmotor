@@ -1,7 +1,7 @@
 ---
 title: "Navy 3.0 mı, Navy 6.0 Evo mu? 4–8 metre tekneler için karşılaştırma"
 slug: navy-3-mu-navy-6-evo-mu
-date: 2026-03-13
+date: 2026-12-06
 cat: Seçim rehberi
 excerpt: Navy serisi, harici 48 V bataryayla çalışan orta güç sınıfıdır. 3 kW ile 6 kW arasında karar verirken bakmanız gereken farkları sıraladık.
 products: navy-3, navy-6-evo, navy-batarya, navy-yeke-kolu, navy-gaz-kolu

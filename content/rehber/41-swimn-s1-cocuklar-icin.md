@@ -1,7 +1,7 @@
 ---
 title: "Swimn S1: çocuklar için akülü yüzme tahtası"
 slug: swimn-s1-cocuklar-icin
-date: 2026-09-29
+date: 2027-02-19
 cat: Seyir ve rota
 excerpt: Çocukların suda daha uzun ve keyifli vakit geçirmesini sağlayan akülü yüzme tahtası Swimn S1'i tanıtıyor, güvenli kullanım için önerilerimizi paylaşıyoruz.
 products: swimn-s1

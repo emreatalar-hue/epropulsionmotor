@@ -1,7 +1,7 @@
 ---
 title: "Fırçasız DC motor nedir, tekne motorunda neden tercih edilir?"
 slug: fircasiz-dc-motor-nedir
-date: 2026-04-04
+date: 2027-02-24
 cat: Teknik
 excerpt: ePropulsion motorlarının kalbinde fırçasız DC (BLDC) motorlar var. Çalışma prensibini ve tekne kullanımına neden uygun olduğunu sade bir dille anlatıyoruz.
 products: spirit-1-plus, navy-3, navy-6-evo

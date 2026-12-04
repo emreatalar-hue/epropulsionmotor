@@ -1,7 +1,7 @@
 ---
 title: "Çocuklarla güvenli tekne gezisi için 10 öneri"
 slug: cocuklarla-tekne-gezisi
-date: 2026-06-07
+date: 2027-02-17
 cat: Seyir ve rota
 excerpt: Elektrikli motorun sessizliği ve kokusuzluğu aile gezilerini daha keyifli kılar. Çocuklarla suya çıkmadan önce dikkat etmeniz gereken güvenlik kuralları.
 products: spirit-1-plus, swimn-s1, elite

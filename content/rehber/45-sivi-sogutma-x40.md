@@ -1,7 +1,7 @@
 ---
 title: "X40'ta kapalı devre sıvı soğutma neden önemli?"
 slug: sivi-sogutma-x40
-date: 2026-06-22
+date: 2027-03-01
 cat: Teknik
 excerpt: Yüksek güçteki elektrikli motorlarda ısı yönetimi verim ve ömür demektir. X40'ın kapalı devre sıvı soğutmasının ne işe yaradığını anlatıyoruz.
 products: x40, x20, x12

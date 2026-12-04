@@ -34,18 +34,37 @@ export function fallbackPrices(): PriceData {
   return { updated: f.updated, items };
 }
 
-export async function getPrices(): Promise<PriceData> {
-  const base = fallbackPrices();
+// Mağaza XML'i 2 MB'tan büyük olduğu için Next.js veri önbelleğine girmez; her sayfa yeniden indirir ve bazıları zaman aşımına
+// düşerek yedek fiyatları gösterir. Çözüm: ayrıştırılmış (küçük) fiyat listesini süreç belleğinde 30 dk tutmak, aynı anda tek
+// indirme yapmak ve indirme başarısız olursa son başarılı canlı fiyatları kullanmak.
+let mem: { at: number; data: PriceData } | null = null;
+let inflight: Promise<PriceData | null> | null = null;
+
+async function fetchLive(base: PriceData): Promise<PriceData | null> {
   try {
-    const res = await fetch(PRICE_FEED, { next: { revalidate: PRICE_REVALIDATE }, signal: AbortSignal.timeout(8000) } as RequestInit);
-    if (!res.ok) return base;
+    const res = await fetch(PRICE_FEED, { next: { revalidate: PRICE_REVALIDATE }, signal: AbortSignal.timeout(15000) } as RequestInit);
+    if (!res.ok) return null;
     const items = parseFeed(await res.text());
-    if (!Object.keys(items).length) return base;
+    if (!Object.keys(items).length) return null;
     // canlı listede olmayan ürünler yedekten gelir ama "stokta" görünmez
     const stale: PriceMap = {};
     for (const [id, r] of Object.entries(base.items)) if (!items[id]) stale[id] = [r[0], r[1], 0];
     return { updated: new Date().toISOString(), items: { ...stale, ...items } };
   } catch {
-    return base;
+    return null;
   }
+}
+
+export async function getPrices(): Promise<PriceData> {
+  const base = fallbackPrices();
+  if (mem && Date.now() - mem.at < PRICE_REVALIDATE * 1000) return mem.data;
+  if (!inflight) {
+    inflight = fetchLive(base).then((d) => {
+      if (d) mem = { at: Date.now(), data: d };
+      else console.warn('[fiyat] mağaza XML okunamadı; ' + (mem ? 'son canlı fiyatlar' : 'yedek fiyatlar (data/prices.json)') + ' kullanılıyor');
+      return d;
+    }).finally(() => { inflight = null; });
+  }
+  const d = await inflight;
+  return d ?? mem?.data ?? base;
 }

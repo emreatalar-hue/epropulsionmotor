@@ -1,7 +1,7 @@
 ---
 title: "Spirit 1.0 Plus, Spirit 1 ve Spirit 2: hangisi size uygun?"
 slug: spirit-1-0-plus-spirit-1-spirit-2-karsilastirma
-date: 2026-01-20
+date: 2026-12-04
 cat: Seçim rehberi
 excerpt: ePropulsion'ın taşınabilir Spirit ailesinde üç güçlü seçenek var. Güç, batarya, ağırlık ve özellik farklarını yan yana koyduk.
 products: spirit-1-plus, spirit-1, spirit-2

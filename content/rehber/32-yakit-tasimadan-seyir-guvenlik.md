@@ -1,7 +1,7 @@
 ---
 title: "Yakıt taşımadan seyir: elektrikli motorun güvenlik ve konfor avantajları"
 slug: yakit-tasimadan-seyir-guvenlik
-date: 2026-07-30
+date: 2027-01-28
 cat: Maliyet ve çevre
 excerpt: Teknede, arabada ve evde benzin bidonu taşımamak sadece koku meselesi değil. Elektrikli motorun günlük kullanımda getirdiği pratik güvenlik avantajları.
 products: spirit-1-plus, spirit-2, elite

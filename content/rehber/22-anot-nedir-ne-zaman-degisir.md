@@ -1,7 +1,7 @@
 ---
 title: "Anot (kurban metal) nedir, ne zaman değiştirilir?"
 slug: anot-nedir-ne-zaman-degisir
-date: 2026-04-15
+date: 2027-01-03
 cat: Bakım ve kullanım
 excerpt: Motorunuzdaki küçük metal parçalar, deniz suyunda korozyonu kendi üzerlerine çeker. Anotların görevi, kontrolü ve değişim zamanı.
 products: spirit-1-plus, navy-3, x40

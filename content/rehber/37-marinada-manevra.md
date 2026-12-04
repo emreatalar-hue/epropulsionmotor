@@ -1,7 +1,7 @@
 ---
 title: "Marinada elektrikli motorla manevra: yanaşma ve kalkış ipuçları"
 slug: marinada-manevra
-date: 2026-08-06
+date: 2027-02-09
 cat: Seyir ve rota
 excerpt: Elektrikli motorun anında tork ve hassas kontrolü, marinada manevrayı kolaylaştırır. Ama alışmanız gereken birkaç farklılık var.
 products: navy-3, navy-6-evo, spirit-2

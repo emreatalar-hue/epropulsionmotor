@@ -1,7 +1,7 @@
 ---
 title: "Pervane bakımı: misina, darbe ve değişim"
 slug: pervane-bakimi
-date: 2026-05-21
+date: 2027-01-05
 cat: Bakım ve kullanım
 excerpt: Pervane, motorun gücünü suya aktaran parçadır. Küçük bir çentik ya da dolanmış bir misina bile verimi düşürür. Kontrol ve bakım ipuçları.
 products: spirit-1-plus, spirit-2, navy-6-evo

@@ -1,7 +1,7 @@
 ---
 title: "Lityum batarya ömrünü uzatmanın 10 yolu"
 slug: lityum-batarya-omrunu-uzatmak
-date: 2026-03-26
+date: 2026-12-14
 cat: Batarya ve menzil
 excerpt: Elektrikli motorun en değerli parçası bataryadır. Doğru şarj alışkanlıklarıyla bataryanın kullanım ömrünü belirgin şekilde uzatabilirsiniz.
 products: spirit-plus-batarya, spirit-2, navy-batarya

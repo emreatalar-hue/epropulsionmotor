@@ -41,7 +41,7 @@ export default function HomeView({ data }: { data: HomeData }) {
         img="photo-navy"
         alt="ePropulsion Navy Evo motorlu tekne"
         title={<>Yelkendeyken motor<br />bataryayı şarj eder.</>}
-        text="Hidrojenerasyon: rüzgârla ilerlerken suyun çevirdiği pervane motoru jeneratöre çevirir. Spirit 2'de 3–16 knot arasında çalışır; 10 knot'ta yaklaşık 400 W, 16 knot'ta 1,8 kW'a kadar üretir. Navy ve X-Serisi'nde de var."
+        text="Hidrojenerasyon: rüzgârla ilerlerken suyun çevirdiği pervane motoru jeneratöre çevirir. Spirit 2'de 3–16 knot arasında çalışır; 10 knot'ta yaklaşık 400 W, 16 knot'ta 1,8 kW'a kadar üretir. Spirit 1, Spirit 1.0 Evo, Navy Evo, X-Serisi ve Pod Drive 1.0 Evo'da da var."
       />
       <WhyElectric />
       <CompareTable rows={data.compare} />

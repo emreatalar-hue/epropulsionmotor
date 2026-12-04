@@ -1,7 +1,7 @@
 ---
 title: "Teknede 12 V aküden şarj: DC/DC şarj cihazı nasıl çalışır?"
 slug: 12v-akuden-sarj-dc-dc
-date: 2026-07-09
+date: 2026-12-21
 cat: Batarya ve menzil
 excerpt: Yatınızın ya da aracınızın 12 V aküsünden Spirit bataryasını şarj etmek mümkün. Spirit 1.0 Plus 12 V şarj cihazının değerleri ve pratikte ne kadar sürede doldurduğu.
 products: spirit-sarj-12v, spirit-sarj-220v, spirit-1-plus

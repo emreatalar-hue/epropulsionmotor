@@ -1,7 +1,7 @@
 ---
 title: "Kill-switch (acil durdurma) neden her zaman takılı olmalı?"
 slug: kill-switch-neden-onemli
-date: 2026-09-02
+date: 2027-01-10
 cat: Bakım ve kullanım
 excerpt: Tekneden düştüğünüzde motoru anında durduran küçük bir ip. Elektrikli motorlarda neden en az benzinlilerdeki kadar önemli olduğunu anlatıyoruz.
 products: spirit-1-plus, spirit-2, elite

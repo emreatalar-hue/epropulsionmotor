@@ -1,7 +1,7 @@
 ---
 title: Balıkçı kayığı için elektrikli motor seçimi
 slug: balikci-kayigi-icin-elektrikli-motor
-date: 2026-02-06
+date: 2026-12-04
 cat: Seçim rehberi
 excerpt: 3,5–5 metrelik ahşap ya da alüminyum kayıklarda elektrikli motor hem yakıt masrafını siler hem de balığı ürkütmeden yaklaşmanızı sağlar. Hangi güç, hangi batarya?
 products: spirit-2, navy-3, spirit-1

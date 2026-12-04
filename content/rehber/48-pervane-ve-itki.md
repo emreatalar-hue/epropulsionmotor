@@ -1,7 +1,7 @@
 ---
 title: "Pervane, itki ve hız: kanat sayısı ve adım ne anlama gelir?"
 slug: pervane-ve-itki
-date: 2026-09-08
+date: 2027-03-09
 cat: Teknik
 excerpt: Aynı motorla farklı pervaneler farklı sonuçlar verir. Pervane çapı, adımı ve kanat sayısının itkiye ve hıza etkisini sade bir dille anlatıyoruz.
 products: spirit-2, spirit-1, navy-3, navy-6-evo

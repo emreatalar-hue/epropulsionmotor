@@ -1,7 +1,7 @@
 ---
 title: "Kışın elektrikli motor ve batarya nasıl saklanır?"
 slug: kisin-batarya-saklama
-date: 2026-10-18
+date: 2026-12-16
 cat: Batarya ve menzil
 excerpt: Sezon kapandığında birkaç basit adım, bahara bataryanızı ve motorunuzu ilk günkü gibi bulmanızı sağlar. Kışlık saklama kontrol listesi.
 products: spirit-plus-batarya, spirit-tasima-cantasi, navy-batarya

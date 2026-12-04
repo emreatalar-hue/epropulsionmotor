@@ -16,7 +16,7 @@ export function ContactContent() {
     ['Telefon', <a key="tel" className="link" href={`tel:${PHONE_TEL}`}>{PHONE}</a>],
     ['E-posta', <Mail key="m" />],
     ['Çalışma saatleri', HOURS],
-    ['Online mağaza', <a key="s" className="link" href={STORE_ALL} target="_blank" rel="noopener">magaza.atalarmakina.com</a>],
+    ['Online mağaza', <a key="s" className="link" href={STORE_ALL} target="_blank" rel="noopener">magaza.<wbr />atalarmakina.<wbr />com</a>],
     ['Servis', <a key="sv" className="link" href={SERVIS} target="_blank" rel="noopener">Erke Marine servis</a>],
     ['Instagram', <a key="ig" className="link" href={IG_URL} target="_blank" rel="noopener">{IG_HANDLE}</a>],
   ];

@@ -1,7 +1,7 @@
 ---
 title: "Elektrikli tekne motoru kullanırken en sık yapılan 10 hata"
 slug: sik-yapilan-hatalar
-date: 2026-11-22
+date: 2027-03-11
 cat: Bakım ve kullanım
 excerpt: Yanlış şaft boyundan güneşte bırakılan bataryaya. Yeni elektrikli motor sahiplerinin sık yaptığı hataları ve kolay çözümlerini derledik.
 products: spirit-1-plus, spirit-2, elite

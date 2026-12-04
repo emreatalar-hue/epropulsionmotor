@@ -1,7 +1,7 @@
 ---
 title: Kano ve kayak için elektrikli motor: eLite 500 W rehberi
 slug: kano-ve-kayak-icin-elektrikli-motor
-date: 2026-02-10
+date: 2026-12-04
 cat: Seçim rehberi
 excerpt: Kürekle gidilen hafif teknelere motor takmak mümkün mü, mantıklı mı? eLite 500 W'ın neden bu iş için tasarlandığını ve nelere dikkat etmeniz gerektiğini anlatıyoruz.
 products: elite

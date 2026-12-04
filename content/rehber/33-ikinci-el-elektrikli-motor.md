@@ -1,7 +1,7 @@
 ---
 title: "İkinci el elektrikli motor alırken nelere bakmalı?"
 slug: ikinci-el-elektrikli-motor
-date: 2026-11-04
+date: 2027-01-30
 cat: Bakım ve kullanım
 excerpt: İkinci el elektrikli motorda en değerli ve en riskli parça bataryadır. Satın almadan önce kontrol etmeniz gerekenleri sıraladık.
 products: spirit-1-plus, spirit-plus-batarya, navy-3

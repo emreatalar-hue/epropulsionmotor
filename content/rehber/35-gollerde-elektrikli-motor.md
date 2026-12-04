@@ -1,7 +1,7 @@
 ---
 title: "Göllerde ve barajlarda elektrikli motorla sessiz seyir"
 slug: gollerde-elektrikli-motor
-date: 2026-06-12
+date: 2027-02-04
 cat: Seyir ve rota
 excerpt: Tatlı suda elektrikli motor kullanmanın avantajları, dikkat edilecek kurallar ve göl balıkçılığı için motor seçimi.
 products: elite, spirit-2, navy-3

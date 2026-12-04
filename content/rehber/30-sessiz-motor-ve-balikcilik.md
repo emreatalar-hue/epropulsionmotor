@@ -1,7 +1,7 @@
 ---
 title: "Sessiz motor ve balıkçılık: elektrikli motor avda ne değiştirir?"
 slug: sessiz-motor-ve-balikcilik
-date: 2026-04-23
+date: 2027-01-23
 cat: Maliyet ve çevre
 excerpt: Elektrikli motorun sessizliği yalnızca konfor değil, amatör balıkçı için pratik bir avantajdır. Meraya yaklaşma, konum tutma ve avlanma tarzınıza etkisi.
 products: spirit-2, navy-3, elite

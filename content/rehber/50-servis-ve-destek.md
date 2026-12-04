@@ -1,7 +1,7 @@
 ---
 title: "ePropulsion için Türkiye'de satış, servis ve destek"
 slug: servis-ve-destek
-date: 2026-11-30
+date: 2027-03-14
 cat: Bakım ve kullanım
 excerpt: Motorunuzu nereden alırsınız, bir sorun olduğunda kime ulaşırsınız, yedek parça nasıl temin edilir? Türkiye'deki satış ve destek yapısını özetledik.
 products: spirit-1-plus, navy-3, x20

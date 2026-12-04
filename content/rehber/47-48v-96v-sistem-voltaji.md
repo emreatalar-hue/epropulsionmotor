@@ -1,7 +1,7 @@
 ---
 title: "48 V ve 96 V nedir? Elektrikli tekne sistemlerinde voltaj neden önemli?"
 slug: 48v-96v-sistem-voltaji
-date: 2026-08-10
+date: 2027-03-06
 cat: Teknik
 excerpt: Navy serisi 48 V, X-Serisi 96 V ile çalışır. Sistem voltajının güç, kablo kalınlığı ve verim üzerindeki etkisini sade bir dille açıklıyoruz.
 products: navy-3, navy-6-evo, x20, x40

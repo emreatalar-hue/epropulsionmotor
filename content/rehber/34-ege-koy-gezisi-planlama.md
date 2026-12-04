@@ -1,7 +1,7 @@
 ---
 title: "Ege'de elektrikli motorla koy gezisi nasıl planlanır?"
 slug: ege-koy-gezisi-planlama
-date: 2026-05-14
+date: 2027-02-02
 cat: Seyir ve rota
 excerpt: Rüzgar, mesafe, batarya ve dönüş payı. Ege'de elektrikli motorlu bir botla güvenli ve keyifli bir koy günü planlamak için adım adım öneriler.
 products: spirit-1-plus, spirit-2, spirit-plus-batarya

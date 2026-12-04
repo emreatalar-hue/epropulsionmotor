@@ -1,7 +1,7 @@
 ---
 title: "Yaz sıcağında batarya performansı: ısı lityum bataryayı nasıl etkiler?"
 slug: sicak-havada-batarya
-date: 2026-07-13
+date: 2027-02-12
 cat: Batarya ve menzil
 excerpt: Türkiye kıyılarında yaz sıcaklıkları 35–40 dereceyi bulabilir. Güneşin altında kalan bir bataryayı korumak için bilmeniz gerekenler.
 products: spirit-1-plus, spirit-2, elite

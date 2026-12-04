@@ -1,7 +1,7 @@
 ---
 title: "HP ile kW: elektrikli motorun gücünü benzinliyle nasıl karşılaştırırsınız?"
 slug: hp-ve-kw-guc-karsilastirmasi
-date: 2026-02-14
+date: 2026-12-04
 cat: Seçim rehberi
 excerpt: "1 kW = 3 HP" ifadesini sık görürsünüz, ama 1 kW matematiksel olarak 1,34 HP'dir. Aradaki farkın nedenini ve doğru karşılaştırmanın nasıl yapılacağını açıklıyoruz.
 products: spirit-1-plus, navy-3, navy-6-evo

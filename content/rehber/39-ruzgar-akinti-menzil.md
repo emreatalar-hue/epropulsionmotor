@@ -1,9 +1,9 @@
 ---
 title: "Rüzgar ve akıntı menzili nasıl etkiler?"
 slug: ruzgar-akinti-menzil
-date: 2026-10-26
+date: 2027-02-14
 cat: Batarya ve menzil
-excerpt: Sakin suda hesapladığınız menzil, karşıdan esen rüzgar ya da akıntıda belirgin şekilde düşebilir. Nedenini ve planlamada nasıl pay bırakacağınızı anlatıyoruz.
+excerpt: Sakin suda hesapladığınız menzil, karşıdan esen rüzgâr ya da akıntıda belirgin şekilde düşebilir. Nedenini ve planlamada nasıl pay bırakacağınızı anlatıyoruz.
 products: spirit-1-plus, spirit-2, navy-3
 ---
 Üreticilerin menzil değerleri genellikle sakin suda ölçülür. Gerçek hayatta ise rüzgâr, dalga ve akıntı vardır. Elektrikli motorla planlama yaparken bu etkileri anlamak, menzil kaygısını büyük ölçüde azaltır.

@@ -55,7 +55,7 @@
     ],
     [
      "Şaft",
-     "Çoğu şişme bot için kısa şaft"
+     "Ayna 30–40 cm ekstra kısa, 40–50 cm kısa, 50 cm üstü uzun"
     ],
     [
      "Hız",
@@ -88,7 +88,7 @@
    "s": "Tender, 3–4 m, 2–3 kişi",
    "r": "s2",
    "h": "Spirit 2",
-   "w": "2 kW sürekli, yekeli sürümde 3 kW boost ile yatla kıyı arasını hızlı ve sessiz geçer. Taşınabilir Spirit gövdesinde en güçlü seçenek.",
+   "w": "2 kW sürekli güç ve yekeli sürümde 3 kW boost (bir seferde en fazla 1 dakika, batarya en az %20 doluyken) ile yatla kıyı arasını hızlı ve sessiz geçer. Taşınabilir Spirit gövdesinde en güçlü seçenek.",
    "d": [
     [
      "Tekne",
@@ -167,14 +167,14 @@
   {
    "k": "yelken",
    "t": "Küçük yelkenli",
-   "s": "7 m'ye kadar, yardımcı motor",
+   "s": "5–6 m'ye kadar, yardımcı motor",
    "r": "s2",
    "h": "Spirit 2 (uzun şaft)",
    "w": "Limana giriş-çıkış için yeterli güç; yelkenle seyrederken hidrojenerasyonla bataryayı yeniden doldurur. Uzun şaft derin aynalara uyar.",
    "d": [
     [
      "Tekne",
-     "5–7 m yelkenli"
+     "5–6 m'ye kadar küçük yelkenli"
     ],
     [
      "Şaft",
@@ -203,7 +203,7 @@
      "Spirit 1"
     ]
    ],
-   "n": "7 m üstü ya da rüzgârlı limanlar için Navy serisi önerilir."
+   "n": "Yaklaşık 5–7 m, 1,5 tona kadar yelkenliler için Navy 3.0, 7–10 m için Navy 6.0 Evo önerilir."
   },
   {
    "k": "yelkenb",
@@ -413,8 +413,8 @@
  ],
  "PR": [
   [
-   "eLite ↔ 2,5 HP",
-   1,
+   "eLite ↔ ~1 HP (resmi değil)",
+   0.6,
    0.4,
    3000
   ],
@@ -425,7 +425,7 @@
    3500
   ],
   [
-   "Spirit 2 ↔ 5 HP",
+   "Spirit 2 ↔ ~5 HP (resmi değil)",
    1.8,
    1.5,
    4500
@@ -443,13 +443,13 @@
    8000
   ],
   [
-   "X20 ↔ 25 HP",
+   "X20 ↔ ~25 HP (resmi değil)",
    8,
    12,
    15000
   ],
   [
-   "X40 ↔ 60 HP",
+   "X40 ↔ ~60 HP (resmi değil)",
    18,
    28,
    25000
@@ -459,7 +459,7 @@
   [
    "eLite",
    "500 W",
-   "~1 HP*",
+   "~1 HP (yaklaşık, resmi değil)",
    "6,7 kg",
    "378 Wh dahili",
    "—",
@@ -499,7 +499,7 @@
    "24,3 kg",
    "Harici 48 V",
    "Var",
-   "4–6 m tekne, yelkenli"
+   "4–6 m tekne, 5–7 m yelkenli"
   ],
   [
    "Navy 6.0 Evo",
@@ -508,7 +508,7 @@
    "28,5 kg",
    "Harici 48 V",
    "Var",
-   "5–7 m tekne, yelkenli"
+   "5–7 m tekne, 7–10 m yelkenli"
   ],
   [
    "X12",
@@ -541,20 +541,20 @@
  "SH": [
   [
    "Ekstra kısa",
-   "~35,6 cm",
-   "14 inç ve altı aynalar; alçak şişme botlar.",
+   "~35,6 cm (14 inç)",
+   "Yeni Spirit 1 ve Spirit 2 ölçüsü; alçak şişme botlar. Spirit 1.0 Plus'ta 30–40 cm ayna (Evo'da yok).",
    0.55
   ],
   [
    "Kısa",
-   "~38 cm",
-   "15 inç ayna. Şişme bot ve kayıkların çoğu için varsayılan seçim.",
+   "~38 cm (15 inç)",
+   "Yeni Spirit 1 ve Spirit 2 ölçüsü; şişme bot ve kayıkların çoğu için varsayılan. Spirit 1.0 Plus/Evo'da 40–50 cm ayna.",
    0.68
   ],
   [
    "Uzun",
-   "~50,8 cm",
-   "20 inç ayna. Yelkenliler ve derin aynalı tekneler.",
+   "~50,8 cm (20 inç)",
+   "Yeni Spirit 1 ve Spirit 2 ölçüsü; yelkenliler ve derin aynalı tekneler. Spirit 1.0 Plus/Evo'da 50 cm üstü ayna.",
    0.9
   ]
  ],
@@ -577,7 +577,7 @@
   ],
   [
    "Elektrikli motor kaç beygir benzinliye denk?",
-   "Üretici verilerine göre Spirit 1.0 Plus 3 HP, Navy 3.0 6 HP, Navy 6.0 Evo 9,9 HP benzinliye denk itki üretir. Elektrikli motorlar düşük devirde yüksek tork verdiği için aynı beygirdeki benzinliden daha çevik hissettirir. Bu karşılıklar itki bazlı ve teoriktir."
+   "Üretici verilerine göre Spirit 1.0 Plus, Spirit 1.0 Evo ve Pod Drive 1.0 Evo 3 HP, Navy 3.0 6 HP, Navy 6.0 Evo 9,9 HP benzinliye denk itki üretir. Bu karşılıklar itki bazlı ve teoriktir. eLite, yeni Spirit 1, Spirit 2 ve X-Serisi için resmi HP karşılığı yayımlanmaz; bu modeller için verdiğimiz değerler (örneğin eLite ~1 HP) yaklaşıktır. Elektrikli motorlar düşük devirde yüksek tork verdiği için aynı beygirdeki benzinliden daha çevik hissettirir."
   ],
   [
    "Menzil ne kadar?",
@@ -593,11 +593,11 @@
   ],
   [
    "Güneş paneliyle şarj edebilir miyim?",
-   "eLite için isteğe bağlı güneş paneli şarj cihazı ve 12 V şarj cihazı vardır. Navy ve X-Serisi gibi harici bataryalı sistemler uygun şarj kontrol cihazlarıyla teknedeki güneş paneli sistemine bağlanabilir."
+   "eLite için isteğe bağlı güneş paneli şarj cihazı ve 12 V şarj cihazı vardır. Spirit 1.0 Plus bataryası için de ePropulsion'ın resmi güneş paneli şarj cihazı bulunur; aynı bataryayı kullanan Spirit 1.0 Evo için de geçerlidir. Navy ve X-Serisi gibi harici bataryalı sistemler uygun şarj kontrol cihazlarıyla teknedeki güneş paneli sistemine bağlanabilir."
   ],
   [
    "Hidrojenerasyon nedir?",
-   "Yelkenli rüzgârla ilerlerken suyun çevirdiği pervane motoru jeneratöre çevirir ve bataryaya enerji geri yüklenir. Spirit 2'de 3–16 knot arasında çalışır; 10 knot'ta ~400 W, 16 knot'ta 1,8 kW'a kadar üretir. Yeni Spirit 1, Navy ve X-Serisi'nde de bulunur."
+   "Yelkenli rüzgârla ilerlerken suyun çevirdiği pervane motoru jeneratöre çevirir ve bataryaya enerji geri yüklenir. Spirit 2'de 3–16 knot arasında çalışır; 10 knot'ta ~400 W, 16 knot'ta 1,8 kW'a kadar üretir. Yeni Spirit 1, Spirit 1.0 Evo, Navy Evo serisi, X-Serisi ve Pod Drive 1.0 Evo'da da bulunur; Spirit 1.0 Plus ve eLite'ta yoktur."
   ],
   [
    "Tuzlu suda kullanılabilir mi?",
@@ -609,11 +609,11 @@
   ],
   [
    "Hangi şaft boyunu almalıyım?",
-   "Teknenin aynasını (transom) ölç: yaklaşık 38 cm ise kısa, 50 cm civarıysa uzun şaft; 35 cm ve altı için ekstra kısa. Emin değilsen teknenin fotoğrafını WhatsApp'tan gönder, birlikte bakalım."
+   "Önce teknenin aynasını (transom) ölç; eşleşme modele göre değişir. Spirit 1.0 Plus ve Evo'da ayna 30–40 cm ise ekstra kısa (yalnızca Plus), 40–50 cm ise kısa, 50 cm'den yüksekse uzun şaft. Yeni Spirit 1 ve Spirit 2'de ekstra kısa şaft yaklaşık 35,6 cm (14 inç), kısa şaft yaklaşık 38 cm (15 inç), uzun şaft yaklaşık 50,8 cm (20 inç) aynaya göredir. Emin değilsen teknenin fotoğrafını WhatsApp'tan gönder, birlikte bakalım."
   ],
   [
    "Yeni Spirit 1 ile Spirit 1.0 Plus arasındaki fark ne?",
-   "Yeni Spirit 1; 1.539 Wh daha büyük batarya, 1,5 kW boost modu, renkli ekran, hidrojenerasyon ve 9,4 kg (kısa şaft) daha hafif motor sunar. Spirit 1.0 Plus 1.276 Wh yüzen bataryası ve kanıtlanmış yapısıyla hâlâ ekonomik bir seçenektir."
+   "Yeni Spirit 1; 1.539 Wh daha büyük batarya, yekeli sürümde 1,5 kW boost modu (bir seferde en fazla 1 dakika, batarya en az %20 doluyken), renkli ekran, hidrojenerasyon ve 9,4 kg (kısa şaft) daha hafif motor sunar. Spirit 1.0 Plus 1.276 Wh yüzen bataryası ve kanıtlanmış yapısıyla hâlâ ekonomik bir seçenektir."
   ],
   [
    "Navy motorların kutusunda neler var?",
@@ -625,7 +625,7 @@
   ],
   [
    "Bataryayı arabayla ya da uçakla taşıyabilir miyim?",
-   "Arabayla taşımak sorun değil; Spirit için taşıma çantası seti var. Lityum bataryalar bu kapasitelerde uçakta genellikle kabul edilmez; havayolunun kurallarına bakmak gerekir."
+   "Arabayla taşımak sorun değil; Spirit için taşıma çantası seti var. Uçakta ise IATA kurallarına göre 160 Wh'i aşan lityum bataryalar yolcu bagajında (ne kabinde ne bagajda) taşınamaz; yalnızca tehlikeli madde kargosu olarak gönderilebilir. Sitedeki tüm bataryalar bu sınırın üzerindedir: eLite'ın motora gömülü 378 Wh bataryası, Spirit 1.0 Plus/Evo'nun 1.276 Wh ve Spirit 1/Spirit 2'nin 1.539 Wh bataryası."
   ],
   [
    "Çocuklar ve kiralama için güvenli mi?",
@@ -633,7 +633,7 @@
   ],
   [
    "Garanti ve servis nasıl?",
-   "Ürünler Türkiye distribütörü Erke Marine güvencesiyle satılır. Garanti koşulları için mağazamızla, servis için Erke Marine'in iletişim sayfasıyla görüşebilirsin. ePropulsion ayrıca ürün kaydı ile seçili ürünlerde garanti uzatma imkânı sunuyor."
+   "ePropulsion'ın standart garantisi hobi kullanımında 24 ay / 1.000 çalışma saati, ticari kullanımda 12 aydır. 1 Ocak–31 Aralık 2026 arasında satın alınan ürünlerde, ürünü satın alma tarihinden itibaren 30 gün içinde ePropulsion sitesinden online kaydettirirsen garanti ücretsiz 1 yıl uzar; bu uzatma ticari kullanımda geçerli değildir. Ürünler Türkiye distribütörü Erke Marine güvencesiyle satılır ve servis Erke Marine üzerinden yürütülür; garanti başvurusu için mağazamızla da görüşebilirsin."
   ],
   [
    "Güncel videolar ve kullanıcı paylaşımları nerede?",

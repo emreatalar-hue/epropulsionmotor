@@ -1,7 +1,7 @@
 ---
 title: "Yedek batarya almalı mıyım? Menzil, maliyet ve pratiklik"
 slug: yedek-batarya-almali-miyim
-date: 2026-08-28
+date: 2026-12-24
 cat: Batarya ve menzil
 excerpt: İkinci batarya menzili iki katına çıkarır ama her kullanıcıya gerekli değildir. Hangi durumda mantıklı, hangi durumda gereksiz?
 products: spirit-plus-batarya, spirit-1-plus, spirit-1-evo

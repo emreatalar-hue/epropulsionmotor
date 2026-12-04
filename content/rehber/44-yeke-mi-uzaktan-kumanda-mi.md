@@ -1,7 +1,7 @@
 ---
 title: "Yeke mi, uzaktan kumanda mı? Elektrikli motorda kumanda seçimi"
 slug: yeke-mi-uzaktan-kumanda-mi
-date: 2026-04-27
+date: 2027-02-27
 cat: Teknik
 excerpt: Elektrikli motoru kıçtan yekeyle mi, konsoldan gaz koluyla mı kullanmalısınız? Tekne tipine göre kumanda seçeneklerini karşılaştırıyoruz.
 products: navy-yeke-kolu, navy-gaz-kolu, spirit-1-evo, navy-6-evo

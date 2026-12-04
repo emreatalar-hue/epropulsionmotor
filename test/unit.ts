@@ -47,7 +47,7 @@ const slugs = new Set<string>();
 for (const p of PRODUCTS) {
   ok(!slugs.has(p.slug), `tekil slug ${p.slug}`); slugs.add(p.slug);
   ok(CATEGORIES.some(([k]) => k === p.catKey), `${p.slug} kategori`);
-  ok(p.faq.length === 3, `${p.slug} 3 soru`);
+  ok(p.faq.length >= 3 && p.faq.length <= 5, `${p.slug} 3–5 soru (${p.faq.length})`);
   ok(p.keys.length === 3, `${p.slug} 3 öne çıkan değer`);
   ok(p.intro.length >= 1 && p.feats.length >= 3 && p.specs.length >= 1, `${p.slug} içerik`);
   ok(existsSync(join(ROOT, 'public/img', p.img + '.webp')), `${p.slug} görsel ${p.img}`);
@@ -87,8 +87,8 @@ ok(dset.size >= 40, `rehberler farklı tarihli (${dset.size} farklı tarih)`);
 const titles = new Set(POSTS.map((p) => p.title));
 ok(titles.size === POSTS.length, 'rehber başlıkları tekil');
 ok(POSTS.every((p) => !/^["'].*["']$/.test(p.title) && !/^["'].*["']$/.test(p.excerpt)), 'başlık ve özetlerde tırnak artığı yok');
-ok(livePosts(Date.parse('2026-12-02T12:00:00+03:00')).length === POSTS.length, 'tüm yazılar geçmiş tarihli ve yayında');
-ok(dset.size === POSTS.length, 'her yazının tarihi farklı');
+ok(livePosts(Date.parse('2026-12-05T12:00:00+03:00')).length === 10, 'yayın günü 10 yazı yayında, kalanı ileri tarihli');
+ok(dset.size === POSTS.length - 9, 'lansman dışındaki her yazının tarihi farklı');
 ok(!isLive({ ...POSTS[0], date: '2099-01-01' }, Date.parse('2026-12-02T12:00:00+03:00')), 'ileri tarihli yazı yayına girmez');
 const known = new Set(['/', '/teklif', '/rehber', '/iletisim', '/gizlilik', '/cerez-politikasi']);
 for (const p of POSTS) {

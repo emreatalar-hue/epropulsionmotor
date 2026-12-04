@@ -1,7 +1,7 @@
 ---
 title: "Koylarda sessizlik: elektrikli motorun çevreye etkileri"
 slug: koylarda-sessizlik-cevre
-date: 2026-05-26
+date: 2027-01-25
 cat: Maliyet ve çevre
 excerpt: Egzoz, yakıt sızıntısı ve gürültü yok. Elektrikli tekne motorunun deniz ortamına ve koylardaki yaşama katkısını sade bir dille anlatıyoruz.
 products: spirit-1-plus, navy-3, x40

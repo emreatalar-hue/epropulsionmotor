@@ -1,7 +1,7 @@
 ---
 title: "Elektrikli tekne motoru almadan önce: 12 maddelik kontrol listesi"
 slug: elektrikli-motor-satin-alma-kontrol-listesi
-date: 2026-03-05
+date: 2026-12-04
 cat: Seçim rehberi
 excerpt: Model, şaft, batarya, şarj, kumanda ve servis. Satın almadan önce cevabını bilmeniz gereken soruları tek listede topladık.
 products: spirit-1-plus, spirit-2, navy-3

@@ -1,7 +1,7 @@
 ---
 title: "Pod Drive nedir, kimler için uygundur?"
 slug: pod-drive-nedir
-date: 2026-05-02
+date: 2026-12-11
 cat: Seçim rehberi
 excerpt: Pod sürücü, motorun teknenin altına sabitlendiği bir tahrik çözümüdür. Pod Drive 1.0 Evo'nun dıştan takma motordan farkını ve hangi teknelerde mantıklı olduğunu anlatıyoruz.
 products: pod-drive-1-evo

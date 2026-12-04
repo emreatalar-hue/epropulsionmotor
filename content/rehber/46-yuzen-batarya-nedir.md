@@ -1,7 +1,7 @@
 ---
 title: "Yüzen batarya nedir, neden önemli?"
 slug: yuzen-batarya-nedir
-date: 2026-11-09
+date: 2027-03-04
 cat: Batarya ve menzil
 excerpt: Spirit 1.0 Plus'ın bataryası suya düştüğünde batmaz. Bu küçük gibi görünen özelliğin şişme bot ve yat botu kullanıcıları için neden büyük fark yarattığını anlatıyoruz.
 products: spirit-1-plus, spirit-plus-batarya, spirit-1-evo

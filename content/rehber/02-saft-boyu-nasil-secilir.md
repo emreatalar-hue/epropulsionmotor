@@ -1,7 +1,7 @@
 ---
 title: Şaft boyu nasıl seçilir? Ayna yüksekliğini doğru ölçme rehberi
 slug: saft-boyu-nasil-secilir
-date: 2026-01-15
+date: 2026-12-04
 cat: Seçim rehberi
 excerpt: Elektrikli dıştan takma motor alırken en sık yapılan hata yanlış şaft boyu seçmektir. Aynanızı nasıl ölçeceğinizi ve hangi şaftın uyduğunu anlatıyoruz.
 products: spirit-1-plus, spirit-2, navy-3
