@@ -65,7 +65,7 @@ export default function SavingsCalc({ presets }: { presets: Preset[] }) {
           <div>
             <NumField id="hrs" label="Yılda kaç saat kullanıyorsun?" value={hrs} set={setHrs} min={1} max={800} step={10} range />
             <NumField id="lph" label="Benzinli motorun saatlik tüketimi (litre)" value={lph} set={setLph} min={0} max={25} step={0.1} range />
-            <NumField id="fuel" label="Benzin (+ 2 zamanlı yağ) litre fiyatı (TL)" value={fuel} set={setFuel} min={0} step={1} />
+            <NumField id="fuel" label="Benzin litre fiyatı (TL)" value={fuel} set={setFuel} min={0} step={1} />
             <NumField id="kw" label="Elektrikli motorun ortalama çektiği güç (kW)" value={kw} set={setKw} min={0} max={40} step={0.05} range />
             <NumField id="elec" label="Elektrik kWh fiyatı (TL)" value={elec} set={setElec} min={0} step={0.1} />
             <NumField id="srv" label="Benzinli motorun yıllık bakımı: yağ, buji, filtre, servis (TL)" value={srv} set={setSrv} min={0} step={500} />
