@@ -1,0 +1,39 @@
+---
+title: "Hidrojenerasyon nedir? Yelkenle seyrederken bataryayı şarj etmek"
+slug: hidrojenerasyon-nedir
+date: 2026-09-15
+cat: Batarya ve menzil
+excerpt: Bazı ePropulsion motorları yelkenle seyrederken pervanenin suyla dönmesinden elektrik üretebilir. Nasıl çalıştığını, ne kadar enerji ürettiğini ve hangi modellerde bulunduğunu anlatıyoruz.
+products: spirit-2, spirit-1-evo, navy-3, navy-6-evo
+---
+Elektrikli motor aslında bir jeneratördür de. Motoru elektrikle döndürdüğünüzde pervane itki üretir; tersine, pervaneyi su akışıyla döndürdüğünüzde motor elektrik üretir. Hidrojenerasyon, bu prensibin yelkenlilerde kullanılmasıdır.
+
+## Nasıl çalışır?
+
+Yelkenli rüzgârla belli bir hızın üzerinde seyrederken motor suda kalır ve pervane su akışıyla döner. Motorun kontrol sistemi bu dönüşten gelen enerjiyi bataryaya yönlendirir. Böylece uzun bir yelken gününde harcadığınız motor enerjisinin bir kısmını, hatta tamamını geri kazanabilirsiniz.
+
+## Ne kadar enerji üretir?
+
+Üretilen güç, teknenin hızıyla belirgin şekilde artar. Örneğin [Spirit 2](/urun/spirit-2) için üretici verisi: 3–16 knot aralığında çalışır, 10 knot'ta yaklaşık 400 W, 16 knot'ta 1,8 kW'a kadar üretim. Daha yavaş seyirde üretim de düşer.
+
+> Hidrojenerasyon bedava enerji değildir; pervanenin sudaki direnci teknenizi bir miktar yavaşlatır. Ama limana dönüş için gereken enerjiyi yoldan toplamak, rüzgârsız kalma kaygısını ortadan kaldırır.
+
+## Hangi modellerde var?
+
+- [Spirit 1](/urun/spirit-1) ve [Spirit 2](/urun/spirit-2)
+- [Spirit 1.0 Evo](/urun/spirit-1-evo) (Spirit 1.0 Plus'ta yoktur)
+- [Navy 3.0](/urun/navy-3) ve [Navy 6.0 Evo](/urun/navy-6-evo)
+- [Pod Drive 1.0 Evo](/urun/pod-drive-1-evo)
+- X-Serisi
+
+## Kullanırken dikkat edilecekler
+
+- Hidrojenerasyonun çalışması için belli koşulların sağlanması gerekir (hız aralığı, motorun suda olması, uygun ayar). Ayrıntılar modelin kullanım kılavuzundadır.
+- Batarya zaten doluysa sistem şarj etmez.
+- Sığ sularda ve dalgalı havada pervanenin su altında kaldığından emin olun.
+
+## Kimin işine yarar?
+
+Asıl fayda, yelkenle uzun mesafe giden ve motoru limana giriş-çıkışta kullananlarındır. Günlük kısa seyirlerde fark küçüktür; çok günlük seyirlerde ise bataryayı karada şarj etme ihtiyacını azaltır.
+
+Yelkenliniz için hidrojenerasyonlu bir motor düşünüyorsanız [yelkenli motor seçimi yazımıza](/rehber/yelkenliye-elektrikli-motor-secimi) göz atın ya da [teklif isteyin](/teklif).

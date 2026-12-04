@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+.next
+out
+test
+*.md
+!README.md
+.env
+.env.*
+!.env.example
+public/api/fiyatlar.php

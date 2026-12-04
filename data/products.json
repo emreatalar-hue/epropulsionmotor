@@ -1,0 +1,2656 @@
+[
+ {
+  "id": "elite",
+  "slug": "elite",
+  "cat": "Kano & SUP",
+  "catKey": "kano",
+  "name": "eLite 500 W",
+  "img": "p/elite-1",
+  "gallery": [
+   "p/elite-1",
+   "p/elite-2",
+   "p/elite-3",
+   "p/elite-4-foto"
+  ],
+  "photo": "photo-elite",
+  "tag": "Kano, kayak, SUP, şişme bot ve dingi için en hafif ePropulsion.",
+  "intro": [
+   "eLite, bataryası gövdesine entegre edilmiş, tek elle takılıp sökülen ultra hafif bir dıştan takma motordur. Ayrı batarya ve kablo yoktur; motoru kıçtaki kelepçeye oturtup çalıştırmanız yeterlidir.",
+   "Katlanan yekesi taşıma sapı görevi görür, ağırlık katlanmış yekenin üzerinde dengelenir. Sport modda bir dakikaya kadar 750 W ek güç verir; dahil olan taşıma çantasıyla arabanın bagajına sığar."
+  ],
+  "keys": [
+   [
+    "500 W",
+    "Nominal güç"
+   ],
+   [
+    "6,7 kg",
+    "Motor ağırlığı"
+   ],
+   [
+    "378 Wh",
+    "Dahili batarya"
+   ]
+  ],
+  "feats": [
+   [
+    "Dahili batarya",
+    "378 Wh 25,2 V lityum iyon batarya ve akıllı batarya yönetimi motorun içinde."
+   ],
+   [
+    "Tek elle kurulum",
+    "Hızlı bağlanan kelepçe ile saniyeler içinde takılır ve sökülür."
+   ],
+   [
+    "Akıllı ekran",
+    "Anlık güç tüketimi ve batarya durumu ekranda."
+   ],
+   [
+    "USB-C çıkışı",
+    "Telefon ve küçük cihazları motor bataryasından şarj edin."
+   ],
+   [
+    "Esnek şarj",
+    "220 V şarj cihazı dahil; 12 V ve güneş paneli şarjı isteğe bağlı."
+   ],
+   [
+    "Taşıma çantası",
+    "Motor ile birlikte taşıma çantası gelir."
+   ]
+  ],
+  "specs": [
+   [
+    "Nominal güç",
+    "500 W"
+   ],
+   [
+    "Sport mod",
+    "750 W (1 dakikaya kadar)"
+   ],
+   [
+    "Motor ağırlığı",
+    "6,7 kg (standart) · 7,3 kg (uzun şaft)"
+   ],
+   [
+    "Kelepçe ile ağırlık",
+    "7,9 kg (standart) · 8,5 kg (uzun şaft)"
+   ],
+   [
+    "Batarya",
+    "378 Wh, 25,2 V lityum iyon, dahili"
+   ],
+   [
+    "Şarj",
+    "110–220 V AC dahil; 12 V DC ve güneş paneli isteğe bağlı"
+   ],
+   [
+    "Ayarlanabilir şaft boyu",
+    "282,5–401 mm (standart) · 432,5–551 mm (uzun)"
+   ],
+   [
+    "Trim",
+    "8°, 17°, 26°"
+   ],
+   [
+    "Yatırma açısı",
+    "75° · sığ su: 36°"
+   ],
+   [
+    "Dümen açısı",
+    "±70°"
+   ],
+   [
+    "Nominal devir",
+    "1450–1800 rpm"
+   ],
+   [
+    "Soğutma",
+    "Doğal su soğutma"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-5 °C – 55 °C"
+   ]
+  ],
+  "perf": {
+   "cond": "Tek kişi, 8 ft alüminyum dingi, toplam 117 kg, durgun su",
+   "rows": [
+    [
+     "250 W (yarım güç)",
+     "6,0 km/s",
+     "1 sa 30 dk",
+     "9,0 km"
+    ],
+    [
+     "500 W (tam güç)",
+     "7,5 km/s",
+     "45 dk",
+     "5,6 km"
+    ],
+    [
+     "750 W (sport)",
+     "8,3 km/s",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  "variants": [
+   {
+    "label": "Standart",
+    "path": "epropulsion-elite-500w-elektrikli-distan-takma-deniz-motoru-pmu1069",
+    "pid": "1069"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "spirit-1-plus",
+   "spirit-2",
+   "spirit-tasima-cantasi"
+  ],
+  "faq": [
+   {
+    "q": "Bataryası ne kadar gider?",
+    "a": "Üretici testinde (tek kişi, 8 ft dingi) yarım güçte (250 W) yaklaşık 1 saat 30 dakika ve 9 km, tam güçte (500 W) yaklaşık 45 dakika ve 5,6 km gider."
+   },
+   {
+    "q": "Hangi teknelere takılır?",
+    "a": "Kelepçesiyle kano, kayak, SUP, şişme bot ve 2–3 m dingilere takılır. 6,7 kg olduğu için tek elle takılıp sökülür."
+   },
+   {
+    "q": "Nasıl şarj edilir?",
+    "a": "Batarya motorun içindedir; dahil olan 220 V şarj cihazıyla prizden şarj edilir. 12 V ve güneş paneli şarj cihazı isteğe bağlıdır. USB-C çıkışıyla telefonunuzu da şarj edebilirsiniz."
+   }
+  ],
+  "videos": [
+   {
+    "id": "7rs6PLt4aSk",
+    "title": "ePropulsion eLite 500 W tanıtım"
+   }
+  ]
+ },
+ {
+  "id": "s1",
+  "slug": "spirit-1-plus",
+  "cat": "Taşınabilir",
+  "catKey": "tasinabilir",
+  "name": "Spirit 1.0 Plus",
+  "img": "p/spirit-1-plus-1",
+  "gallery": [
+   "p/spirit-1-plus-1",
+   "p/spirit-1-plus-2",
+   "p/spirit-1-plus-3-foto",
+   "p/spirit-1-plus-4-foto",
+   "p/spirit-1-plus-5-foto",
+   "p/spirit-1-plus-6-foto"
+  ],
+  "photo": "hero",
+  "tag": "Yat botu ve şişme botların klasiği: 3 HP gücünde, bataryası suda yüzer.",
+  "intro": [
+   "Spirit 1.0 Plus, 3 HP benzinli motora denk itki üreten 1 kW'lık taşınabilir bir elektrikli dıştan takma motordur. Motor ve batarya ayrı taşınır; toplamda yaklaşık 20 kg.",
+   "1.276 Wh'lik Spirit bataryası pozitif yüzerliğe sahiptir; suya düşse bile batmaz. Düşük güçte 129 km'ye varan menzil ile yat botu, şişme bot ve küçük kayıklar için gün boyu yeter."
+  ],
+  "keys": [
+   [
+    "1 kW",
+    "3 HP eşdeğeri"
+   ],
+   [
+    "1.276 Wh",
+    "Yüzen batarya"
+   ],
+   [
+    "129 km",
+    "Azami menzil"
+   ]
+  ],
+  "feats": [
+   [
+    "Yüzen batarya",
+    "Batarya pozitif yüzerliğe sahip; suya düşse bile batmaz."
+   ],
+   [
+    "Hızlı bağlantı",
+    "Batarya motorun üzerine oturur ve kilitlenir; ayrı kablo yok."
+   ],
+   [
+    "Uzun menzil",
+    "Düşük hızda 129 km'ye varan menzil."
+   ],
+   [
+    "Üç şaft boyu",
+    "Ekstra kısa, kısa ve uzun şaft seçenekleri."
+   ],
+   [
+    "Sessiz",
+    "Fırçasız DC motor; egzoz, koku ve titreşim yok."
+   ],
+   [
+    "Kolay taşıma",
+    "Motor ve batarya ayrı ayrı taşınır; taşıma çantası seti mevcut."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "1 kW, fırçasız DC"
+   ],
+   [
+    "Benzinli eşdeğeri",
+    "3 HP (itki bazlı, teorik)"
+   ],
+   [
+    "Motor ağırlığı",
+    "10,6 kg"
+   ],
+   [
+    "Batarya ağırlığı",
+    "8,7 kg"
+   ],
+   [
+    "Toplam ağırlık",
+    "~20 kg"
+   ],
+   [
+    "Batarya",
+    "1.276 Wh lityum iyon polimer, yüzer"
+   ],
+   [
+    "Azami hız",
+    "~10 km/s (1 kW)"
+   ],
+   [
+    "Menzil",
+    "35 W'ta ~129 km · 1 kW'ta ~12,5 km"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Yok (Evo sürümünde var)"
+   ]
+  ],
+  "perf": {
+   "cond": "Tek kişi, 12 ft alüminyum tekne, durgun göl suyu",
+   "rows": [
+    [
+     "35 W",
+     "3,5 km/s",
+     "—",
+     "~129 km"
+    ],
+    [
+     "1.000 W",
+     "~10 km/s",
+     "—",
+     "~12,5 km"
+    ]
+   ]
+  },
+  "variants": [
+   {
+    "label": "Ekstra kısa",
+    "path": "epropulsion-spirit-10-plus-1-kw-ekstra-kisa-saft-elektrikli-distan-takma-motor-pmu558",
+    "pid": "558"
+   },
+   {
+    "label": "Kısa",
+    "path": "epropulsion-spirit-10-plus-1-kw-kisa-saft-elektrikli-distan-takma-motor-pmu557",
+    "pid": "557"
+   },
+   {
+    "label": "Uzun",
+    "path": "epropulsion-spirit-10-plus-1-kw-uzun-saft-elektrikli-distan-takma-motor-pmu559",
+    "pid": "559"
+   }
+  ],
+  "d": 1,
+  "rel": [
+   "spirit-plus-batarya",
+   "spirit-tasima-cantasi",
+   "spirit-2"
+  ],
+  "faq": [
+   {
+    "q": "Batarya suya düşerse ne olur?",
+    "a": "Spirit bataryası pozitif yüzerliğe sahiptir; suya düşse bile batmaz."
+   },
+   {
+    "q": "Menzili ne kadar?",
+    "a": "Üretici testinde 35 W gibi çok düşük güçte yaklaşık 129 km, 1 kW tam güçte yaklaşık 12,5 km gider."
+   },
+   {
+    "q": "Hangi şaft boyunu seçmeliyim?",
+    "a": "Ayna yüksekliği 35 cm ve altıysa ekstra kısa, yaklaşık 38 cm ise kısa, 50 cm civarıysa uzun şaft seçin."
+   }
+  ],
+  "videos": [
+   {
+    "id": "Q2BUtqov2Qo",
+    "title": "Spirit 1.0 Plus 1 kW tanıtım"
+   },
+   {
+    "id": "hTYjqbL-nFc",
+    "title": "Spirit 1.0 Plus deneyimi"
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "slug": "spirit-2",
+  "cat": "Taşınabilir",
+  "catKey": "tasinabilir",
+  "name": "Spirit 2",
+  "img": "p/spirit-2-1",
+  "gallery": [
+   "p/spirit-2-1",
+   "p/spirit-2-2",
+   "p/spirit-2-3",
+   "p/spirit-2-4"
+  ],
+  "photo": "hero",
+  "new": true,
+  "tag": "Spirit'in iki kat güçlüsü: 2 kW sürekli, 3 kW boost, renkli ekran ve hidrojenerasyon.",
+  "intro": [
+   "Spirit 2, yeni nesil Spirit ailesinin güçlü üyesidir. 2 kW sürekli güç verir; yekeli sürümde boost moduyla 3 kW'a çıkar ve 21 km/s'ye kadar hız yapar.",
+   "1.539 Wh'lik bataryası hızlı şarj cihazıyla yaklaşık 2 saatte dolar; Type-C çıkışıyla cihazlarınızı da şarj eder. Yelkenlilerde hidrojenerasyon özelliği, yelkenle seyrederken bataryayı yeniden doldurur."
+  ],
+  "keys": [
+   [
+    "2 kW",
+    "Boost 3 kW"
+   ],
+   [
+    "1.539 Wh",
+    "Hızlı şarj 2 sa"
+   ],
+   [
+    "21 km/s",
+    "Boost azami hız"
+   ]
+  ],
+  "feats": [
+   [
+    "Renkli ekran",
+    "Güç, kalan süre ve batarya tam renkli ekranda."
+   ],
+   [
+    "Boost modu",
+    "Yekeli sürümde 3 kW'a kadar kısa süreli ek güç."
+   ],
+   [
+    "Hidrojenerasyon",
+    "3–16 knot arasında yelkenle seyrederken batarya şarjı."
+   ],
+   [
+    "Katlanır yeke",
+    "90° katlanan, dört kilit konumlu yeke ve 13,5 cm uzatma; taşıma sapı olarak da kullanılır."
+   ],
+   [
+    "Sığ su modu",
+    "Sığ suda trim konumu ve artırılmış yatırma açısı."
+   ],
+   [
+    "Güvenlik",
+    "Akıllı kill-switch ve entegre dümen kilidi."
+   ]
+  ],
+  "specs": [
+   [
+    "Nominal güç",
+    "2 kW"
+   ],
+   [
+    "Boost güç",
+    "3 kW (yalnızca yekeli sürüm)"
+   ],
+   [
+    "Motor ağırlığı",
+    "10,2 / 10,4 / 10,6 kg (XS / kısa / uzun)"
+   ],
+   [
+    "Kelepçe ile",
+    "12,7 / 13 / 13,2 kg"
+   ],
+   [
+    "Batarya",
+    "1.539 Wh, 10,4 kg, Type-C çıkışlı"
+   ],
+   [
+    "Batarya ömrü",
+    "%80 sağlıkta 1.000 döngü"
+   ],
+   [
+    "Şarj süresi",
+    "~8 saat standart · ~2 saat hızlı şarj"
+   ],
+   [
+    "Hidrojenerasyon",
+    "3–16 knot · 10 knot'ta ~400 W · 16 knot'ta 1,8 kW'a kadar"
+   ],
+   [
+    "Trim",
+    "0°, 7°, 14°, 21°"
+   ],
+   [
+    "Yatırma",
+    "70° veya 90° · sığ su 35°"
+   ],
+   [
+    "Dümen açısı",
+    "±90°"
+   ],
+   [
+    "Pervane",
+    "2 kanatlı kompozit, 240 mm çap"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-10 °C – 65 °C"
+   ]
+  ],
+  "perf": {
+   "cond": "Tek kişi, 11,5 ft alüminyum tekne (65 kg), tek batarya, durgun su",
+   "rows": [
+    [
+     "1.000 W",
+     "9,6 km/s",
+     "1 sa 48 dk",
+     "15,4 km"
+    ],
+    [
+     "2.000 W",
+     "17,5 km/s",
+     "54 dk",
+     "13 km"
+    ],
+    [
+     "3.000 W (boost)",
+     "21,0 km/s",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  "variants": [
+   {
+    "label": "Ekstra kısa",
+    "path": "epropulsion-spirit-2-ekstra-kisa-saft-elektrikli-distan-takma-motor-2-kw-pmu1220",
+    "pid": "1220"
+   },
+   {
+    "label": "Kısa şaft",
+    "path": "epropulsion-spirit-2-kisa-saft-elektrikli-distan-takma-motor-2-kw-pmu1219",
+    "pid": "1219"
+   },
+   {
+    "label": "Uzun şaft",
+    "path": "epropulsion-spirit-2-uzun-saft-elektrikli-distan-takma-motor-2-kw-pmu1221",
+    "pid": "1221"
+   }
+  ],
+  "d": 1,
+  "rel": [
+   "spirit-1",
+   "spirit-1-plus",
+   "navy-3"
+  ],
+  "faq": [
+   {
+    "q": "Boost modu nedir?",
+    "a": "Yekeli sürümde kısa süreli 3 kW'a kadar ek güç verir; akıntıya veya dalgaya karşı ya da kalkışta işe yarar. Üretici testinde boost ile ~21 km/s."
+   },
+   {
+    "q": "Batarya ne kadar sürede dolar?",
+    "a": "Standart şarj cihazıyla yaklaşık 8 saatte, hızlı şarj cihazıyla yaklaşık 2 saatte dolar."
+   },
+   {
+    "q": "Hidrojenerasyon nasıl çalışır?",
+    "a": "Yelkenle 3–16 knot arasında seyrederken pervane bataryayı şarj eder; 10 knot'ta yaklaşık 400 W, 16 knot'ta 1,8 kW'a kadar üretir."
+   }
+  ],
+  "videos": [
+   {
+    "id": "ZIYfsSSXXcE",
+    "title": "Spirit 2: güç ve taşınabilirlik"
+   },
+   {
+    "id": "40bGbGJo-YU",
+    "title": "Yeni Spirit serisi: batarya ve boost"
+   }
+  ]
+ },
+ {
+  "id": "s1n",
+  "slug": "spirit-1",
+  "cat": "Taşınabilir",
+  "catKey": "tasinabilir",
+  "name": "Spirit 1",
+  "img": "p/spirit-1-1",
+  "gallery": [
+   "p/spirit-1-1",
+   "p/spirit-1-2",
+   "p/spirit-1-3",
+   "p/spirit-1-4"
+  ],
+  "photo": "hero",
+  "new": true,
+  "tag": "Yeni nesil Spirit: 1 kW sürekli, 1,5 kW boost, renkli ekran ve 1.539 Wh batarya.",
+  "intro": [
+   "Spirit 1, yenilenen Spirit ailesinin 1 kW'lık modelidir. Spirit 2 ile aynı yeni gövdeyi, renkli ekranı ve 1.539 Wh'lik bataryayı paylaşır; yekeli sürümde boost moduyla 1,5 kW'a çıkar.",
+   "Motor kısa şaftta yalnızca 9,4 kg'dır. 500 W'ta yaklaşık 27 km menzil sunar; hızlı şarj cihazıyla batarya yaklaşık 2 saatte dolar. Yelkenlilerde hidrojenerasyon ile seyir sırasında batarya şarj edilebilir."
+  ],
+  "keys": [
+   [
+    "1 kW",
+    "Boost 1,5 kW"
+   ],
+   [
+    "1.539 Wh",
+    "Hızlı şarj 2 sa"
+   ],
+   [
+    "27 km",
+    "500 W'ta menzil"
+   ]
+  ],
+  "feats": [
+   [
+    "Renkli ekran",
+    "Güç, kalan süre ve batarya tam renkli ekranda."
+   ],
+   [
+    "Boost modu",
+    "Yekeli sürümde 1,5 kW'a kadar kısa süreli ek güç."
+   ],
+   [
+    "Hidrojenerasyon",
+    "3–16 knot arasında yelkenle seyrederken batarya şarjı."
+   ],
+   [
+    "Katlanır yeke",
+    "Dört kilit konumlu katlanır yeke; taşıma sapı olarak da kullanılır."
+   ],
+   [
+    "Type-C çıkışı",
+    "Bataryadan telefon ve küçük cihazları şarj edin."
+   ],
+   [
+    "Güvenlik",
+    "Akıllı kill-switch ve entegre dümen kilidi."
+   ]
+  ],
+  "specs": [
+   [
+    "Nominal güç",
+    "1 kW"
+   ],
+   [
+    "Boost güç",
+    "1,5 kW (yalnızca yekeli sürüm)"
+   ],
+   [
+    "Motor ağırlığı",
+    "9,2 / 9,4 / 9,6 kg (XS / kısa / uzun)"
+   ],
+   [
+    "Kelepçe ile",
+    "11,8 / 12 / 12,2 kg"
+   ],
+   [
+    "Batarya",
+    "1.539 Wh, 10,4 kg, Type-C çıkışlı"
+   ],
+   [
+    "Batarya ömrü",
+    "%80 sağlıkta 1.000 döngü"
+   ],
+   [
+    "Şarj süresi",
+    "~8 saat standart · ~2 saat hızlı şarj"
+   ],
+   [
+    "Hidrojenerasyon",
+    "3–16 knot arasında"
+   ],
+   [
+    "Trim",
+    "0°, 7°, 14°, 21°"
+   ],
+   [
+    "Yatırma",
+    "70° veya 90° · sığ su 35°"
+   ],
+   [
+    "Dümen açısı",
+    "±90°"
+   ],
+   [
+    "Pervane",
+    "2 kanatlı kompozit, 270 mm çap"
+   ],
+   [
+    "Şaft seçenekleri",
+    "Ekstra kısa, kısa, uzun (ekstra kısa yalnızca yekeli)"
+   ]
+  ],
+  "perf": {
+   "cond": "Tek kişi, 11,5 ft alüminyum tekne (65 kg), tek batarya, durgun su",
+   "rows": [
+    [
+     "500 W",
+     "8,5 km/s",
+     "3 sa 13 dk",
+     "27 km"
+    ],
+    [
+     "1.000 W",
+     "11,2 km/s",
+     "1 sa 37 dk",
+     "17 km"
+    ],
+    [
+     "1.500 W (boost)",
+     "13,5 km/s",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  "variants": [
+   {
+    "label": "Ekstra kısa",
+    "path": "epropulsion-spirit-1-ekstra-kisa-saft-elektrikli-distan-takma-deniz-motoru-ve-batarya-seti-1-kw-pmu1396",
+    "pid": "1396"
+   },
+   {
+    "label": "Kısa",
+    "path": "epropulsion-spirit-1-kisa-saft-elektrikli-distan-takma-deniz-motoru-ve-batarya-seti-1-kw-pmu1394",
+    "pid": "1394"
+   },
+   {
+    "label": "Uzun",
+    "path": "epropulsion-spirit-1-uzun-saft-elektrikli-distan-takma-deniz-motoru-ve-batarya-seti-1-kw-pmu1395",
+    "pid": "1395"
+   }
+  ],
+  "d": 1,
+  "rel": [
+   "spirit-2",
+   "spirit-1-plus",
+   "elite"
+  ],
+  "faq": [
+   {
+    "q": "Spirit 1.0 Plus'tan farkı ne?",
+    "a": "Yeni Spirit 1; daha büyük 1.539 Wh batarya, yekeli sürümde 1,5 kW boost, renkli ekran, hidrojenerasyon ve kısa şaftta 9,4 kg ile daha hafif motor sunar."
+   },
+   {
+    "q": "Menzili ne kadar?",
+    "a": "Üretici testinde 500 W'ta yaklaşık 27 km (3 saat 13 dakika), 1 kW tam güçte yaklaşık 17 km gider."
+   },
+   {
+    "q": "Sete neler dahil?",
+    "a": "Motor ve 1.539 Wh Spirit Battery Ultra sete dahildir. Ayrıntılı kutu içeriği mağaza sayfasında yer alır."
+   }
+  ],
+  "videos": [
+   {
+    "id": "40bGbGJo-YU",
+    "title": "Yeni Spirit 1: daha büyük batarya ve boost gücü"
+   }
+  ]
+ },
+ {
+  "id": "n3",
+  "slug": "navy-3",
+  "cat": "Orta güç",
+  "catKey": "orta",
+  "name": "Navy 3.0",
+  "img": "p/navy-3-1",
+  "gallery": [
+   "p/navy-3-1",
+   "p/navy-3-2",
+   "p/navy-3-3",
+   "p/navy-3-4"
+  ],
+  "photo": "photo-navy",
+  "tag": "4–6 metre tekneler ve yelkenliler için 6 HP gücünde elektrikli dıştan takma.",
+  "intro": [
+   "Navy 3.0, 6 HP benzinli motora denk itki sunan 3 kW'lık bir elektrikli dıştan takma motordur. Harici 48 V batarya ile çalıştığı için kapasiteyi teknenize ve kullanımınıza göre seçebilirsiniz.",
+   "Elektrikli start, ileri-geri yumuşak gaz ve çocuklar ya da kiralama için ayarlanabilir azami güç gibi özellikleriyle balıkçı tekneleri, kayıklar ve yelkenliler için güçlü ve sessiz bir çözümdür."
+  ],
+  "keys": [
+   [
+    "3 kW",
+    "6 HP eşdeğeri"
+   ],
+   [
+    "39–60 V",
+    "Giriş voltajı"
+   ],
+   [
+    "24,3 kg",
+    "Kısa şaft"
+   ]
+  ],
+  "feats": [
+   [
+    "Elektrikli start",
+    "İp çekmeye gerek yok."
+   ],
+   [
+    "Dijital ekran",
+    "Güç, kalan süre, batarya seviyesi ve voltaj."
+   ],
+   [
+    "Hidrojenerasyon",
+    "Yelkendeyken bataryayı şarj eder."
+   ],
+   [
+    "Ayarlanabilir güç",
+    "Çocuklar ve kiralık tekneler için azami güç sınırlanabilir."
+   ],
+   [
+    "Manyetik kill-switch",
+    "Acil durumda anında durdurma."
+   ],
+   [
+    "Esnek kontrol",
+    "Yeke, üstten veya yandan kumanda, çift motor kumandası seçenekleri."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "3 kW, fırçasız DC, doğrudan tahrik"
+   ],
+   [
+    "Benzinli eşdeğeri",
+    "6 HP (itki bazlı, teorik)"
+   ],
+   [
+    "Giriş voltajı",
+    "39–60 V"
+   ],
+   [
+    "Ağırlık",
+    "24,3 kg (kısa şaft) · 27,5 kg (uzun şaft)"
+   ],
+   [
+    "Pervane",
+    "10,2\" × 6,7\" 2 kanatlı kompozit"
+   ],
+   [
+    "Trim / yatırma",
+    "0°–80° arası 9 kademe"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Var"
+   ],
+   [
+    "Önerilen batarya",
+    "ePropulsion E-Serisi 48 V"
+   ]
+  ],
+  "note": "Teknik veriler ePropulsion'ın güncel Navy 3.0 Evo verileridir; mağazadaki sürümün ayrıntıları için ürün sayfasına bakın.",
+  "variants": [
+   {
+    "label": "Kısa şaft",
+    "path": "epropulsion-navy-30-kisa-saft-3-kw-elektrikli-distan-takma-deniz-motoru-pmu572",
+    "pid": "572"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "navy-6-evo",
+   "navy-batarya",
+   "navy-yeke-kolu"
+  ],
+  "faq": [
+   {
+    "q": "Hangi teknelere uygun?",
+    "a": "6 HP benzinliye denk itkisiyle 4–6 metre tekneler, balıkçı tekneleri ve yelkenliler için uygundur."
+   },
+   {
+    "q": "Batarya ile mi geliyor?",
+    "a": "Navy motorlar harici 48 V batarya ile çalışır. Sipariş içeriği için mağaza sayfasına bakın; önerilen batarya ePropulsion E-Serisi 48 V'dir."
+   },
+   {
+    "q": "Hidrojenerasyon var mı?",
+    "a": "Evet. Yelkenle seyrederken pervane bataryayı yeniden şarj eder."
+   }
+  ],
+  "videos": [
+   {
+    "id": "Aw3COZYyFuk",
+    "title": "ePropulsion Navy serisi"
+   }
+  ]
+ },
+ {
+  "id": "n6",
+  "slug": "navy-6-evo",
+  "cat": "Orta güç",
+  "catKey": "orta",
+  "name": "Navy 6.0 Evo",
+  "img": "p/navy-6-evo-1",
+  "gallery": [
+   "p/navy-6-evo-1",
+   "p/navy-6-evo-2",
+   "p/navy-6-evo-3",
+   "p/navy-6-evo-4"
+  ],
+  "photo": "photo-navy",
+  "new": true,
+  "tag": "9,9 HP benzinliye denk 6 kW güç; 5–7 metre tekneler ve yelkenliler için.",
+  "intro": [
+   "Navy 6.0 Evo, ePropulsion'ın 6 kW'lık dıştan takma motorudur ve 9,9 HP benzinli motora denk itki üretir. Harici 48 V E-Serisi bataryalarla çalışır; kapasiteyi teknenize göre seçersiniz.",
+   "Elektrikli start, ileri-geri yumuşak gaz, ayarlanabilir azami güç ve hidrojenerasyon ile günübirlik tekneler, balıkçı tekneleri ve yelkenliler için sessiz ve güçlü bir çözümdür. Kısa şaft modelde yeke kolu, gaz kolu ve batarya ayrıca satılır."
+  ],
+  "keys": [
+   [
+    "6 kW",
+    "9,9 HP eşdeğeri"
+   ],
+   [
+    "39–60 V",
+    "Giriş voltajı"
+   ],
+   [
+    "28,5 kg",
+    "Kısa şaft"
+   ]
+  ],
+  "feats": [
+   [
+    "Elektrikli start",
+    "İp çekmeye gerek yok."
+   ],
+   [
+    "Dijital ekran",
+    "Güç, kalan süre, batarya seviyesi ve voltaj."
+   ],
+   [
+    "Hidrojenerasyon",
+    "Yelkendeyken bataryayı şarj eder."
+   ],
+   [
+    "Ayarlanabilir güç",
+    "Çocuklar ve kiralık tekneler için azami güç sınırlanabilir."
+   ],
+   [
+    "Manyetik kill-switch",
+    "Acil durumda anında durdurma."
+   ],
+   [
+    "Esnek kontrol",
+    "Yeke, üstten veya yandan kumanda, çift motor kumandası."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "6 kW, fırçasız DC, doğrudan tahrik"
+   ],
+   [
+    "Benzinli eşdeğeri",
+    "9,9 HP (itki bazlı, teorik)"
+   ],
+   [
+    "Giriş voltajı",
+    "39–60 V"
+   ],
+   [
+    "Ağırlık",
+    "28,5 kg (kısa şaft) · 29,5 kg (uzun şaft)"
+   ],
+   [
+    "Pervane",
+    "12,6\" × 10,8\" 3 kanatlı kompozit (standart)"
+   ],
+   [
+    "Trim / yatırma",
+    "0°–80° arası 9 kademe"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Var"
+   ],
+   [
+    "Önerilen batarya",
+    "ePropulsion E-Serisi 48 V"
+   ],
+   [
+    "Kutu içeriği",
+    "Navy 6.0 Evo kısa şaft motor; yeke/gaz kolu ve batarya ayrıca satılır"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Kısa şaft",
+    "path": "epropulsion-navy-evo-60-kisa-saft-elektrikli-6-kw-distan-takma-deniz-motoru-pmu571",
+    "pid": "571"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "navy-batarya",
+   "navy-yeke-kolu",
+   "navy-3"
+  ],
+  "faq": [
+   {
+    "q": "Kutuda neler var?",
+    "a": "Kısa şaft siparişinde motor gelir; yeke kolu veya gaz kolu ve batarya ayrıca satılır."
+   },
+   {
+    "q": "Hangi teknelere uygun?",
+    "a": "9,9 HP benzinliye denk 6 kW gücüyle 5–7 metre motorlu tekneler ve 7–10 metre yelkenliler için uygundur."
+   },
+   {
+    "q": "Hangi bataryayı kullanmalıyım?",
+    "a": "ePropulsion E-Serisi 48 V bataryalar önerilir; kapasiteyi kullanım süresine göre birlikte seçebiliriz."
+   }
+  ],
+  "videos": [
+   {
+    "id": "Aw3COZYyFuk",
+    "title": "ePropulsion Navy serisi"
+   }
+  ]
+ },
+ {
+  "id": "x12",
+  "slug": "x12",
+  "cat": "X-Serisi",
+  "catKey": "yuksek",
+  "name": "X12",
+  "img": "p/x12-1",
+  "gallery": [
+   "p/x12-1",
+   "p/x12-2",
+   "p/x12-3",
+   "p/x12-4"
+  ],
+  "photo": "photo-x",
+  "tag": "12 kW, 96 V eSSA akıllı sistem, elektrikli dümen ve power trim.",
+  "intro": [
+   "X12, ePropulsion Smart System Architecture (eSSA) üzerine kurulu 12 kW'lık bir dıştan takma motordur. Entegre elektrikli dümen ve elektrikli trim/tilt ile kullanımı kolaydır.",
+   "IoT bağlantısı sayesinde tekneyi uygulama üzerinden uzaktan takip edebilir, durum ve geçmiş kullanım raporlarını görebilirsiniz. G102 serisi 96 V LiFePO4 bataryalarla çalışır."
+  ],
+  "keys": [
+   [
+    "12 kW",
+    "Güç"
+   ],
+   [
+    "96 V",
+    "eSSA sistem"
+   ],
+   [
+    "48 kg",
+    "S şaft"
+   ]
+  ],
+  "feats": [
+   [
+    "eSSA",
+    "Modüler, akıllı sistem mimarisi."
+   ],
+   [
+    "Elektrikli dümen",
+    "Entegre ±45° elektrikli dümen."
+   ],
+   [
+    "Power trim",
+    "-4° ile 61° arası elektrikli trim ve tilt."
+   ],
+   [
+    "Hidrojenerasyon",
+    "Seyir sırasında enerji geri kazanımı."
+   ],
+   [
+    "IoT takip",
+    "Uygulamadan konum, durum ve rapor."
+   ],
+   [
+    "Doğal soğutma",
+    "Ek soğutma devresi gerekmez."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "12 kW"
+   ],
+   [
+    "Sistem voltajı",
+    "96 V DC"
+   ],
+   [
+    "Ağırlık",
+    "48 kg (S şaft) · 50 kg (L şaft)"
+   ],
+   [
+    "Dümen",
+    "Entegre elektrikli, ±45°"
+   ],
+   [
+    "Trim / tilt",
+    "Elektrikli, -4° – 61°"
+   ],
+   [
+    "Soğutma",
+    "Doğal"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Var"
+   ],
+   [
+    "Bağlantı",
+    "ePropulsion IoT servisi"
+   ],
+   [
+    "Batarya",
+    "G102 serisi 96 V LiFePO4"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "X12",
+    "path": "epropulsion-x12-distan-takma-elektrikli-motor-12kw-pmu1070",
+    "pid": "1070"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "x20",
+   "x40",
+   "navy-3"
+  ],
+  "faq": [
+   {
+    "q": "Hangi bataryayla çalışır?",
+    "a": "G102 serisi 96 V LiFePO4 bataryalarla, eSSA akıllı sistem mimarisi üzerinden çalışır."
+   },
+   {
+    "q": "Dümen ve trim nasıl?",
+    "a": "Entegre elektrikli dümen (±45°) ve -4° ile 61° arası elektrikli trim/tilt vardır."
+   },
+   {
+    "q": "Tekneyi uzaktan izleyebilir miyim?",
+    "a": "Evet. IoT servisi ile konum, durum ve kullanım raporlarını uygulamadan takip edebilirsiniz."
+   }
+  ],
+  "videos": [
+   {
+    "id": "CbPVNVjmxlA",
+    "title": "X-Serisi elektrikli dıştan takma"
+   }
+  ]
+ },
+ {
+  "id": "x20",
+  "slug": "x20",
+  "cat": "X-Serisi",
+  "catKey": "yuksek",
+  "name": "X20",
+  "img": "p/x20-1",
+  "gallery": [
+   "p/x20-1",
+   "p/x20-2",
+   "p/x20-3",
+   "p/x20-4"
+  ],
+  "photo": "photo-x",
+  "tag": "20 kW gücünde, gezi ve günübirlik tekneler için akıllı elektrikli dıştan takma.",
+  "intro": [
+   "X20, X-Serisi'nin orta gücüdür: 20 kW, 96 V eSSA sistem, entegre elektrikli dümen ve power trim.",
+   "Günübirlik gezi tekneleri, su taksileri ve kiralama filoları için sessiz ve emisyonsuz bir alternatif. IoT servisiyle tekneyi uzaktan izleyebilirsiniz."
+  ],
+  "keys": [
+   [
+    "20 kW",
+    "Güç"
+   ],
+   [
+    "96 V",
+    "eSSA sistem"
+   ],
+   [
+    "79 kg",
+    "L şaft"
+   ]
+  ],
+  "feats": [
+   [
+    "eSSA",
+    "Modüler, akıllı sistem mimarisi."
+   ],
+   [
+    "Elektrikli dümen",
+    "Entegre ±45° elektrikli dümen."
+   ],
+   [
+    "Power trim",
+    "-4° ile 61° arası elektrikli trim ve tilt."
+   ],
+   [
+    "Hidrojenerasyon",
+    "Seyir sırasında enerji geri kazanımı."
+   ],
+   [
+    "IoT takip",
+    "Uygulamadan konum, durum ve rapor."
+   ],
+   [
+    "Doğal soğutma",
+    "Ek soğutma devresi gerekmez."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "20 kW"
+   ],
+   [
+    "Sistem voltajı",
+    "96 V DC"
+   ],
+   [
+    "Ağırlık",
+    "79 kg (L şaft) · 81 kg (XL şaft)"
+   ],
+   [
+    "Dümen",
+    "Entegre elektrikli, ±45°"
+   ],
+   [
+    "Trim / tilt",
+    "Elektrikli, -4° – 61°"
+   ],
+   [
+    "Soğutma",
+    "Doğal"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Var"
+   ],
+   [
+    "Bağlantı",
+    "ePropulsion IoT servisi"
+   ],
+   [
+    "Batarya",
+    "G102 serisi 96 V LiFePO4"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "X20",
+    "path": "epropulsion-x20-distan-takma-elektrikli-motor-20kw-pmu1071",
+    "pid": "1071"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "x12",
+   "x40",
+   "navy-3"
+  ],
+  "faq": [
+   {
+    "q": "Hangi bataryayla çalışır?",
+    "a": "G102 serisi 96 V LiFePO4 bataryalarla, eSSA akıllı sistem mimarisi üzerinden çalışır."
+   },
+   {
+    "q": "Hangi teknelere uygun?",
+    "a": "Günübirlik gezi tekneleri, RIB'ler, su taksileri ve kiralama filoları için tasarlanmıştır."
+   },
+   {
+    "q": "Tekneyi uzaktan izleyebilir miyim?",
+    "a": "Evet. IoT servisi ile konum, durum ve kullanım raporlarını uygulamadan takip edebilirsiniz."
+   }
+  ],
+  "videos": [
+   {
+    "id": "CbPVNVjmxlA",
+    "title": "X-Serisi elektrikli dıştan takma"
+   }
+  ]
+ },
+ {
+  "id": "x40",
+  "slug": "x40",
+  "cat": "X-Serisi",
+  "catKey": "yuksek",
+  "name": "X40",
+  "img": "p/x40-1",
+  "gallery": [
+   "p/x40-1",
+   "p/x40-2",
+   "p/x40-3",
+   "p/x40-4"
+  ],
+  "photo": "photo-x",
+  "tag": "Serinin amiral gemisi: 40 kW, kapalı devre sıvı soğutma, %88,2 aktarma verimi.",
+  "intro": [
+   "X40, ePropulsion'ın en güçlü dıştan takma motorudur. 40 kW güç, kapalı devre sıvı soğutma ve %88,2 aktarma verimiyle büyük gezi tekneleri ve ticari kullanım için tasarlanmıştır.",
+   "Diğer X modelleri gibi eSSA mimarisi, entegre elektrikli dümen, power trim, hidrojenerasyon ve IoT bağlantısı sunar."
+  ],
+  "keys": [
+   [
+    "40 kW",
+    "Güç"
+   ],
+   [
+    "%88,2",
+    "Aktarma verimi"
+   ],
+   [
+    "99 kg",
+    "L şaft"
+   ]
+  ],
+  "feats": [
+   [
+    "Sıvı soğutma",
+    "Kapalı devre sıvı soğutma ile sürekli yüksek güç."
+   ],
+   [
+    "Yüksek verim",
+    "%88,2 aktarma verimi."
+   ],
+   [
+    "Elektrikli dümen",
+    "Entegre ±45° elektrikli dümen."
+   ],
+   [
+    "Power trim",
+    "-4° ile 61° arası elektrikli trim ve tilt."
+   ],
+   [
+    "Hidrojenerasyon",
+    "Seyir sırasında enerji geri kazanımı."
+   ],
+   [
+    "IoT takip",
+    "Uygulamadan konum, durum ve rapor."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "40 kW"
+   ],
+   [
+    "Sistem voltajı",
+    "96 V DC"
+   ],
+   [
+    "Ağırlık",
+    "99 kg (L şaft) · 101,5 kg (XL şaft)"
+   ],
+   [
+    "Dümen",
+    "Entegre elektrikli, ±45°"
+   ],
+   [
+    "Trim / tilt",
+    "Elektrikli, -4° – 61°"
+   ],
+   [
+    "Soğutma",
+    "Kapalı devre sıvı"
+   ],
+   [
+    "Aktarma verimi",
+    "%88,2"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Var"
+   ],
+   [
+    "Batarya",
+    "G102 serisi 96 V LiFePO4"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "X40",
+    "path": "epropulsion-x40-distan-takma-elektrikli-motor-40kw-pmu1072",
+    "pid": "1072"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "x20",
+   "x12",
+   "navy-3"
+  ],
+  "faq": [
+   {
+    "q": "Nasıl soğutuluyor?",
+    "a": "Kapalı devre sıvı soğutma ile uzun süre yüksek güçte çalışabilir; aktarma verimi %88,2'dir."
+   },
+   {
+    "q": "Hangi bataryayla çalışır?",
+    "a": "G102 serisi 96 V LiFePO4 bataryalarla, eSSA akıllı sistem mimarisi üzerinden çalışır."
+   },
+   {
+    "q": "Dümen ve trim nasıl?",
+    "a": "Entegre elektrikli dümen (±45°) ve -4° ile 61° arası elektrikli trim/tilt vardır."
+   }
+  ],
+  "videos": [
+   {
+    "id": "iQbN6CeuSDI",
+    "title": "ePropulsion X40 tanıtım"
+   },
+   {
+    "id": "CbPVNVjmxlA",
+    "title": "X-Serisi elektrikli dıştan takma"
+   }
+  ]
+ },
+ {
+  "id": "bS",
+  "slug": "spirit-plus-batarya",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Spirit Plus yedek batarya",
+  "img": "p/spirit-plus-batarya-1",
+  "gallery": [
+   "p/spirit-plus-batarya-1",
+   "p/spirit-plus-batarya-2-foto"
+  ],
+  "tag": "İkinci batarya ile Spirit 1.0 Plus menzilini iki katına çıkarın.",
+  "intro": [
+   "Spirit 1.0 Plus ve Spirit 1.0 Evo ile uyumlu 1.276 Wh'lik yedek batarya. Pozitif yüzerliğe sahiptir; suya düşse bile batmaz.",
+   "Yanınızda ikinci bir batarya bulundurarak gün içinde dur-kalk yapmadan menzilinizi iki katına çıkarabilirsiniz."
+  ],
+  "keys": [
+   [
+    "1.276 Wh",
+    "Kapasite"
+   ],
+   [
+    "8,7 kg",
+    "Ağırlık"
+   ],
+   [
+    "Yüzer",
+    "Pozitif yüzerlik"
+   ]
+  ],
+  "feats": [
+   [
+    "Yüzer gövde",
+    "Suya düşse bile batmaz."
+   ],
+   [
+    "Hızlı değişim",
+    "Saniyeler içinde motora takılır."
+   ],
+   [
+    "Tam uyum",
+    "Spirit 1.0 Plus ve Evo ile."
+   ]
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "1.276 Wh"
+   ],
+   [
+    "Tip",
+    "Lityum iyon polimer"
+   ],
+   [
+    "Ağırlık",
+    "8,7 kg"
+   ],
+   [
+    "Uyumlu motorlar",
+    "Spirit 1.0 Plus · Spirit 1.0 Evo"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Batarya",
+    "path": "epropulsion-spirit-plus-yedek-batarya-pmu567",
+    "pid": "567"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "spirit-1-plus",
+   "spirit-tasima-cantasi",
+   "navy-batarya"
+  ],
+  "faq": [
+   {
+    "q": "Hangi motorlarla uyumlu?",
+    "a": "Spirit 1.0 Plus ve Spirit 1.0 Evo ile uyumludur."
+   },
+   {
+    "q": "Suya düşerse batar mı?",
+    "a": "Hayır, pozitif yüzerliğe sahiptir; suya düşse bile batmaz."
+   },
+   {
+    "q": "Kapasitesi ve ağırlığı ne?",
+    "a": "1.276 Wh kapasiteli lityum iyon polimer bataryadır, 8,7 kg ağırlığındadır."
+   }
+  ],
+  "videos": [
+   {
+    "id": "hTYjqbL-nFc",
+    "title": "Spirit 1.0 Plus deneyimi"
+   }
+  ]
+ },
+ {
+  "id": "bN",
+  "slug": "navy-batarya",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Navy 3.0 – 6.0 bataryası",
+  "img": "p/navy-batarya-1",
+  "gallery": [
+   "p/navy-batarya-1"
+  ],
+  "tag": "Navy motorlar için 48 V ePropulsion bataryası.",
+  "intro": [
+   "Navy 3.0 ve Navy 6.0 motorlar için önerilen 48 V ePropulsion bataryası. Motorla iletişim kurarak kalan süre ve batarya seviyesinin ekranda doğru gösterilmesini sağlar.",
+   "Kapasite ve teknik ayrıntılar için mağazadaki ürün sayfasına bakın."
+  ],
+  "keys": [
+   [
+    "48 V",
+    "Sistem voltajı"
+   ],
+   [
+    "Navy",
+    "3.0 / 6.0 uyumlu"
+   ],
+   [
+    "LiFePO4",
+    "Kimya"
+   ]
+  ],
+  "feats": [
+   [
+    "Tam uyum",
+    "Navy motorlarla haberleşir, ekranda doğru veri."
+   ],
+   [
+    "Uzun ömür",
+    "LiFePO4 kimya."
+   ],
+   [
+    "Güvenli",
+    "Entegre batarya yönetim sistemi."
+   ]
+  ],
+  "specs": [
+   [
+    "Voltaj",
+    "48 V"
+   ],
+   [
+    "Uyumlu motorlar",
+    "Navy 3.0 · Navy 6.0"
+   ],
+   [
+    "Kapasite",
+    "Mağaza sayfasında"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Batarya",
+    "path": "epropulsion-navy-30-60-batarya-pmu570",
+    "pid": "570"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "navy-3",
+   "navy-yeke-kolu",
+   "spirit-plus-batarya"
+  ],
+  "faq": [
+   {
+    "q": "Voltajı nedir?",
+    "a": "48 V'luk ePropulsion bataryasıdır."
+   },
+   {
+    "q": "Hangi motorlarla uyumlu?",
+    "a": "Navy 3.0 ve Navy 6.0 motorlar ile uyumludur."
+   },
+   {
+    "q": "Kapasitesi ne kadar?",
+    "a": "Kapasite ve güncel teknik bilgi için mağazadaki ürün sayfasına bakın veya WhatsApp'tan sorun."
+   }
+  ],
+  "videos": [
+   {
+    "id": "Aw3COZYyFuk",
+    "title": "ePropulsion Navy serisi"
+   }
+  ]
+ },
+ {
+  "id": "tN",
+  "slug": "navy-yeke-kolu",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Navy yeke kolu",
+  "img": "p/navy-yeke-kolu-1",
+  "gallery": [
+   "p/navy-yeke-kolu-1",
+   "p/navy-yeke-kolu-2-foto"
+  ],
+  "tag": "Navy motoru doğrudan kıçtan, yekeyle kullanmak için.",
+  "intro": [
+   "Navy motorlar için ekranlı yeke kolu. Gazı ileri ve geri yönde yumuşakça kontrol eder; güç, kalan süre ve batarya bilgisi yeke üzerindeki ekranda görünür."
+  ],
+  "keys": [
+   [
+    "Ekranlı",
+    "Dijital gösterge"
+   ],
+   [
+    "Navy",
+    "3.0 / 6.0 uyumlu"
+   ],
+   [
+    "İleri-geri",
+    "Yumuşak gaz"
+   ]
+  ],
+  "feats": [
+   [
+    "Dijital ekran",
+    "Güç, kalan süre ve batarya seviyesi."
+   ],
+   [
+    "Kolay kullanım",
+    "Sağ ve sol el ile kullanılabilir gaz."
+   ],
+   [
+    "Kill-switch",
+    "Manyetik acil durdurma ile."
+   ]
+  ],
+  "specs": [
+   [
+    "Uyumlu motorlar",
+    "Navy 3.0 · Navy 6.0"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Yeke",
+    "path": "epropulsion-navy-yeke-kolu-pmu568",
+    "pid": "568"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "navy-3",
+   "navy-batarya",
+   "spirit-2"
+  ],
+  "faq": [
+   {
+    "q": "Gaz kolundan farkı ne?",
+    "a": "Yeke kolu motoru doğrudan kıçtan kullanmak içindir; gaz kolu ise teknenin konsoluna monte edilir."
+   },
+   {
+    "q": "Hangi motorlarla uyumlu?",
+    "a": "Navy 3.0 ve Navy 6.0 motorlar ile uyumludur."
+   },
+   {
+    "q": "Ekranı var mı?",
+    "a": "Evet; güç, kalan süre ve batarya bilgisini gösteren dijital ekranı vardır."
+   }
+  ],
+  "videos": [
+   {
+    "id": "Aw3COZYyFuk",
+    "title": "ePropulsion Navy serisi"
+   }
+  ]
+ },
+ {
+  "id": "bag",
+  "slug": "spirit-tasima-cantasi",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Spirit 1.0 taşıma çantası seti",
+  "img": "p/spirit-tasima-cantasi-1",
+  "gallery": [
+   "p/spirit-tasima-cantasi-1",
+   "p/spirit-tasima-cantasi-2"
+  ],
+  "tag": "Motor ve batarya için iki çantalık taşıma seti.",
+  "intro": [
+   "Spirit 1.0 Plus ve Evo motorunuzu ve bataryasını güvenle taşımak için iki parçalı çanta seti: uzun motor çantası ve sırt çantası tipi batarya çantası."
+  ],
+  "keys": [
+   [
+    "2 çanta",
+    "Motor + batarya"
+   ],
+   [
+    "Spirit",
+    "1.0 Plus / Evo"
+   ],
+   [
+    "Sırt çantası",
+    "Batarya için"
+   ]
+  ],
+  "feats": [
+   [
+    "Motor çantası",
+    "Motoru şaftıyla birlikte koruyan uzun çanta."
+   ],
+   [
+    "Batarya çantası",
+    "Sırtta taşınan batarya çantası."
+   ],
+   [
+    "Koruma",
+    "Taşıma ve depolamada çizilmeye karşı."
+   ]
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "Motor çantası + batarya çantası"
+   ],
+   [
+    "Uyumlu",
+    "Spirit 1.0 Plus · Spirit 1.0 Evo"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Set",
+    "path": "epropulsion-spirit-10-motor-ve-batarya-tasima-cantasi-seti-pmu562",
+    "pid": "562"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "spirit-1-plus",
+   "spirit-plus-batarya",
+   "elite"
+  ],
+  "faq": [
+   {
+    "q": "Sette neler var?",
+    "a": "Uzun motor çantası ve sırt çantası tipi batarya çantası olmak üzere iki çanta vardır."
+   },
+   {
+    "q": "Hangi motorlarla uyumlu?",
+    "a": "Spirit 1.0 Plus ve Spirit 1.0 Evo ile uyumludur."
+   },
+   {
+    "q": "Ne işe yarar?",
+    "a": "Motoru ve bataryayı arabaya, bota taşırken ve depolarken çizilmeye ve darbelere karşı korur."
+   }
+  ],
+  "videos": [
+   {
+    "id": "hTYjqbL-nFc",
+    "title": "Spirit 1.0 Plus deneyimi"
+   }
+  ]
+ },
+ {
+  "id": "s1e",
+  "slug": "spirit-1-evo",
+  "cat": "Taşınabilir",
+  "catKey": "tasinabilir",
+  "name": "Spirit 1.0 Evo",
+  "img": "p/spirit-1-evo-1",
+  "gallery": [
+   "p/spirit-1-evo-1",
+   "p/spirit-1-evo-2",
+   "p/spirit-1-evo-3"
+  ],
+  "photo": "hero",
+  "tag": "Hidrojenerasyonlu 1 kW Spirit: yekeli ya da uzaktan kumandalı, yüzen 1.276 Wh batarya ile.",
+  "intro": [
+   "Spirit 1.0 Evo, 3 HP benzinli motora denk 1 kW'lık doğrudan tahrikli (direct drive) bir elektrikli dıştan takma motordur. Spirit 1.0 Plus'tan farklı olarak hidrojenerasyon özelliğine sahiptir: yelkenle seyrederken bataryayı şarj eder.",
+   "Yekeli sürümde Evo Tiller, uzaktan kumandalı (Remote) sürümde Evo Top Mount kumanda ile gelir; 1.276 Wh yüzebilir lityum batarya ve 220 V şarj cihazı pakete dahildir."
+  ],
+  "keys": [
+   [
+    "1 kW",
+    "3 HP eşdeğeri"
+   ],
+   [
+    "1.276 Wh",
+    "Yüzen batarya"
+   ],
+   [
+    "Var",
+    "Hidrojenerasyon"
+   ]
+  ],
+  "feats": [
+   [
+    "Hidrojenerasyon",
+    "Yelken altında bataryayı yeniden şarj eder."
+   ],
+   [
+    "Doğrudan tahrik",
+    "Dişli kutusu yok; daha az hareketli parça, daha sessiz."
+   ],
+   [
+    "İki kumanda seçeneği",
+    "Evo Tiller (yeke) veya Evo Top Mount (uzaktan)."
+   ],
+   [
+    "Yüzen batarya",
+    "1.276 Wh lityum batarya suya düşse bile batmaz."
+   ],
+   [
+    "Şarj cihazı dahil",
+    "220 V şarj cihazı pakette."
+   ],
+   [
+    "İki şaft boyu",
+    "Kısa 62,5 cm, uzun 75 cm."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "1 kW (3 HP eşdeğeri)"
+   ],
+   [
+    "Tahrik",
+    "Doğrudan tahrik (direct drive)"
+   ],
+   [
+    "Batarya",
+    "1.276 Wh yüzebilir lityum"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Var"
+   ],
+   [
+    "Kumanda",
+    "Evo Tiller (yeke) · Evo Top Mount (remote)"
+   ],
+   [
+    "Şaft boyu",
+    "Kısa 62,5 cm · Uzun 75 cm"
+   ],
+   [
+    "Pakette",
+    "Motor, batarya, kumanda ünitesi, 220 V şarj cihazı"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Yeke · kısa",
+    "path": "epropulsion-spirit-10-evo-1-kw-kisa-saft-elektrikli-distan-takma-motor-pmu617",
+    "pid": "617"
+   },
+   {
+    "label": "Yeke · uzun",
+    "path": "epropulsion-spirit-10-evo-1-kw-uzun-saft-elektrikli-distan-takma-motor-pmu618",
+    "pid": "618"
+   },
+   {
+    "label": "Remote · kısa",
+    "path": "epropulsion-spirit-10-evo-remote-1-kw-kisa-saft-elektrikli-distan-takma-motor-pmu620",
+    "pid": "620"
+   },
+   {
+    "label": "Remote · uzun",
+    "path": "epropulsion-spirit-10-evo-remote-1-kw-uzun-saft-elektrikli-distan-takma-motor-pmu619",
+    "pid": "619"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "spirit-1",
+   "spirit-1-plus",
+   "spirit-2"
+  ],
+  "vlabel": "Model",
+  "faq": [
+   {
+    "q": "Spirit 1.0 Plus'tan farkı ne?",
+    "a": "Aynı 1 kW güç ve 1.276 Wh yüzen batarya; ek olarak hidrojenerasyon (yelkendeyken şarj) ve Evo kumanda sistemi vardır."
+   },
+   {
+    "q": "Yekeli mi, Remote mu almalıyım?",
+    "a": "Motoru kıçtan kullanacaksanız yekeli (Evo Tiller), teknenin konsolundan kullanacaksanız Remote (Evo Top Mount) sürümü seçin."
+   },
+   {
+    "q": "Pakete neler dahil?",
+    "a": "Motor, 1.276 Wh yüzebilir lityum batarya, kumanda ünitesi ve 220 V şarj cihazı pakete dahildir."
+   }
+  ],
+  "videos": [
+   {
+    "id": "9PMOfZYZamw",
+    "title": "Spirit 1.0 Evo 1 kW tanıtım"
+   },
+   {
+    "id": "4u5gQMsn45E",
+    "title": "Spirit Evo serisi"
+   }
+  ]
+ },
+ {
+  "id": "pod",
+  "slug": "pod-drive-1-evo",
+  "cat": "Pod sürücü",
+  "catKey": "pod",
+  "name": "Pod Drive 1.0 Evo",
+  "img": "p/pod-drive-1-evo-1",
+  "gallery": [
+   "p/pod-drive-1-evo-1",
+   "p/pod-drive-1-evo-2",
+   "p/pod-drive-1-evo-3"
+  ],
+  "tag": "Yelkenliler ve küçük tekneler için 1 kW, dişlisiz doğrudan tahrikli elektrikli pod sürücü.",
+  "intro": [
+   "Pod Drive 1.0 Evo, gerekli torku dişli kutusu olmadan sağlayan doğrudan tahrikli motora sahip 1 kW giriş gücünde bir elektrikli pod sürücü sistemidir. Daha az hareketli parça ve basit mekanik yapı; daha küçük boyut, daha az gürültü ve daha yüksek güvenilirlik demektir.",
+   "Hidrojenerasyon özelliği, tekne rüzgârla ilerlerken üretilen enerjiyi yakalayarak bataryaya geri yükler. Kontrol ünitesi ve batarya fiyata dahil değildir."
+  ],
+  "keys": [
+   [
+    "1 kW",
+    "Giriş gücü"
+   ],
+   [
+    "Dişlisiz",
+    "Doğrudan tahrik"
+   ],
+   [
+    "Var",
+    "Hidrojenerasyon"
+   ]
+  ],
+  "feats": [
+   [
+    "Doğrudan tahrik",
+    "Dişli kutusu gerektirmez."
+   ],
+   [
+    "Sessiz",
+    "Daha az hareketli parça, daha az gürültü."
+   ],
+   [
+    "Hidrojenerasyon",
+    "Seyir halinde şarj; fosil yakıtla şarjı azaltır."
+   ]
+  ],
+  "specs": [
+   [
+    "Giriş gücü",
+    "1 kW"
+   ],
+   [
+    "Tahrik",
+    "Doğrudan tahrik, dişli kutusu yok"
+   ],
+   [
+    "Hidrojenerasyon",
+    "Var"
+   ],
+   [
+    "Kullanım",
+    "Yelkenliler ve küçük su taşıtları"
+   ],
+   [
+    "Pakette",
+    "Pod motor; kontrol ünitesi ve batarya dahil değildir"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Pod Drive",
+    "path": "epropulsion-pod-drive-10-evo-pmu560",
+    "pid": "560"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "spirit-1-evo",
+   "navy-3",
+   "spirit-2"
+  ],
+  "faq": [
+   {
+    "q": "Fiyata neler dahil?",
+    "a": "Pod motor dahildir; kontrol ünitesi ve akü fiyata dahil değildir."
+   },
+   {
+    "q": "Dişlisiz tahrikin avantajı ne?",
+    "a": "Dişli kutusu olmadığı için daha az hareketli parça, daha az gürültü ve daha yüksek güvenilirlik sağlar."
+   },
+   {
+    "q": "Hidrojenerasyon var mı?",
+    "a": "Evet. Tekne rüzgârla ilerlerken üretilen enerjiyi yakalayıp bataryaya geri yükler."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "vaq",
+  "slug": "vaquita",
+  "cat": "Kano & SUP",
+  "catKey": "kano",
+  "name": "Vaquita SUP & kano motoru",
+  "img": "p/vaquita-1",
+  "gallery": [
+   "p/vaquita-1"
+  ],
+  "tag": "SUP, kano ve kayak için 300 W'lık, kablosuz kumandalı elektrikli motor.",
+  "intro": [
+   "Vaquita, SUP ve kanolar için tasarlanmış kompakt bir elektrikli motordur. 300 W'lık motoru kullanıcıyı 9 km/s (5 knot) hıza kadar çıkarır ve bu hızda yaklaşık 70 dakika seyir sağlar.",
+   "Hızın yarısında seyir süresi yaklaşık 5 saate çıkar. Kablosuz uzaktan kumandası ile hız kademelerini elinizden ayarlayabilirsiniz."
+  ],
+  "keys": [
+   [
+    "300 W",
+    "Motor gücü"
+   ],
+   [
+    "9 km/s",
+    "Azami hız"
+   ],
+   [
+    "~5 saat",
+    "Yarım hızda"
+   ]
+  ],
+  "feats": [
+   [
+    "Kablosuz kumanda",
+    "8 hız kademesi, tek tuşla kapatma."
+   ],
+   [
+    "Uzun süre",
+    "Yarım hızda ~5 saat seyir."
+   ],
+   [
+    "Hafif ve kompakt",
+    "SUP ve kanoya kolay montaj."
+   ]
+  ],
+  "specs": [
+   [
+    "Güç",
+    "300 W"
+   ],
+   [
+    "Azami hız",
+    "9 km/s (5 knot)"
+   ],
+   [
+    "Tam hızda süre",
+    "~70 dakika"
+   ],
+   [
+    "Yarım hızda süre",
+    "~5 saat"
+   ],
+   [
+    "Kumanda",
+    "Kablosuz, 8 hız kademesi"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Vaquita",
+    "path": "epropulsion-vaquita-elektrikli-sup-kano-motoru-pmu573",
+    "pid": "573"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "vaquita-batarya",
+   "vaquita-kumanda",
+   "elite"
+  ],
+  "faq": [
+   {
+    "q": "Ne kadar süre gider?",
+    "a": "9 km/s (5 knot) azami hızda yaklaşık 70 dakika, bu hızın yarısında yaklaşık 5 saat gider."
+   },
+   {
+    "q": "Nasıl kontrol edilir?",
+    "a": "Kablosuz uzaktan kumanda ile 8 hız kademesinde ayarlanır; tek tuşla kapatılır."
+   },
+   {
+    "q": "Yedek batarya var mı?",
+    "a": "Evet, Vaquita yedek bataryası ayrı ürün olarak satılır; ikinci bataryayla suda kalma süreniz uzar."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "swim",
+  "slug": "swimn-s1",
+  "cat": "Kano & SUP",
+  "catKey": "kano",
+  "name": "Swimn S1 yüzme tahtası",
+  "img": "p/swimn-s1-1",
+  "gallery": [
+   "p/swimn-s1-1"
+  ],
+  "tag": "Çocuklar için akülü yüzme tahtası: 4 km/s hız, 5,5 kgf itki, IP67 su geçirmez.",
+  "intro": [
+   "SWIMN S1, çocukların daha hızlı ve daha uzağa, çok daha eğlenceli bir şekilde yüzmesine yardımcı olan elektrikli bir yüzme tahtasıdır.",
+   "Büyük çalıştırma tuşları, cilt dostu panel, kaymaz dokulu EVA köpük tutuş ve V şeklinde ergonomik yolluk tasarımı vardır. Çıkarılabilir nozul ile havuzda su tabancasına dönüşür."
+  ],
+  "keys": [
+   [
+    "4 km/s",
+    "Hız"
+   ],
+   [
+    "5,5 kgf",
+    "İtki"
+   ],
+   [
+    "IP67",
+    "Su geçirmez"
+   ]
+  ],
+  "feats": [
+   [
+    "Kolay kullanım",
+    "Büyük çalıştırma tuşları."
+   ],
+   [
+    "Rahat tutuş",
+    "Dokulu EVA köpük ve cilt dostu panel."
+   ],
+   [
+    "Su tabancası",
+    "Çıkarılabilir nozul ile havuz oyunları."
+   ]
+  ],
+  "specs": [
+   [
+    "Hız",
+    "4 km/s"
+   ],
+   [
+    "İtki",
+    "5,5 kgf"
+   ],
+   [
+    "Su geçirmezlik",
+    "IP67"
+   ],
+   [
+    "Özellik",
+    "Çıkarılabilir su tabancası nozulu"
+   ],
+   [
+    "Kullanıcı",
+    "Çocuklar ve yüzme eğitimi"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Swimn S1",
+    "path": "epropulsion-s1-akulu-yuzme-tahtasi-swimn-pmu578",
+    "pid": "578"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "vaquita",
+   "elite",
+   "spirit-1"
+  ],
+  "faq": [
+   {
+    "q": "Ne kadar hızlı gider?",
+    "a": "4 km/s hıza ve 5,5 kgf itkiye sahiptir; çocukların daha hızlı ve daha uzağa yüzmesine yardımcı olur."
+   },
+   {
+    "q": "Su geçirmez mi?",
+    "a": "Evet, IP67 sınıfında su geçirmezdir."
+   },
+   {
+    "q": "Su tabancası özelliği nedir?",
+    "a": "Çıkarılabilir nozulu takıldığında havuz oyunları için su tabancasına dönüşür."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "vbat",
+  "slug": "vaquita-batarya",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Vaquita yedek batarya",
+  "img": "p/vaquita-batarya-1",
+  "gallery": [
+   "p/vaquita-batarya-1"
+  ],
+  "tag": "Vaquita elektrikli SUP ve kano motoru için yedek batarya.",
+  "intro": [
+   "ePropulsion Vaquita elektrikli motor için yedek batarya. İkinci bataryayla suda kalma sürenizi uzatın."
+  ],
+  "keys": [
+   [
+    "Vaquita",
+    "Uyumlu"
+   ],
+   [
+    "Yedek",
+    "İkinci batarya"
+   ],
+   [
+    "ePropulsion",
+    "Orijinal"
+   ]
+  ],
+  "feats": [
+   [
+    "Daha uzun süre",
+    "İkinci batarya ile kullanım süresini uzatın."
+   ],
+   [
+    "Orijinal",
+    "ePropulsion orijinal yedek parça."
+   ],
+   [
+    "Kolay değişim",
+    "Vaquita gövdesine takılır."
+   ]
+  ],
+  "specs": [
+   [
+    "Uyumlu",
+    "ePropulsion Vaquita"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Batarya",
+    "path": "epropulsion-vaquita-yedek-aku-pmu561",
+    "pid": "561"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "vaquita",
+   "vaquita-sarj",
+   "vaquita-kumanda"
+  ],
+  "faq": [
+   {
+    "q": "Hangi motorla uyumlu?",
+    "a": "ePropulsion Vaquita elektrikli SUP ve kano motoru ile uyumludur."
+   },
+   {
+    "q": "Neden yedek batarya almalıyım?",
+    "a": "İkinci batarya ile suda kalma süreniz iki katına çıkar; biri biterken diğeriyle devam edersiniz."
+   },
+   {
+    "q": "Nasıl şarj edilir?",
+    "a": "Vaquita şarj cihazı (25,2 V / 7 A) ile şarj edilir."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "vsarj",
+  "slug": "vaquita-sarj",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Vaquita şarj cihazı",
+  "img": "p/vaquita-sarj-1",
+  "gallery": [
+   "p/vaquita-sarj-1"
+  ],
+  "tag": "Vaquita bataryası için 25,2 V / 7 A şarj cihazı.",
+  "intro": [
+   "ePropulsion Vaquita elektrikli motor bataryası için orijinal şarj cihazı."
+  ],
+  "keys": [
+   [
+    "25,2 V",
+    "Çıkış voltajı"
+   ],
+   [
+    "7 A",
+    "Çıkış akımı"
+   ],
+   [
+    "Vaquita",
+    "Uyumlu"
+   ]
+  ],
+  "feats": [
+   [
+    "Orijinal",
+    "ePropulsion orijinal şarj cihazı."
+   ],
+   [
+    "Yedek",
+    "Tekne ve ev için ikinci şarj cihazı."
+   ],
+   [
+    "Uyumlu",
+    "Vaquita bataryası."
+   ]
+  ],
+  "specs": [
+   [
+    "Çıkış",
+    "25,2 V DC / 7 A"
+   ],
+   [
+    "Uyumlu",
+    "ePropulsion Vaquita"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Şarj cihazı",
+    "path": "epropulsion-su-kano-motoru-batarya-sarj-cihazi-vaquita-pmu565",
+    "pid": "565"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "vaquita",
+   "vaquita-batarya",
+   "vaquita-kumanda"
+  ],
+  "faq": [
+   {
+    "q": "Çıkış değerleri nedir?",
+    "a": "25,2 V DC / 7 A çıkış verir."
+   },
+   {
+    "q": "Hangi bataryayla uyumlu?",
+    "a": "ePropulsion Vaquita motor bataryası ile uyumludur."
+   },
+   {
+    "q": "Neden ikinci şarj cihazı?",
+    "a": "Birini teknede, birini evde tutarak bataryayı her yerde şarj edebilirsiniz."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "vkum",
+  "slug": "vaquita-kumanda",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Vaquita uzaktan kumanda",
+  "img": "p/vaquita-kumanda-1",
+  "gallery": [
+   "p/vaquita-kumanda-1"
+  ],
+  "tag": "Vaquita için 8 hız kademeli yedek kablosuz uzaktan kumanda.",
+  "intro": [
+   "ePropulsion Vaquita elektrikli motor için yedek kablosuz uzaktan kumanda. 8 farklı hız ayarı yapabilir, tek tuşla motoru kapatabilirsiniz."
+  ],
+  "keys": [
+   [
+    "8",
+    "Hız kademesi"
+   ],
+   [
+    "Kablosuz",
+    "Bağlantı"
+   ],
+   [
+    "Tek tuş",
+    "Kapatma"
+   ]
+  ],
+  "feats": [
+   [
+    "8 hız",
+    "Hızı elinizden kademeli ayarlayın."
+   ],
+   [
+    "Güvenlik",
+    "Tek tuşla motoru kapatın."
+   ],
+   [
+    "Kablosuz",
+    "SUP ve kanoda serbest kullanım."
+   ]
+  ],
+  "specs": [
+   [
+    "Hız kademesi",
+    "8"
+   ],
+   [
+    "Kapatma",
+    "Tek tuş"
+   ],
+   [
+    "Uyumlu",
+    "ePropulsion Vaquita"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Kumanda",
+    "path": "epropulsion-vaquita-elektrikli-motor-icin-uzaktan-kumanda-pmu566",
+    "pid": "566"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "vaquita",
+   "vaquita-batarya",
+   "vaquita-sarj"
+  ],
+  "faq": [
+   {
+    "q": "Kaç hız kademesi var?",
+    "a": "8 farklı hız kademesi vardır."
+   },
+   {
+    "q": "Motoru hızlıca durdurabilir miyim?",
+    "a": "Evet, tek tuşla motoru kapatabilirsiniz."
+   },
+   {
+    "q": "Hangi motorla uyumlu?",
+    "a": "ePropulsion Vaquita elektrikli motor ile uyumlu yedek kablosuz kumandadır."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "ssarj12",
+  "slug": "spirit-sarj-12v",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Spirit 1.0 Plus 12 V şarj cihazı",
+  "img": "p/spirit-sarj-12v-1",
+  "gallery": [
+   "p/spirit-sarj-12v-1"
+  ],
+  "tag": "Spirit Plus bataryasını teknedeki 10–30 V kaynaktan şarj eden 70 W DC/DC şarj cihazı.",
+  "intro": [
+   "Spirit 1.0 Plus bataryasının 10–30 V güç kaynağından (örneğin tekne aküsü) şarj edilmesini sağlayan 70 W DC/DC şarj cihazı. Ürün kodu SP-C002-00."
+  ],
+  "keys": [
+   [
+    "70 W",
+    "Giriş gücü"
+   ],
+   [
+    "10–30 V",
+    "Giriş voltajı"
+   ],
+   [
+    "%88+",
+    "Dönüşüm verimi"
+   ]
+  ],
+  "feats": [
+   [
+    "Teknede şarj",
+    "Tekne aküsünden veya araçtan şarj."
+   ],
+   [
+    "Verimli",
+    "%88 üzeri dönüşüm oranı."
+   ],
+   [
+    "Kompakt",
+    "116 × 52 × 33,8 mm."
+   ]
+  ],
+  "specs": [
+   [
+    "Ürün kodu",
+    "SP-C002-00"
+   ],
+   [
+    "Giriş gücü",
+    "70 W"
+   ],
+   [
+    "Giriş voltajı",
+    "10–30 V DC"
+   ],
+   [
+    "Azami giriş akımı",
+    "7 A"
+   ],
+   [
+    "Şarj voltajı",
+    "30–52,2 V"
+   ],
+   [
+    "Çıkış akımı",
+    "1 A sabit"
+   ],
+   [
+    "Dönüşüm oranı",
+    "> %88"
+   ],
+   [
+    "Boyutlar",
+    "116 × 52 × 33,8 mm"
+   ],
+   [
+    "Uyumlu",
+    "Spirit Battery Plus"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "12 V şarj",
+    "path": "epropulsion-spirit-10-plus-standart-batarya-sarj-cihazi-12v-pmu563",
+    "pid": "563"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "spirit-sarj-220v",
+   "spirit-plus-batarya",
+   "spirit-1-plus"
+  ],
+  "faq": [
+   {
+    "q": "Hangi kaynaktan şarj eder?",
+    "a": "10–30 V DC kaynaklardan, örneğin tekne aküsünden veya araçtan şarj eder."
+   },
+   {
+    "q": "Ne kadar güçlü?",
+    "a": "70 W giriş gücü ve 1 A sabit çıkış akımı vardır; dönüşüm verimi %88'in üzerindedir."
+   },
+   {
+    "q": "Hangi bataryayla uyumlu?",
+    "a": "Spirit Battery Plus (Spirit 1.0 Plus bataryası) ile uyumludur. Ürün kodu SP-C002-00."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "ssarj220",
+  "slug": "spirit-sarj-220v",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Spirit 1.0 Plus 220 V şarj cihazı",
+  "img": "p/spirit-sarj-220v-1",
+  "gallery": [
+   "p/spirit-sarj-220v-1"
+  ],
+  "tag": "Spirit 1.0 Plus bataryası için 220 V standart şarj cihazı (52,2 V / 3,5 A).",
+  "intro": [
+   "Spirit 1.0 Plus elektrikli motor bataryası için standart şarj cihazı. Ev prizinden (220 V AC) şarj eder."
+  ],
+  "keys": [
+   [
+    "220 V",
+    "Giriş"
+   ],
+   [
+    "52,2 V",
+    "Çıkış voltajı"
+   ],
+   [
+    "3,5 A",
+    "Çıkış akımı"
+   ]
+  ],
+  "feats": [
+   [
+    "Ev prizinden",
+    "220 V AC ile şarj."
+   ],
+   [
+    "Yedek",
+    "Tekne ve ev için ikinci şarj cihazı."
+   ],
+   [
+    "Uyumlu",
+    "Spirit Plus bataryası."
+   ]
+  ],
+  "specs": [
+   [
+    "Giriş voltajı",
+    "220 V AC"
+   ],
+   [
+    "Çıkış",
+    "52,2 V DC / 3,5 A"
+   ],
+   [
+    "Uyumlu",
+    "Spirit 1.0 Plus bataryası"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "220 V şarj",
+    "path": "epropulsion-standart-batarya-sarj-cihazi-spirit-10-plus-pmu564",
+    "pid": "564"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "spirit-sarj-12v",
+   "spirit-plus-batarya",
+   "spirit-1-plus"
+  ],
+  "faq": [
+   {
+    "q": "Çıkış değerleri nedir?",
+    "a": "220 V AC girişle 52,2 V DC / 3,5 A çıkış verir."
+   },
+   {
+    "q": "Hangi bataryayla uyumlu?",
+    "a": "Spirit 1.0 Plus bataryası ile uyumludur."
+   },
+   {
+    "q": "Teknede şarj için ne kullanmalıyım?",
+    "a": "Tekne aküsünden şarj için Spirit 1.0 Plus 12 V DC/DC şarj cihazını kullanabilirsiniz."
+   }
+  ],
+  "videos": []
+ },
+ {
+  "id": "ngaz",
+  "slug": "navy-gaz-kolu",
+  "cat": "Batarya & aksesuar",
+  "catKey": "aksesuar",
+  "name": "Navy gaz kolu",
+  "img": "p/navy-gaz-kolu-1",
+  "gallery": [
+   "p/navy-gaz-kolu-1"
+  ],
+  "tag": "Navy motorları konsoldan kumanda etmek için ekranlı gaz kolu.",
+  "intro": [
+   "Navy motorları teknenin konsolundan kumanda etmek için gaz kolu. Navy 6.0 Evo kısa şaft siparişinde yeke kolu veya gaz kolu ayrıca alınır."
+  ],
+  "keys": [
+   [
+    "Navy",
+    "3.0 / 6.0 uyumlu"
+   ],
+   [
+    "Ekranlı",
+    "Dijital gösterge"
+   ],
+   [
+    "Konsol",
+    "Montaj"
+   ]
+  ],
+  "feats": [
+   [
+    "Konsoldan kontrol",
+    "Yeke yerine gaz kolu ile kumanda."
+   ],
+   [
+    "Ekran",
+    "Hız, menzil ve güç bilgisi ekranda."
+   ],
+   [
+    "Navy uyumlu",
+    "Navy 3.0 ve 6.0 Evo ile."
+   ]
+  ],
+  "specs": [
+   [
+    "Uyumlu motorlar",
+    "Navy 3.0 · Navy 6.0 Evo"
+   ]
+  ],
+  "variants": [
+   {
+    "label": "Gaz kolu",
+    "path": "epropulsion-navy-gaz-kolu-pmu569",
+    "pid": "569"
+   }
+  ],
+  "d": 0,
+  "rel": [
+   "navy-6-evo",
+   "navy-yeke-kolu",
+   "navy-batarya"
+  ],
+  "faq": [
+   {
+    "q": "Yeke kolundan farkı ne?",
+    "a": "Gaz kolu teknenin konsoluna monte edilir ve motoru uzaktan kumanda eder; yeke kolu ise kıçtan kullanım içindir."
+   },
+   {
+    "q": "Hangi motorlarla uyumlu?",
+    "a": "Navy 3.0 ve Navy 6.0 Evo ile uyumludur."
+   },
+   {
+    "q": "Navy 6.0 Evo ile birlikte gerekli mi?",
+    "a": "Navy 6.0 Evo kısa şaft siparişinde yeke kolu veya gaz kolundan birini ayrıca almanız gerekir."
+   }
+  ],
+  "videos": []
+ }
+]

@@ -1,0 +1,643 @@
+{
+ "O": [
+  {
+   "k": "kano",
+   "t": "Kano, kayak, SUP",
+   "s": "Kürekle giden hafif tekneler",
+   "r": "elite",
+   "h": "eLite 500 W",
+   "w": "6,7 kg ile tek elle takılır; bataryası motorun içinde, ayrı kablo yok. Kürek çekmeden koy gezmek ya da balık tutmak için en pratik seçenek.",
+   "d": [
+    [
+     "Tekne",
+     "Kano, kayak, SUP, 2–3 m dingi"
+    ],
+    [
+     "Şaft",
+     "Standart; uzun şaft seçeneği de var"
+    ],
+    [
+     "Hız",
+     "Tam güçte ~7,5 km/s, sport modda ~8,3 km/s"
+    ],
+    [
+     "Kullanım",
+     "Yarım güçte ~1,5 saat / ~9 km"
+    ],
+    [
+     "Şarj",
+     "Ev prizi; isteğe bağlı 12 V ve güneş paneli"
+    ]
+   ],
+   "a": [
+    [
+     "s1n",
+     "Spirit 1"
+    ],
+    [
+     "s1",
+     "Spirit 1.0 Plus"
+    ]
+   ],
+   "n": "Daha uzun mesafe ya da 2 kişiden fazlası için Spirit ailesine bakın."
+  },
+  {
+   "k": "sisme",
+   "t": "Şişme bot / dingi",
+   "s": "2,5–3,5 m, yat botu",
+   "r": "s1",
+   "h": "Spirit 1.0 Plus",
+   "w": "3 HP benzinliye denk; yüzen 1.276 Wh bataryasıyla yat botları ve şişme botlar için en çok tercih edilen model. Düşük hızda gün boyu gider.",
+   "d": [
+    [
+     "Tekne",
+     "2,5–3,5 m şişme bot, alüminyum dingi"
+    ],
+    [
+     "Şaft",
+     "Çoğu şişme bot için kısa şaft"
+    ],
+    [
+     "Hız",
+     "Azami ~10 km/s"
+    ],
+    [
+     "Menzil",
+     "Düşük güçte ~129 km, tam güçte ~12,5 km"
+    ],
+    [
+     "Ağırlık",
+     "Motor 10,6 kg + batarya 8,7 kg"
+    ]
+   ],
+   "a": [
+    [
+     "s1n",
+     "Spirit 1 (yeni)"
+    ],
+    [
+     "s2",
+     "Spirit 2"
+    ]
+   ],
+   "n": "Yeni Spirit 1 daha büyük batarya, renkli ekran ve hidrojenerasyon sunar."
+  },
+  {
+   "k": "tender",
+   "t": "Hızlı yat botu",
+   "s": "Tender, 3–4 m, 2–3 kişi",
+   "r": "s2",
+   "h": "Spirit 2",
+   "w": "2 kW sürekli, yekeli sürümde 3 kW boost ile yatla kıyı arasını hızlı ve sessiz geçer. Taşınabilir Spirit gövdesinde en güçlü seçenek.",
+   "d": [
+    [
+     "Tekne",
+     "3–4 m yat botu, RIB tender"
+    ],
+    [
+     "Şaft",
+     "Kısa şaft (aynaya göre uzun)"
+    ],
+    [
+     "Hız",
+     "2 kW'ta ~17,5 km/s, boost ~21 km/s"
+    ],
+    [
+     "Menzil",
+     "2 kW'ta ~54 dk / ~13 km"
+    ],
+    [
+     "Şarj",
+     "Hızlı şarjla ~2 saat"
+    ]
+   ],
+   "a": [
+    [
+     "s1n",
+     "Spirit 1"
+    ],
+    [
+     "n3",
+     "Navy 3.0"
+    ]
+   ],
+   "n": "Ağır yük ve uzun saatler için Navy serisini düşünün."
+  },
+  {
+   "k": "kayik",
+   "t": "Küçük kayık / balıkçı",
+   "s": "3,5–4,5 m, 1–3 kişi",
+   "r": "s2",
+   "h": "Spirit 2",
+   "w": "Balık tutarken sessizlik, limana dönüşte hız: 1 kW'ta yaklaşık 1 saat 48 dakika, 2 kW'ta 17,5 km/s. Bataryası çıkarılıp evde şarj edilir.",
+   "d": [
+    [
+     "Tekne",
+     "3,5–4,5 m alüminyum veya ahşap kayık"
+    ],
+    [
+     "Şaft",
+     "Kısa şaft (ayna ~38 cm)"
+    ],
+    [
+     "Hız",
+     "1 kW'ta ~9,6 km/s, 2 kW'ta ~17,5 km/s"
+    ],
+    [
+     "Menzil",
+     "1 kW'ta ~15 km"
+    ],
+    [
+     "Artı",
+     "Pervane sesi balığı kaçırmaz"
+    ]
+   ],
+   "a": [
+    [
+     "n3",
+     "Navy 3.0"
+    ],
+    [
+     "s1n",
+     "Spirit 1"
+    ]
+   ],
+   "n": "Gün boyu avda kalıyorsanız Navy 3.0 + E-Serisi batarya daha fazla kapasite verir."
+  },
+  {
+   "k": "yelken",
+   "t": "Küçük yelkenli",
+   "s": "7 m'ye kadar, yardımcı motor",
+   "r": "s2",
+   "h": "Spirit 2 (uzun şaft)",
+   "w": "Limana giriş-çıkış için yeterli güç; yelkenle seyrederken hidrojenerasyonla bataryayı yeniden doldurur. Uzun şaft derin aynalara uyar.",
+   "d": [
+    [
+     "Tekne",
+     "5–7 m yelkenli"
+    ],
+    [
+     "Şaft",
+     "Uzun şaft (ayna ~50 cm)"
+    ],
+    [
+     "Hidrojenerasyon",
+     "3–16 knot; 10 knot'ta ~400 W"
+    ],
+    [
+     "Hız",
+     "2 kW'ta ~17,5 km/s (test teknesinde)"
+    ],
+    [
+     "Artı",
+     "Yakıt deposu, koku ve titreşim yok"
+    ]
+   ],
+   "a": [
+    [
+     "n3",
+     "Navy 3.0"
+    ],
+    [
+     "s1n",
+     "Spirit 1"
+    ]
+   ],
+   "n": "7 m üstü ya da rüzgârlı limanlar için Navy serisi önerilir."
+  },
+  {
+   "k": "yelkenb",
+   "t": "Orta boy yelkenli",
+   "s": "7–10 m, kıç aynalı",
+   "r": "n6",
+   "h": "Navy 6.0 Evo",
+   "w": "9,9 HP benzinliye denk 6 kW; ağır yelkenliyi rüzgâra karşı limana sokacak itkiyi verir. Hidrojenerasyon ve E-Serisi 48 V bataryalarla uzun kullanım.",
+   "d": [
+    [
+     "Tekne",
+     "7–10 m yelkenli"
+    ],
+    [
+     "Şaft",
+     "Uzun şaft önerilir"
+    ],
+    [
+     "Batarya",
+     "E-Serisi 48 V, ihtiyaca göre kapasite"
+    ],
+    [
+     "Kontrol",
+     "Yeke, üstten veya yandan kumanda"
+    ],
+    [
+     "Not",
+     "Yeke/gaz kolu ve batarya ayrıca satılır"
+    ]
+   ],
+   "a": [
+    [
+     "n3",
+     "Navy 3.0"
+    ],
+    [
+     "x12",
+     "X12"
+    ]
+   ],
+   "n": "Teknenin deplasmanını ve ayna yüksekliğini WhatsApp'tan gönderin, birlikte kesinleştirelim."
+  },
+  {
+   "k": "tekne",
+   "t": "4–6 m motorlu tekne",
+   "s": "Günübirlik, balık",
+   "r": "n3",
+   "h": "Navy 3.0",
+   "w": "6 HP benzinliye denk 3 kW; elektrikli start, ileri-geri yumuşak gaz ve harici 48 V batarya ile istediğiniz kapasite.",
+   "d": [
+    [
+     "Tekne",
+     "4–6 m fiber veya alüminyum tekne"
+    ],
+    [
+     "Şaft",
+     "Kısa şaft"
+    ],
+    [
+     "Batarya",
+     "E-Serisi 48 V"
+    ],
+    [
+     "Ağırlık",
+     "24,3 kg (kısa şaft)"
+    ],
+    [
+     "Artı",
+     "Çocuklar için azami güç sınırlanabilir"
+    ]
+   ],
+   "a": [
+    [
+     "n6",
+     "Navy 6.0 Evo"
+    ],
+    [
+     "s2",
+     "Spirit 2"
+    ]
+   ],
+   "n": "Daha yüksek hız ve ağır yük için Navy 6.0 Evo."
+  },
+  {
+   "k": "tekneb",
+   "t": "5–7 m tekne, daha güçlü",
+   "s": "Aile, gezi, ağır yük",
+   "r": "n6",
+   "h": "Navy 6.0 Evo",
+   "w": "6 kW ile 9,9 HP benzinli motorun yerini alır; aile gezileri ve dolu tekne için daha rahat itki.",
+   "d": [
+    [
+     "Tekne",
+     "5–7 m tekne"
+    ],
+    [
+     "Şaft",
+     "Kısa şaft"
+    ],
+    [
+     "Batarya",
+     "E-Serisi 48 V"
+    ],
+    [
+     "Ağırlık",
+     "28,5 kg (kısa şaft)"
+    ],
+    [
+     "Not",
+     "Yeke/gaz kolu ve batarya ayrıca satılır"
+    ]
+   ],
+   "a": [
+    [
+     "n3",
+     "Navy 3.0"
+    ],
+    [
+     "x12",
+     "X12"
+    ]
+   ],
+   "n": "Planing (kızaklama) hızları istiyorsanız X-Serisi'ne geçin."
+  },
+  {
+   "k": "gezi",
+   "t": "Gezi teknesi / RIB",
+   "s": "6 m üzeri, yüksek hız",
+   "r": "x20",
+   "h": "X20",
+   "w": "20 kW, 96 V eSSA sistem, entegre elektrikli dümen ve power trim; uygulamadan uzaktan takip. RIB ve günübirlik gezi tekneleri için.",
+   "d": [
+    [
+     "Tekne",
+     "6–8 m RIB ve gezi teknesi"
+    ],
+    [
+     "Batarya",
+     "G102 serisi 96 V LiFePO4"
+    ],
+    [
+     "Dümen",
+     "Entegre elektrikli ±45°"
+    ],
+    [
+     "Trim",
+     "Elektrikli -4° – 61°"
+    ],
+    [
+     "Bağlantı",
+     "IoT ile konum ve durum takibi"
+    ]
+   ],
+   "a": [
+    [
+     "x12",
+     "X12"
+    ],
+    [
+     "x40",
+     "X40"
+    ]
+   ],
+   "n": "Güç seçimi tekne ağırlığı ve hedef hıza göre yapılır; birlikte hesaplayalım."
+  },
+  {
+   "k": "ticari",
+   "t": "Su taksi / kiralama / ticari",
+   "s": "Yoğun kullanım, filo",
+   "r": "x40",
+   "h": "X40",
+   "w": "40 kW, kapalı devre sıvı soğutma ve %88,2 aktarma verimi: gün boyu yoğun kullanım için tasarlandı. Bakım ve yakıt giderini en çok düşüren kullanım alanı.",
+   "d": [
+    [
+     "Tekne",
+     "Su taksisi, kiralık tekne, tur teknesi"
+    ],
+    [
+     "Batarya",
+     "G102 serisi 96 V LiFePO4"
+    ],
+    [
+     "Soğutma",
+     "Kapalı devre sıvı"
+    ],
+    [
+     "Filo",
+     "IoT servisiyle uzaktan izleme ve raporlama"
+    ],
+    [
+     "Artı",
+     "Sessiz ve emisyonsuz liman içi seyir"
+    ]
+   ],
+   "a": [
+    [
+     "x20",
+     "X20"
+    ],
+    [
+     "n6",
+     "Navy 6.0 Evo"
+    ]
+   ],
+   "n": "Filo ve ticari projeler için WhatsApp'tan teknik görüşme isteyin."
+  }
+ ],
+ "PR": [
+  [
+   "eLite ↔ 2,5 HP",
+   1,
+   0.4,
+   3000
+  ],
+  [
+   "Spirit 1.0 Plus ↔ 3 HP",
+   1.2,
+   0.75,
+   3500
+  ],
+  [
+   "Spirit 2 ↔ 5 HP",
+   1.8,
+   1.5,
+   4500
+  ],
+  [
+   "Navy 3.0 ↔ 6 HP",
+   2.2,
+   2,
+   5000
+  ],
+  [
+   "Navy 6.0 Evo ↔ 9,9 HP",
+   3.5,
+   4,
+   8000
+  ],
+  [
+   "X20 ↔ 25 HP",
+   8,
+   12,
+   15000
+  ],
+  [
+   "X40 ↔ 60 HP",
+   18,
+   28,
+   25000
+  ]
+ ],
+ "C": [
+  [
+   "eLite",
+   "500 W",
+   "~1 HP*",
+   "6,7 kg",
+   "378 Wh dahili",
+   "—",
+   "Kano, SUP, dingi"
+  ],
+  [
+   "Spirit 1.0 Plus",
+   "1 kW",
+   "3 HP",
+   "10,6 kg",
+   "1.276 Wh, yüzer",
+   "—",
+   "Şişme bot, dingi"
+  ],
+  [
+   "Spirit 1 (yeni)",
+   "1 kW",
+   "—",
+   "9,4 kg",
+   "1.539 Wh",
+   "Var",
+   "Şişme bot, dingi"
+  ],
+  [
+   "Spirit 2",
+   "2 kW",
+   "—",
+   "10,4 kg",
+   "1.539 Wh",
+   "Var",
+   "Kayık, küçük yelkenli"
+  ],
+  [
+   "Navy 3.0",
+   "3 kW",
+   "6 HP",
+   "24,3 kg",
+   "Harici 48 V",
+   "Var",
+   "4–6 m tekne, yelkenli"
+  ],
+  [
+   "Navy 6.0 Evo",
+   "6 kW",
+   "9,9 HP",
+   "28,5 kg",
+   "Harici 48 V",
+   "Var",
+   "5–7 m tekne, yelkenli"
+  ],
+  [
+   "X12",
+   "12 kW",
+   "—",
+   "48 kg",
+   "Harici 96 V",
+   "Var",
+   "Gezi teknesi"
+  ],
+  [
+   "X20",
+   "20 kW",
+   "—",
+   "79 kg",
+   "Harici 96 V",
+   "Var",
+   "Gezi teknesi"
+  ],
+  [
+   "X40",
+   "40 kW",
+   "—",
+   "99 kg",
+   "Harici 96 V",
+   "Var",
+   "Büyük gezi / ticari"
+  ]
+ ],
+ "SH": [
+  [
+   "Ekstra kısa",
+   "~35,6 cm",
+   "14 inç ve altı aynalar; alçak şişme botlar.",
+   0.55
+  ],
+  [
+   "Kısa",
+   "~38 cm",
+   "15 inç ayna. Şişme bot ve kayıkların çoğu için varsayılan seçim.",
+   0.68
+  ],
+  [
+   "Uzun",
+   "~50,8 cm",
+   "20 inç ayna. Yelkenliler ve derin aynalı tekneler.",
+   0.9
+  ]
+ ],
+ "F": [
+  [
+   "Kargo ne zaman çıkar?",
+   "Tüm Türkiye'ye aynı gün kargo. Siparişin onaylandığı gün ürün kargoya verilir; takip bilgisi mağaza üzerinden iletilir."
+  ],
+  [
+   "Sipariş nasıl verilir?",
+   "Ürün sayfalarındaki \"Satın al\" butonu ilgili ürünün magaza.atalarmakina.com sayfasını açar; siparişi oradan verirsin. Telefon (+90 232 504 86 33), WhatsApp (+90 532 171 48 64) veya info@atalarmakina.com üzerinden de bilgi alabilirsin."
+  ],
+  [
+   "Ödeme ve taksit seçenekleri nelerdir?",
+   "Ödeme seçenekleri, taksit imkânları ve banka hesap bilgileri mağaza sayfasında listelenir. Kampanya ve güncel fiyat için ürünün mağaza sayfası geçerlidir."
+  ],
+  [
+   "Satışı ve faturayı kim yapar?",
+   "Bu site ve online satışlar (magaza.atalarmakina.com), ePropulsion Türkiye Distribütörü Erke Marine'nin yetkili bayisi Atalar İleri Teknoloji Makina Sanayi ve Ticaret Limited Şirketi tarafından işletilir; fatura bu firma tarafından düzenlenir."
+  ],
+  [
+   "Elektrikli motor kaç beygir benzinliye denk?",
+   "Üretici verilerine göre Spirit 1.0 Plus 3 HP, Navy 3.0 6 HP, Navy 6.0 Evo 9,9 HP benzinliye denk itki üretir. Elektrikli motorlar düşük devirde yüksek tork verdiği için aynı beygirdeki benzinliden daha çevik hissettirir. Bu karşılıklar itki bazlı ve teoriktir."
+  ],
+  [
+   "Menzil ne kadar?",
+   "Menzil hıza çok bağlıdır: yarım güçte gitmek menzili birkaç kat artırır. Örneğin Spirit 2 tek bataryayla 1 kW'ta ~15 km, 2 kW'ta ~13 km; Spirit 1.0 Plus düşük hızda 129 km'ye kadar gider. Her ürün sayfasında üreticinin test tablosu var."
+  ],
+  [
+   "Batarya ne kadar sürede dolar?",
+   "Spirit 2 ve yeni Spirit 1 bataryası standart şarj cihazıyla yaklaşık 8 saatte, hızlı şarj cihazıyla yaklaşık 2 saatte dolar. Spirit ve eLite ev prizinden şarj edilir."
+  ],
+  [
+   "Batarya ömrü ne kadar?",
+   "Yeni Spirit 1 ve Spirit 2 bataryaları için üretici %80 sağlıkta 1.000 şarj döngüsü belirtir; bu, haftada birkaç kez kullanımda yıllarca demektir. Doğru depolama ömrü uzatır."
+  ],
+  [
+   "Güneş paneliyle şarj edebilir miyim?",
+   "eLite için isteğe bağlı güneş paneli şarj cihazı ve 12 V şarj cihazı vardır. Navy ve X-Serisi gibi harici bataryalı sistemler uygun şarj kontrol cihazlarıyla teknedeki güneş paneli sistemine bağlanabilir."
+  ],
+  [
+   "Hidrojenerasyon nedir?",
+   "Yelkenli rüzgârla ilerlerken suyun çevirdiği pervane motoru jeneratöre çevirir ve bataryaya enerji geri yüklenir. Spirit 2'de 3–16 knot arasında çalışır; 10 knot'ta ~400 W, 16 knot'ta 1,8 kW'a kadar üretir. Yeni Spirit 1, Navy ve X-Serisi'nde de bulunur."
+  ],
+  [
+   "Tuzlu suda kullanılabilir mi?",
+   "Evet, ePropulsion motorları deniz kullanımı için tasarlanmıştır. Kullanımdan sonra motoru tatlı suyla durulamak yeterlidir; yağ değişimi, buji ya da karbüratör bakımı gerekmez."
+  ],
+  [
+   "Kışın nasıl saklamalıyım?",
+   "Motoru tatlı suyla durulayıp kurutun. Lityum bataryayı tamamen boş ya da tam dolu bırakmayın; yaklaşık yarı dolu olarak serin ve kuru bir yerde saklayın ve birkaç ayda bir şarj seviyesini kontrol edin."
+  ],
+  [
+   "Hangi şaft boyunu almalıyım?",
+   "Teknenin aynasını (transom) ölç: yaklaşık 38 cm ise kısa, 50 cm civarıysa uzun şaft; 35 cm ve altı için ekstra kısa. Emin değilsen teknenin fotoğrafını WhatsApp'tan gönder, birlikte bakalım."
+  ],
+  [
+   "Yeni Spirit 1 ile Spirit 1.0 Plus arasındaki fark ne?",
+   "Yeni Spirit 1; 1.539 Wh daha büyük batarya, 1,5 kW boost modu, renkli ekran, hidrojenerasyon ve 9,4 kg (kısa şaft) daha hafif motor sunar. Spirit 1.0 Plus 1.276 Wh yüzen bataryası ve kanıtlanmış yapısıyla hâlâ ekonomik bir seçenektir."
+  ],
+  [
+   "Navy motorların kutusunda neler var?",
+   "Navy 6.0 Evo kısa şaft siparişinde motor gelir; yeke kolu veya gaz kolu ve batarya ayrıca satılır. Kumanda tipini (yeke, üstten veya yandan) ve batarya kapasitesini teknene göre birlikte seçelim."
+  ],
+  [
+   "Yedek batarya kullanabilir miyim?",
+   "Evet. Spirit 1.0 Plus için yedek batarya ile menzil iki katına çıkar. Navy'de kapasite E-Serisi 48 V bataryalarla ihtiyaca göre seçilir."
+  ],
+  [
+   "Bataryayı arabayla ya da uçakla taşıyabilir miyim?",
+   "Arabayla taşımak sorun değil; Spirit için taşıma çantası seti var. Lityum bataryalar bu kapasitelerde uçakta genellikle kabul edilmez; havayolunun kurallarına bakmak gerekir."
+  ],
+  [
+   "Çocuklar ve kiralama için güvenli mi?",
+   "Motorlarda manyetik kill-switch bulunur; ip çekildiğinde motor anında durur. Navy serisinde azami güç sınırlanabilir. Egzoz ve sıcak parça olmaması da aile kullanımında avantajdır."
+  ],
+  [
+   "Garanti ve servis nasıl?",
+   "Ürünler Türkiye distribütörü Erke Marine güvencesiyle satılır. Garanti koşulları için mağazamızla, servis için Erke Marine'in iletişim sayfasıyla görüşebilirsin. ePropulsion ayrıca ürün kaydı ile seçili ürünlerde garanti uzatma imkânı sunuyor."
+  ],
+  [
+   "Güncel videolar ve kullanıcı paylaşımları nerede?",
+   "Ürün sayfalarında ePropulsion'ın resmi tanıtım videoları var. Türkiye'den kullanıcı videoları ve etkinlikler için Erke Marine'in Instagram hesabı @erkemarine'i takip edebilirsin."
+  ]
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "_meta": {
+  "checked": "2026-12-04",
+  "note": "Rakip verileri üreticinin resmi broşür ve kılavuzlarından (Kasım 2025 broşürleri, 2026 kılavuzları). Kaynak adresleri iç kayıt içindir; sitede rakip adı gösterilmez. Değerler değişirse tabloyu güncelleyin."
+ },
+ "elite": {
+  "cls": "700 W sınıfı",
+  "rows": [
+   {
+    "label": "Nominal güç",
+    "ep": "500 W (Sport: 750 W, 1 dk)",
+    "comp": "700 W giriş gücü",
+    "src": "https://www.torqeedo.com/us/en-us/products/outboards/travel/travel-xs-s/1169-00.html"
+   },
+   {
+    "label": "Batarya",
+    "ep": "378 Wh, motora entegre",
+    "comp": "648 Wh, ayrı (harici) batarya",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Toplam ağırlık (batarya dahil)",
+    "ep": "7,9 kg",
+    "comp": "18,3 kg (motor 11,6 kg + batarya 6,7 kg)",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   }
+  ],
+  "note": "Rakip modelin gücü daha yüksektir ve bataryası ayrıdır; ağırlık farkının bir kısmı bundan kaynaklanır."
+ },
+ "spirit-1-plus": {
+  "cls": "1 kW sınıfı",
+  "rows": [
+   {
+    "label": "Giriş gücü",
+    "ep": "1 kW",
+    "comp": "1.100 W (sürekli)",
+    "src": "https://media.torqeedo.com/downloads/manuals/torqeedo-travel-xp-manual-EN.pdf"
+   },
+   {
+    "label": "Benzinli eşdeğeri (üretici beyanı)",
+    "ep": "3 HP",
+    "comp": "3 HP",
+    "src": "https://www.torqeedo.com/us/en-us/products/outboards/travel/travel/M-1160-00.html"
+   },
+   {
+    "label": "Batarya kapasitesi (standart paket)",
+    "ep": "1.276 Wh",
+    "comp": "1.080 Wh (opsiyonel 1.425 / 1.512 Wh)",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Batarya ağırlığı",
+    "ep": "8,7 kg",
+    "comp": "8,6 kg (1.080 Wh)",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Şaft seçenekleri",
+    "ep": "Ekstra kısa, kısa (62,5 cm), uzun (75 cm)",
+    "comp": "Kısa 62,5 · uzun 75 cm",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   }
+  ],
+  "note": "Batarya kapasitesi standart paketler içindir; rakibin daha büyük opsiyonel bataryası vardır."
+ },
+ "spirit-1-evo": {
+  "cls": "1 kW sınıfı",
+  "rows": [
+   {
+    "label": "Giriş gücü",
+    "ep": "1 kW",
+    "comp": "1.100 W (sürekli)",
+    "src": "https://media.torqeedo.com/downloads/manuals/torqeedo-travel-xp-manual-EN.pdf"
+   },
+   {
+    "label": "Benzinli eşdeğeri (üretici beyanı)",
+    "ep": "3 HP",
+    "comp": "3 HP",
+    "src": "https://www.torqeedo.com/us/en-us/products/outboards/travel/travel/M-1160-00.html"
+   },
+   {
+    "label": "Batarya kapasitesi (standart paket)",
+    "ep": "1.276 Wh",
+    "comp": "1.080 Wh (opsiyonel 1.425 / 1.512 Wh)",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Şaft boyu",
+    "ep": "Kısa 62,5 · uzun 75 cm",
+    "comp": "Kısa 62,5 · uzun 75 cm",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   }
+  ],
+  "note": "Batarya kapasitesi standart paketler içindir."
+ },
+ "spirit-1": {
+  "cls": "1 kW sınıfı",
+  "rows": [
+   {
+    "label": "Sürekli güç",
+    "ep": "1 kW (yekeli sürümde kısa süreli boost 1,5 kW)",
+    "comp": "1.100 W (sürekli giriş)",
+    "src": "https://media.torqeedo.com/downloads/manuals/torqeedo-travel-xp-manual-EN.pdf"
+   },
+   {
+    "label": "Motor ağırlığı (bataryasız, kısa şaft)",
+    "ep": "12 kg (kelepçe dahil)",
+    "comp": "11,6 kg",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Batarya (standart paket)",
+    "ep": "1.539 Wh, 10,4 kg",
+    "comp": "1.080 Wh, 8,6 kg",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Şaft seçenekleri",
+    "ep": "Ekstra kısa, kısa, uzun",
+    "comp": "Kısa, uzun",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   }
+  ],
+  "note": "Menzil ve şarj süreleri farklı koşullarda ölçüldüğü için karşılaştırılmamıştır."
+ },
+ "spirit-2": {
+  "cls": "1,6–2 kW sınıfı",
+  "rows": [
+   {
+    "label": "Sürekli giriş gücü",
+    "ep": "2 kW (yekeli sürümde boost 3 kW, 1 dk)",
+    "comp": "1.600 W",
+    "src": "https://media.torqeedo.com/downloads/manuals/torqeedo-travel-xp-manual-EN.pdf"
+   },
+   {
+    "label": "Motor ağırlığı (bataryasız, kısa şaft, yekeli)",
+    "ep": "13 kg (kelepçe dahil)",
+    "comp": "12,6 kg",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Batarya",
+    "ep": "1.539 Wh, 10,4 kg",
+    "comp": "1.425 Wh, 9,6 kg (2026'dan itibaren 1.512 Wh sürümü)",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Su geçirmezlik (motor ve batarya)",
+    "ep": "IP67",
+    "comp": "IP67",
+    "src": "https://media.torqeedo.com/downloads/manuals/torqeedo-travel-xp-manual-EN.pdf"
+   },
+   {
+    "label": "Şaft seçenekleri",
+    "ep": "52,5 · 62,5 · 75 cm",
+    "comp": "62,5 · 75 cm",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dw759db7fb/torqeedo/Travel%20Family%20brochure%20EN_web.pdf"
+   }
+  ],
+  "note": "ePropulsion, Spirit 2 için resmi bir benzinli eşdeğeri (HP) vermediğinden bu satır gösterilmemiştir."
+ },
+ "navy-3": {
+  "cls": "3 kW sınıfı",
+  "rows": [
+   {
+    "label": "Sürekli giriş gücü",
+    "ep": "3 kW",
+    "comp": "3.000 W",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Benzinli eşdeğeri (üretici beyanı)",
+    "ep": "6 HP",
+    "comp": "6 HP",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Sistem voltajı",
+    "ep": "48 V (39–60 V giriş)",
+    "comp": "48 V",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Motor ağırlığı (kumanda hariç, kısa şaft)",
+    "ep": "24,3 kg",
+    "comp": "20,8 kg (uzaktan kumandalı sürüm)",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Hidrojenerasyon",
+    "ep": "Var",
+    "comp": "Var (yalnızca üreticinin kendi bataryasıyla)",
+    "src": "https://media.torqeedo.com/downloads/manuals/Cruise48V/039-00586%20BA_Cruise%203.0%20-%206.0%20R-T%20%2848V%29_de-en.pdf"
+   },
+   {
+    "label": "Batarya",
+    "ep": "Harici 48 V, ayrı satılır",
+    "comp": "Harici 48 V, ayrı satılır",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   }
+  ],
+  "note": "Ağırlıklar bataryasız ve kumandasız motor içindir."
+ },
+ "navy-6-evo": {
+  "cls": "6 kW sınıfı",
+  "rows": [
+   {
+    "label": "Sürekli giriş gücü",
+    "ep": "6 kW",
+    "comp": "6.000 W",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Benzinli eşdeğeri (üretici beyanı)",
+    "ep": "9,9 HP",
+    "comp": "9,9 HP",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Sistem voltajı",
+    "ep": "48 V (39–60 V giriş)",
+    "comp": "48 V",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Hidrojenerasyon",
+    "ep": "Var",
+    "comp": "Var (yalnızca üreticinin kendi bataryasıyla)",
+    "src": "https://media.torqeedo.com/downloads/manuals/Cruise48V/039-00586%20BA_Cruise%203.0%20-%206.0%20R-T%20%2848V%29_de-en.pdf"
+   }
+  ],
+  "note": "Ağırlık, üretici verilerindeki tutarsızlık giderilene kadar karşılaştırmaya alınmamıştır."
+ },
+ "x12": {
+  "cls": "12 kW sınıfı",
+  "rows": [
+   {
+    "label": "Sürekli giriş gücü",
+    "ep": "12 kW",
+    "comp": "12.000 W",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Sistem voltajı",
+    "ep": "96 V DC",
+    "comp": "48 V",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Motor ağırlığı (bataryasız, kısa şaft)",
+    "ep": "48 kg",
+    "comp": "59,8 kg",
+    "src": "https://www.torqeedo.com/us/en-us/products/outboards/cruise/cruise-12.0-r-torqlink/M-1280-00.html"
+   },
+   {
+    "label": "Trim / tilt",
+    "ep": "Elektrikli trim ve tilt",
+    "comp": "Elektrikli tilt, manuel 4 kademeli trim",
+    "src": "https://www.torqeedo.com/on/demandware.static/-/Library-Sites-TQShared/default/dwa4d6c951/torqeedo/Cruise%20brochure%20EN_web.pdf"
+   },
+   {
+    "label": "Dümen",
+    "ep": "Entegre elektrikli dümen (±45°)",
+    "comp": "Harici uzaktan dümen sistemine bağlantı",
+    "src": "https://www.torqeedo.com/us/en-us/products/outboards/cruise/cruise-12.0-r-torqlink/M-1280-00.html"
+   }
+  ],
+  "note": "Sistem voltajları farklıdır (96 V / 48 V); ağırlığa neyin dahil olduğu üretici tanımına göredir."
+ }
+}
