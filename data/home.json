@@ -413,7 +413,7 @@
  ],
  "PR": [
   [
-   "eLite (~0,5 HP) ↔ en küçük benzinli",
+   "eLite ↔ ~1 HP",
    0.6,
    0.4,
    3000
@@ -459,7 +459,7 @@
   [
    "eLite",
    "500 W",
-   "~0,5 HP (yaklaşık, resmi değil)",
+   "~1 HP",
    "6,7 kg",
    "378 Wh dahili",
    "—",
@@ -577,7 +577,7 @@
   ],
   [
    "Elektrikli motor kaç beygir benzinliye denk?",
-   "Üretici verilerine göre Spirit 1.0 Plus, Spirit 1.0 Evo ve Pod Drive 1.0 Evo 3 HP, Navy 3.0 6 HP, Navy 6.0 Evo 9,9 HP benzinliye denk itki üretir. Bu karşılıklar itki bazlı ve teoriktir. eLite, yeni Spirit 1, Spirit 2 ve X-Serisi için resmi HP karşılığı yayımlanmaz; bu modeller için verdiğimiz değerler (örneğin eLite ~0,5 HP) yaklaşıktır. Elektrikli motorlar düşük devirde yüksek tork verdiği için aynı beygirdeki benzinliden daha çevik hissettirir."
+   "Üretici verilerine göre Spirit 1.0 Plus, Spirit 1.0 Evo ve Pod Drive 1.0 Evo 3 HP, Navy 3.0 6 HP, Navy 6.0 Evo 9,9 HP benzinliye denk itki üretir. Bu karşılıklar itki bazlı ve teoriktir. eLite, yeni Spirit 1, Spirit 2 ve X-Serisi için resmi HP karşılığı yayımlanmaz; bu modeller için verdiğimiz değerler (örneğin eLite 500 W ≈ 1 HP) yaklaşıktır. Elektrikli motorlar düşük devirde yüksek tork verdiği için aynı beygirdeki benzinliden daha çevik hissettirir."
   ],
   [
    "Menzil ne kadar?",

@@ -4,9 +4,9 @@
   "note": "Rakip verileri üreticinin resmi broşür ve kılavuzlarından (Kasım 2025 broşürleri, 2026 kılavuzları). Kaynak adresleri iç kayıt içindir; sitede rakip adı gösterilmez. Değerler değişirse tabloyu güncelleyin."
  },
  "elite": {
-  "cls": "~0,5 HP sınıfı",
+  "cls": "1 HP sınıfı",
   "rows": [],
-  "none": "eLite yaklaşık 0,5 HP sınıfında bir motordur; bu güç sınıfında doğrudan bir rakip model bulunmadığı için karşılaştırma yapılmamıştır."
+  "none": "eLite 500 W ile 1 HP sınıfında bir motordur; bu güç sınıfında doğrudan bir rakip model bulunmadığı için karşılaştırma yapılmamıştır."
  },
  "spirit-1-plus": {
   "cls": "1 kW sınıfı",

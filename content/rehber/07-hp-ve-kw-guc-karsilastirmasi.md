@@ -16,7 +16,7 @@ Elektrikli motorlarda ise tork sıfır devirden itibaren hazırdır ve pervane �
 
 ## Eşdeğerlik tablosu
 
-- [eLite](/urun/elite) 500 W ≈ 0,5 HP (yaklaşık, resmi değil; bizim tahminimiz)
+- [eLite](/urun/elite) 500 W ≈ 1 HP
 - [Spirit 1.0 Plus](/urun/spirit-1-plus) 1 kW ≈ 3 HP
 - [Navy 3.0](/urun/navy-3) 3 kW ≈ 6 HP
 - [Navy 6.0 Evo](/urun/navy-6-evo) 6 kW ≈ 9,9 HP

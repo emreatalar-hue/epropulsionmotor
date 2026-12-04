@@ -21,7 +21,7 @@
   "keys": [
    [
     "500 W",
-    "Nominal güç"
+    "Nominal güç · 1 HP sınıfı"
    ],
    [
     "6,7 kg",
@@ -62,6 +62,10 @@
    [
     "Nominal güç",
     "500 W"
+   ],
+   [
+    "Benzinli eşdeğeri",
+    "1 HP sınıfı"
    ],
    [
     "Sport mod",

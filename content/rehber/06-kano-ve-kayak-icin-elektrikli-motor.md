@@ -12,7 +12,7 @@ Kano ve kayak sahipleri genellikle aynı ikilemi yaşar: Kürek çekmek keyiflid
 
 [eLite 500 W](/urun/elite), ePropulsion'ın en hafif dıştan takma motorudur. Motor 6,7 kg'dır (standart şaft) ve 378 Wh'lik bataryası gövdenin içindedir; ayrı kablo, ayrı batarya kutusu yoktur. Kelepçesiyle birlikte toplam ağırlık 7,9 kg'dır. Bu, kanoya ya da kayağa tek elle takılabilecek bir yüktür.
 
-Teknik olarak 500 W nominal güç verir ve sport modda bir dakikaya kadar 750 W'a çıkar. Kabaca 0,5 HP sınıfında bir itki olarak düşünülebilir; bu güçte benzinli bir dengi yoktur (yaklaşık, resmi değil: ePropulsion eLite için HP karşılığı yayımlamaz); kano ve kayak gibi dar, hafif teknelerde bu fazlasıyla yeterlidir.
+Teknik olarak 500 W nominal güç verir ve sport modda bir dakikaya kadar 750 W'a çıkar. 1 HP sınıfında bir motordur (yaklaşık, resmi değil: ePropulsion eLite için HP karşılığı yayımlamaz); kano ve kayak gibi dar, hafif teknelerde bu fazlasıyla yeterlidir.
 
 ## Ne kadar gider?
 
