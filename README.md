@@ -138,7 +138,7 @@ Giriş paragrafı…
 
 ### Otomatik içerik
 
-Zamanlanmış görevler 2 günde bir rehber yazısı ekler ve haftada bir yeni ürün fotoğrafı, YouTube videosu, Instagram paylaşımı ve web'deki gerçek kullanıcı yorumlarını tarar. Kurallar `AUTOMATION.md` dosyasındadır. Yorumlar `data/reviews.json`, Instagram paylaşımları `data/instagram.json` içinde tutulur; boşken ilgili bölümler sitede görünmez. Her değişiklikten önce `npm run validate` (bağımlılıksız içerik denetimi) çalışır.
+Zamanlanmış görevler 2 günde bir rehber yazısı ekler, haftada bir yeni ürün fotoğrafı, YouTube videosu ve Instagram paylaşımı tarar, ayda iki kez benzin fiyatını günceller. Web'den kullanıcı yorumu toplanmaz (Ticari Reklam Yönetmeliği m.28/B). Her değişiklik `npm run validate` (bağımlılıksız içerik denetimi) ve ayrı bir kontrol ajanının onayından geçmeden gönderilmez; büyük değişiklikler site sahibine sorulur. Kurallar `AUTOMATION.md` dosyasındadır. Instagram paylaşımları `data/instagram.json` içinde tutulur; boşken ilgili bölüm sitede görünmez.
 
 ## Testler
 

@@ -68,7 +68,8 @@ async function openPage(route, width = 1280) {
   const errors = [];
   page.on('console', (m) => { if (m.type() === 'error' && !EXTERNAL.test(m.text()) && !/Failed to load resource/.test(m.text())) errors.push(m.text()); });
   page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
-  page.on('requestfailed', (r) => { if (r.url().startsWith(BASE)) errors.push('istek başarısız: ' + r.url()); });
+  // sayfa yenilenirken iptal edilen (ERR_ABORTED) istekler hata sayılmaz; bağlantı hataları sayılır. Kırık görseller (404) ayrıca naturalWidth kontrolüyle yakalanır.
+  page.on('requestfailed', (r) => { if (r.url().startsWith(BASE) && !/ERR_ABORTED/.test(r.failure()?.errorText || '')) errors.push('istek başarısız: ' + r.url()); });
   const res = await page.goto(BASE + route + (route.endsWith('/') ? '' : '/'), { waitUntil: 'load' });
   await page.waitForFunction(() => window.__hydrated === true, null, { timeout: 10000 }).catch(() => errors.push('hydrate tamamlanmadı'));
   return { page, errors, status: res?.status() };

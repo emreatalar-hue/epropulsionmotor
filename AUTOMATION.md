@@ -4,7 +4,18 @@ Bu dosya, zamanlanmış görevlerin (Claude) siteye içerik eklerken uyacağı k
 
 Yayın akışı: değişiklik `main` dalına gönderilir → GitHub Actions testleri ve derlemeyi çalıştırır → hepsi geçerse Easypanel siteyi yeniden derleyip yayınlar (testlerden biri düşerse site eski hâliyle kalır). Göndermeden önce **her zaman** `node scripts/validate-content.mjs` çalıştırılır; hata varsa gönderilmez.
 
-Commit mesajları Türkçe ve kısa olur (ör. `rehber: Spirit 2 ile göl gezisi`, `yorumlar: 2 yeni yorum`).
+Commit mesajları Türkçe ve kısa olur (ör. `rehber: Spirit 2 ile göl gezisi`, `benzin: 74 TL/L (01.01.2027)`).
+
+## 0. Kontrol ajanı onayı (her değişiklikte zorunlu)
+
+Site sahibinin kuralı: **hiçbir değişiklik, ayrı bir kontrol ajanı onaylamadan yayına gönderilmez; siteyi bozabilecek ya da büyük değişiklikler önce site sahibine sorulur.**
+
+1. Değişikliği yap, `node scripts/validate-content.mjs` çalıştır, commit et ama **henüz gönderme**.
+2. Agent aracıyla (subagent_type `general-purpose`) **ayrı bir kontrol ajanı** başlat. Ona yalnızca şunları ver: depo yolu, `git show --stat HEAD` ve `git show HEAD` çıktısı, bu dosyanın ilgili bölümü ve şu görev: *"Bu değişikliği bağımsız olarak denetle; hiçbir dosyayı değiştirme. Kontrol et: (a) bilgiler doğru ve kaynakla doğrulanabilir mi (teknik değerler data/products.json veya üreticinin resmi sayfasıyla aynı mı, uydurma rakam/yorum/fiyat var mı), (b) Türkçe dil hatası, (c) kırık bağlantı, yanlış ürün adresi, (d) siteyi bozabilecek bir şey var mı (kod, ayar, sayfa yapısı, toplu silme), (e) bu dosyadaki kurallara uyuyor mu. Sonunda tek satır karar ver: ONAY ya da RED: <neden>."*
+3. Kontrol ajanı RED derse sorunları düzelt, aynı commit'e ekle (`git commit --amend`) ve 2. adımı bir kez daha yap (kontrol ajanına `git diff origin/main..HEAD` ver). İkinci kez de RED ise **gönderme**; değişikliği `git reset --hard origin/main` ile geri al ve raporda nedenini yaz.
+4. Yalnızca ONAY alınca `main`'e gönder.
+5. **Büyük değişiklik sayılır, gönderilmez, raporda site sahibine sorulur:** kod dosyaları (`app/`, `components/`, `lib/`, `scripts/`, `next.config.ts`, `package.json`, `.github/`), ürün fiyatları ya da stok mantığı, yasal metinler, mevcut bir yazının ya da ürün bilgisinin silinmesi veya anlamının değişmesi, 10'dan fazla dosyaya dokunan değişiklikler (Instagram'da en yeni 24 paylaşımı tutmak için eski görsellerin silinmesi bu sınıra ve silme kuralına dahil değildir). Bu görevlerin dokunabileceği yerler yalnızca: `content/rehber/*.md`, `data/blog.json`, `data/fuel.json`, `data/products.json` içinde yalnızca `gallery` ve `videos` alanları, `data/instagram.json`, `public/img/p/`, `public/img/ig/`.
+6. Raporda kontrol ajanının kararını (ONAY/RED ve kısa gerekçe) mutlaka yaz.
 
 ## 1. Rehber yazısı (2 günde bir)
 
@@ -51,5 +62,7 @@ Fotoğraflar yalnızca epropulsion.com (üretici) ve Erke Marine'in kendi matery
 - Rehber yazılarındaki örnek hesaplar yazıldıkları tarihin fiyatıyla kalır; onları değiştirme.
 
 ## Görev raporu
+
+Raporda her zaman: ne değişti, kontrol ajanının kararı, gönderildi mi, onayınıza bırakılan bir konu var mı.
 
 Her çalışmanın sonunda kısa bir özet yazılır: ne eklendi (başlık, ürün, kaynak adresleri), neyin atlandığı ve nedeni. Hiçbir şey bulunamadıysa bu da belirtilir ve commit yapılmaz.
