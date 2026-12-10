@@ -24,8 +24,14 @@ jobs:
       # bilinen kritik güvenlik açığı varsa yayın durur
       - run: npm audit --omit=dev --audit-level=critical
       - run: node scripts/validate-content.mjs
-      # önce gerçek Next.js derlemesi (Easypanel'deki Dockerfile ile aynı komut)
-      - run: npm run build
+      # önce gerçek Next.js derlemesi (Easypanel'deki Dockerfile ile aynı komut ve aynı bellek sınırı)
+      - name: Derleme (bellek ölçümüyle)
+        env: { NODE_OPTIONS: "--max-old-space-size=768" }
+        run: |
+          /usr/bin/time -v npm run build 2> /tmp/zaman.txt || { cat /tmp/zaman.txt; exit 1; }
+          kb=$(awk -F': ' '/Maximum resident set size/{print $2}' /tmp/zaman.txt)
+          echo "Derlemede en yüksek bellek: $((kb/1024)) MB"
+          [ "$kb" -lt 1000000 ] || { echo "::error::Derleme 1024 MB sınırına çok yakın ya da üstünde ($((kb/1024)) MB)"; exit 1; }
       - name: Test araçları
         run: npm i --no-save --no-audit --no-fund esbuild playwright && npx playwright install --with-deps chromium
       - run: npm test
@@ -43,8 +49,38 @@ jobs:
           k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: epropulsionmotor.com" http://127.0.0.1:3000/urun/olmayan-urun); echo "$k  bilinmeyen ürün"; [ "$k" = "404" ] || hata=1
           echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
           exit $hata
+  # Easypanel'deki görüntünün aynısını 1024 MB sınırla çalıştırır: açılış, sayfalar, görsel işleme, bellek tavanı
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Görüntüyü derle (Dockerfile)
+        run: docker build -t epm:deneme .
+      - name: 1024 MB sınırla çalıştır ve dene
+        run: |
+          docker run -d --name epm --memory=1024m --memory-swap=1024m -p 3000:3000 epm:deneme
+          for i in $(seq 1 60); do curl -s -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
+          hata=0
+          for u in /saglik / /urun/spirit-2 /urun/navy-3 /urun/x12 /rehber /teklif /iletisim /sitemap.xml; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: epropulsionmotor.com" "http://127.0.0.1:3000$u"); echo "$k  $u"; [ "$k" = "200" ] || hata=1
+          done
+          # görsel işleme (sharp) belleği en çok zorlayan iş: birçok görsel aynı anda, farklı genişliklerde
+          n=0
+          for f in $(ls public/img/p | head -24); do for w in 640 1080 1920; do
+            curl -s -o /dev/null -w '%{http_code}\n' -H "Host: epropulsionmotor.com" "http://127.0.0.1:3000/_next/image?url=%2Fimg%2Fp%2F$f&w=$w&q=75" >> /tmp/gorsel.txt & n=$((n+1))
+          done; done; wait
+          echo "görsel istekleri: $n, 200 olmayan: $(grep -vc '^200$' /tmp/gorsel.txt)"; grep -qv '^200$' /tmp/gorsel.txt && hata=1
+          for i in 1 2 3; do curl -s -o /dev/null -H "Host: epropulsionmotor.com" http://127.0.0.1:3000/ & curl -s -o /dev/null -H "Host: epropulsionmotor.com" http://127.0.0.1:3000/urun/spirit-1-plus & done; wait
+          docker stats --no-stream --format 'Bellek: {{.MemUsage}}' epm
+          mb=$(( $(cat /sys/fs/cgroup/system.slice/docker-$(docker inspect -f '{{.Id}}' epm).scope/memory.peak 2>/dev/null || echo 0) / 1048576 ))
+          [ "$mb" -gt 0 ] && echo "En yüksek bellek: $mb MB" && { [ "$mb" -lt 900 ] || { echo "::error::Çalışırken bellek 900 MB'ı aştı ($mb MB)"; hata=1; }; }
+          [ "$(docker inspect -f '{{.State.OOMKilled}}' epm)" = "false" ] || { echo "::error::Kapsayıcı bellek yetersizliğinden kapandı"; hata=1; }
+          [ "$(docker inspect -f '{{.State.Running}}' epm)" = "true" ] || { echo "::error::Kapsayıcı çalışmıyor"; hata=1; }
+          echo "----- kapsayıcı çıktısı -----"; docker logs epm 2>&1 | tail -40
+          exit $hata
   deploy:
-    needs: test
+    needs: [test, docker]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     concurrency: { group: yayin, cancel-in-progress: false }

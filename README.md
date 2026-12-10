@@ -15,7 +15,7 @@ npm run dev        # http://localhost:3000
 
 ### A) GitHub + Easypanel (sublueizmir.com ile aynı yapı)
 
-**Yayın akışı:** GitHub'a gönderim → GitHub Actions: güvenlik denetimi + içerik denetimi + tüm testler + derleme + canlı sunucu denemesi → hepsi geçerse Easypanel'e sinyal → Easypanel kodu çeker, `Dockerfile` ile derler, kesintisiz yayınlar. Testlerden biri düşerse sinyal gitmez; site önceki hâliyle çalışır. Otomatik içerik görevleri (`AUTOMATION.md`) de bu yoldan geçer.
+**Yayın akışı:** GitHub'a gönderim → GitHub Actions: güvenlik denetimi + içerik denetimi + tüm testler + derleme + canlı sunucu denemesi + Docker görüntüsünün 1024 MB sınırla denenmesi → hepsi geçerse Easypanel'e sinyal → Easypanel kodu çeker, `Dockerfile` ile derler, kesintisiz yayınlar. Testlerden biri düşerse sinyal gitmez; site önceki hâliyle çalışır. Otomatik içerik görevleri (`AUTOMATION.md`) de bu yoldan geçer.
 
 **1. GitHub:** `emreatalar-hue` hesabında yeni, boş bir depo açın: `epropulsionmotor` (Private önerilir; README eklemeden). Kod bu depoya gönderilir.
 
@@ -31,7 +31,7 @@ npm run dev        # http://localhost:3000
 | Alan adları | | `epropulsionmotor.com` → port **3000**, HTTPS açık; `www.epropulsionmotor.com` → port **3000**, HTTPS açık (site kendisi çıplak alan adına yönlendirir) |
 | Dağıtımlar | Otomatik dağıtım | **Kapalı** (yayını testlerden sonra GitHub Actions başlatır) |
 | | Deploy Webhook | adresi kopyalayın → GitHub Secret `EASYPANEL_DEPLOY_URL` |
-| Kaynaklar | Bellek sınırı | 1 GB (en az 512 MB) |
+| Kaynaklar | Bellek sınırı | **1024 MB** (Dockerfile Node yığınını derlemede 768 MB, çalışırken 512 MB ile sınırlar; CI aynı görüntüyü 1024 MB sınırla dener) |
 
 **3. GitHub ayarları** (depo → Settings):
 1. *Deploy keys* → Add deploy key → başlık `Easypanel`, anahtar Easypanel'in Kaynak → Git altında gösterdiği `ssh-ed25519 …` satırı; "Allow write access" **işaretsiz**.
