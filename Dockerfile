@@ -1,6 +1,8 @@
 # epropulsionmotor.com — Easypanel (Docker) için yayın görüntüsü
 # Derleme: bağımlılıklar → next build → yalnızca çalışma için gerekenler. Uygulama yetkisiz "node" kullanıcısıyla çalışır.
 # Sitenin kalıcı verisi yoktur (form WhatsApp'a gider); Volume gerekmez.
+# Bellek: servis Easypanel'de 1024 MB ile sınırlıdır. Node yığını derlemede 768 MB, çalışırken 512 MB ile
+# sınırlanır; kalan pay görsel işleme (sharp) ve Node'un kendi ihtiyacı içindir. CI aynı görüntüyü 1024 MB'ta dener.
 
 FROM node:22-bookworm-slim AS deps
 WORKDIR /app
@@ -9,7 +11,7 @@ RUN if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm inst
 
 FROM node:22-bookworm-slim AS build
 WORKDIR /app
-ENV NEXT_TELEMETRY_DISABLED=1
+ENV NEXT_TELEMETRY_DISABLED=1 NODE_OPTIONS=--max-old-space-size=768
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 # Google Analytics kimliği derlemede okunur (Easypanel → Build args / Environment: NEXT_PUBLIC_GA_ID)
@@ -19,7 +21,7 @@ RUN npm run build && npm prune --omit=dev --no-audit --no-fund
 
 FROM node:22-bookworm-slim AS run
 WORKDIR /app
-ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0
+ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0 NODE_OPTIONS=--max-old-space-size=512
 COPY --from=build --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/.next ./.next
 COPY --from=build --chown=node:node /app/public ./public

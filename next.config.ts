@@ -7,6 +7,8 @@ const isStatic = process.env.STATIC_EXPORT === '1';
 const nextConfig: NextConfig = {
   ...(isStatic ? { output: 'export', images: { unoptimized: true }, trailingSlash: true } : {}),
   poweredByHeader: false,
+  // 1024 MB'lık sunucuda derleme belleğini düşük tutmak için sayfalar tek işçiyle üretilir
+  experimental: { cpus: 1 },
   ...(isStatic
     ? {}
     : {
