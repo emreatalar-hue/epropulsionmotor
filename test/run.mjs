@@ -282,6 +282,12 @@ for (const l of internalLinks) {
   check(await page.isVisible('#karsilastirma table.cmp'), 'Navy 3.0 rakip karşılaştırma tablosu');
   const html = (await page.content()).toLowerCase();
   check(!html.includes('torqeedo') && !/daha iyi|üstün/.test(await page.textContent('#karsilastirma')), 'karşılaştırmada rakip adı ve üstünlük sıfatı yok');
+  const olc = await page.evaluate(() => {
+    const w = document.querySelector('#karsilastirma .wrap'), n = document.querySelector('#karsilastirma .note'), s = document.querySelector('#karsilastirma .scroll');
+    return { wrap: w.clientWidth, note: n.getBoundingClientRect().width, sw: s.scrollWidth, cw: s.clientWidth };
+  });
+  check(olc.note >= olc.wrap - 2, `karşılaştırma açıklaması sayfa genişliğinde (${Math.round(olc.note)}/${olc.wrap})`);
+  check(olc.sw <= olc.cw + 1, `karşılaştırma tablosu yana taşmıyor (${olc.sw}/${olc.cw})`);
   await page.close();
   const { page: p3 } = await openPage('/urun/elite');
   check(((await p3.textContent('#karsilastirma')) || '').includes('Rakibi yok') && !(await p3.$('#karsilastirma table')), 'eLite: rakibi yok notu');
