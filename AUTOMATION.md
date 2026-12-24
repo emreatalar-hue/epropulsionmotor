@@ -64,6 +64,6 @@ Fotoğraflar yalnızca epropulsion.com (üretici) ve Erke Marine'in kendi matery
 
 ## Görev raporu
 
-Raporda her zaman: ne değişti, kontrol ajanının kararı, gönderildi mi, onayınıza bırakılan bir konu var mı.
+Raporda her zaman: ne değişti, iki kontrol ajanının kararı, gönderildi mi, onayınıza bırakılan bir konu var mı.
 
 Her çalışmanın sonunda kısa bir özet yazılır: ne eklendi (başlık, ürün, kaynak adresleri), neyin atlandığı ve nedeni. Hiçbir şey bulunamadıysa bu da belirtilir ve commit yapılmaz.
