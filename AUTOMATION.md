@@ -13,9 +13,10 @@ Site sahibinin kuralı: **hiçbir değişiklik, ayrı bir kontrol ajanı onaylam
 1. Değişikliği yap, `node scripts/validate-content.mjs` çalıştır, commit et ama **henüz gönderme**.
 2. Agent aracıyla (subagent_type `general-purpose`) **ayrı bir kontrol ajanı** başlat. Ona yalnızca şunları ver: depo yolu, `git show --stat HEAD` ve `git show HEAD` çıktısı, bu dosyanın ilgili bölümü ve şu görev: *"Bu değişikliği bağımsız olarak denetle; hiçbir dosyayı değiştirme. Kontrol et: (a) bilgiler doğru ve kaynakla doğrulanabilir mi (teknik değerler data/products.json veya üreticinin resmi sayfasıyla aynı mı, uydurma rakam/yorum/fiyat var mı), (b) Türkçe dil hatası, (c) kırık bağlantı, yanlış ürün adresi, (d) siteyi bozabilecek bir şey var mı (kod, ayar, sayfa yapısı, toplu silme), (e) bu dosyadaki kurallara uyuyor mu. Sonunda tek satır karar ver: ONAY ya da RED: <neden>."*
 3. Kontrol ajanı RED derse sorunları düzelt, aynı commit'e ekle (`git commit --amend`) ve 2. adımı bir kez daha yap (kontrol ajanına `git diff origin/main..HEAD` ver). İkinci kez de RED ise **gönderme**; değişikliği `git reset --hard origin/main` ile geri al ve raporda nedenini yaz.
-4. Yalnızca ONAY alınca `main`'e gönder.
+   **İkinci ajan (Emre'nin kararı, 2026-12-24):** ziyaretçiye görünen her değişiklikte (rehber yazısı, fotoğraf, video, Instagram, benzin fiyatı) ilk ajandan ayrı bir `icerik-ekran` ajanı da çalışır ve sayfayı mobil ile masaüstünde açıp bakar. Bu ajan türü oturumda yoksa `general-purpose` ajana `.claude/agents/icerik-ekran.md` dosyasındaki talimat verilir. RED/RET kuralı onun için de aynıdır.
+4. Yalnızca iki ajan da ONAY verince `main`'e gönder.
 5. **Büyük değişiklik sayılır, gönderilmez, raporda site sahibine sorulur:** kod dosyaları (`app/`, `components/`, `lib/`, `scripts/`, `next.config.ts`, `package.json`, `.github/`), ürün fiyatları ya da stok mantığı, yasal metinler, mevcut bir yazının ya da ürün bilgisinin silinmesi veya anlamının değişmesi, 10'dan fazla dosyaya dokunan değişiklikler (Instagram'da en yeni 24 paylaşımı tutmak için eski görsellerin silinmesi bu sınıra ve silme kuralına dahil değildir). Bu görevlerin dokunabileceği yerler yalnızca: `content/rehber/*.md`, `data/blog.json`, `data/fuel.json`, `data/products.json` içinde yalnızca `gallery` ve `videos` alanları, `data/instagram.json`, `public/img/p/`, `public/img/ig/`.
-6. Raporda kontrol ajanının kararını (ONAY/RED ve kısa gerekçe) mutlaka yaz.
+6. Raporda iki kontrol ajanının da kararını (ONAY/RED ve kısa gerekçe) mutlaka yaz.
 
 ## 1. Rehber yazısı (2 günde bir)
 
