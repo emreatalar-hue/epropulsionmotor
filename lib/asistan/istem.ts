@@ -15,7 +15,7 @@ export const WEB_SEARCH_TYPE = 'web_search_20250305';
 export const WEB_FETCH_TYPE = 'web_fetch_20250910';
 
 /** Karşılama mesajı (panelde ilk mesaj; modele gönderilmez). */
-export const WELCOME = 'Merhaba, ben bu sitenin **yapay zekâ asistanıyım** (gerçek bir kişi değilim). Teknenize ya da şişme botunuza uygun motoru, şaft boyunu, batarya ve şarj seçeneklerini birlikte bulabiliriz. Teknenizin tipini ve boyunu yazarak başlayabilirsiniz.\n\nLütfen ad, telefon, adres gibi kişisel bilgilerinizi yazmayın. Yazdıklarınız, kişisel bilgiler otomatik gizlendikten sonra yanıt üretilmesi için yapay zekâ hizmet sağlayıcımıza (Anthropic) iletilir.';
+export const WELCOME = 'Merhaba, ben bu sitenin **yapay zekâ asistanıyım** (gerçek bir kişi değilim). Teknenize ya da şişme botunuza uygun motoru, şaft boyunu, batarya ve şarj seçeneklerini birlikte bulabiliriz. Teknenizin tipini ve boyunu yazarak başlayabilirsiniz.\n\nLütfen ad, telefon, adres gibi kişisel bilgilerinizi yazmayın. Yazdıklarınız, kişisel bilgiler otomatik olarak gizlenmeye çalışıldıktan sonra yanıt üretilmesi için yapay zekâ hizmet sağlayıcımıza (Anthropic) iletilir.';
 
 interface Picker { t: string; s: string; h: string; w: string; d: [string, string][]; a: [string, string][]; n?: string }
 const H = home as unknown as { O: Picker[]; SH: [string, string, string, number][]; F: [string, string][] };

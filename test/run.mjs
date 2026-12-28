@@ -422,6 +422,8 @@ async function openAssist(route, width = 1280) {
     const wa = await page.$eval('.wa', (e) => e.getBoundingClientRect().toJSON());
     check(fab.bottom <= wa.top - 4 && fab.right <= width, `asistan düğmesi WhatsApp'ın üstünde, üst üste binmez (${width}px)`);
     check(!(await page.evaluate(() => document.querySelector('.as-fab').textContent.match(/PEKA/i))), 'düğmede isim yok');
+    const hit = await page.$$eval('.hero .cta .btn', (bs) => { const f = document.querySelector('.as-fab').getBoundingClientRect(); return bs.filter((b) => { const r = b.getBoundingClientRect(); return r.right > f.left && r.left < f.right && r.bottom > f.top && r.top < f.bottom; }).length; });
+    check(hit === 0, `ana sayfa düğmeleri asistan düğmesinin altında kalmaz (${width}px)`);
     await page.click('.as-fab');
     await page.waitForSelector('.as[role=dialog]');
     const box = await page.$eval('.as', (e) => e.getBoundingClientRect().toJSON());

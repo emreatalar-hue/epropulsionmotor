@@ -74,7 +74,7 @@ export function PrivacyContent() {
       </ul>
       <h2>Aktarım</h2>
       <p>
-        Hizmet aldığımız WhatsApp LLC / Meta Platforms (mesajlaşma), Google (analitik; yalnızca onayınızla), Anthropic PBC (yapay zekâ asistanı; yalnızca kişisel bilgileri gizlenmiş mesaj metni), barındırma hizmeti aldığımız sunucu sağlayıcısı ve e-posta
+        Hizmet aldığımız WhatsApp LLC / Meta Platforms (mesajlaşma), Google (analitik; yalnızca onayınızla), Anthropic PBC (yapay zekâ asistanı; yalnızca kişisel bilgileri gizlenmeye çalışılmış mesaj metni), barındırma hizmeti aldığımız sunucu sağlayıcısı ve e-posta
         hizmet sağlayıcımız; servis talebinizde ePropulsion Türkiye distribütörü Erke Marine; talep hâlinde yetkili kamu kurumları ile hukuk ve
         mali danışmanlarımız. Verileriniz pazarlama listelerine eklenmez, satılmaz.
       </p>

@@ -422,7 +422,7 @@ body:has(.as-fab) .totop{bottom:152px}
 .as-list{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--soft)}
 .as-msg{max-width:88%;padding:10px 12px;border-radius:14px;overflow-wrap:anywhere}
 .as-msg p{margin:0;max-width:none}
-.as-msg p+p,.as-msg p+ul,.as-msg ul+p,.as-msg p+ol,.as-msg ol+p{margin-top:8px}
+.as-msg p+p,.as-msg p+ul,.as-msg ul+p,.as-msg p+ol,.as-msg ol+p,.as-msg ul+ol,.as-msg ol+ul{margin-top:8px}
 .as-msg ul,.as-msg ol{margin:0;padding-left:20px}.as-msg li+li{margin-top:4px}
 .as-msg a{font-weight:600;color:var(--blue)}
 .as-msg.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
@@ -455,3 +455,5 @@ body:has(.as-fab) .totop{bottom:152px}
 .nw{white-space:nowrap}
 /* 601–680 px: çerez bandı (en çok 560 px) WhatsApp düğmesine binmesin */
 @media(min-width:601px) and (max-width:680px){body:has(.ck:not([hidden])) .wa{bottom:80px}body:has(.ck:not([hidden])) .as-fab{bottom:150px}body:has(.ck:not([hidden])):has(.as-fab) .totop{bottom:214px}}
+/* Dar ekranda ana sayfa düğmeleri sağdaki yüzen asistan düğmesinin altında kalmasın */
+@media(max-width:420px){body:has(.as-fab) .hero .cta{padding-right:62px}}

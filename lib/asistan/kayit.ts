@@ -201,6 +201,8 @@ export function rateLimit(key: string, max: number, windowSec: number, now = Dat
   if (!b || b.reset <= now) {
     buckets.set(k, { n: 1, reset: now + windowSec * 1000 });
     if (buckets.size > 20_000) for (const [kk, v] of buckets) if (v.reset <= now) buckets.delete(kk);
+    // Bellek tavanı: süresi dolmamış kayıtlar da çok birikirse en eskiler atılır (Map ekleme sırasını korur).
+    if (buckets.size > 50_000) for (const kk of [...buckets.keys()].slice(0, 10_000)) buckets.delete(kk);
     return true;
   }
   b.n += 1;

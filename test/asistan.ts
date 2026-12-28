@@ -59,6 +59,14 @@ async function main() {
   ok(wantsHuman('Gerçek bir kişiyle görüşmek istiyorum') && !wantsHuman('Spirit 2 kaç kilo?'), 'temsilci isteği algısı');
   ok(handoffText('E-ABC234').includes('Görüşme no: E-ABC234') && !handoffText('x').includes('Görüşme'), 'WhatsApp hazır mesajı');
   ok(validRef('E-ABC234') && !validRef('P-ABC234'), 'görüşme no biçimi');
+  {
+    const { clientIp } = await import('@/lib/asistan/istek');
+    const h = (o: Record<string, string>) => new Headers(o);
+    ok(clientIp(h({ 'x-forwarded-for': '6.6.6.6, 203.0.113.9' }), {}) === '203.0.113.9', 'IP: XFF zincirinin sağdaki (vekilin yazdığı) değeri');
+    ok(clientIp(h({ 'x-forwarded-for': '1.2.3.4', 'cf-connecting-ip': '9.9.9.9' }), {}) === '1.2.3.4', 'IP: uydurma CF-Connecting-IP yok sayılır');
+    ok(clientIp(h({ 'x-forwarded-for': '1.2.3.4', 'cf-connecting-ip': '9.9.9.9' }), { ASISTAN_CLOUDFLARE: '1' }) === '9.9.9.9', 'IP: Cloudflare ayarıyla CF-Connecting-IP');
+    ok(clientIp(h({ 'x-forwarded-for': 'kotu-deger' }), {}) === 'yok' && clientIp(h({ 'x-forwarded-for': '1.2.3.4:5678' }), {}) === '1.2.3.4', 'IP: geçersiz değer ve port');
+  }
 
   // ---------------------------------------------------------------- Araçlar
   const sp = runTool('get_product', { slug: 'spirit-2' }, prices) as any;
@@ -220,6 +228,8 @@ async function main() {
   ok(blocked, 'hatalı deneme sınırı');
   const afterBlock = await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan', { headers: { ...auth, 'x-forwarded-for': '7.7.7.7' } }));
   ok(afterBlock.status === 429, 'sınır dolunca doğru şifre de denetlenmez (429)');
+  const spoof = await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan', { headers: { ...wrong, 'x-forwarded-for': '5.5.5.5, 7.7.7.7', 'cf-connecting-ip': '4.4.4.4' } }));
+  ok(spoof.status === 429, 'uydurma XFF/CF başlığıyla sınır aşılamaz');
   ok((await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan', { headers: { 'x-forwarded-for': '8.8.8.8' } }))).status === 401, 'şifresiz açılış hatalı deneme sayılmaz');
 
   rmSync(DIR, { recursive: true, force: true });

@@ -35,7 +35,7 @@ jobs:
       # rakip marka adı ve kaynak adresleri yalnızca sunucuda kalmalı; tarayıcıya giden paketlerde geçmemeli
       - name: Rakip adı tarayıcı paketlerinde yok
         run: |
-          if grep -rli 'torqeedo' .next/static; then echo "::error::Tarayıcıya giden dosyalarda rakip marka adı geçiyor"; exit 1; fi
+          if grep -rliE 'torqeedo|minn ?kota|vetus' .next/static; then echo "::error::Tarayıcıya giden dosyalarda rakip marka adı geçiyor"; exit 1; fi
           echo "Tarayıcı paketleri temiz."
       - name: Test araçları
         run: npm i --no-save --no-audit --no-fund esbuild playwright && npx playwright install --with-deps chromium
