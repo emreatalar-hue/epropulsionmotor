@@ -52,7 +52,7 @@ export function PrivacyContent() {
   return (
     <>
       <h1>Gizlilik ve KVKK Aydınlatma Metni</h1>
-      <p className="meta">Son güncelleme: 4 Aralık 2026</p>
+      <p className="meta">Son güncelleme: 28 Aralık 2026</p>
       <p>
         Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 uyarınca, epropulsionmotor.com sitesini kullanırken ve bizimle
         iletişime geçerken işlenen kişisel verileriniz hakkında sizi bilgilendirmek için hazırlanmıştır. Sitede üyelik veya ödeme alanı yoktur.
@@ -62,6 +62,7 @@ export function PrivacyContent() {
       <h2>İşlenen veriler ve toplama yöntemi</h2>
       <ul>
         <li><b>Teklif ve iletişim:</b> ad soyad, telefon, isteğe bağlı e-posta, il, tekne bilgileri ve mesaj içeriği. Teklif formu bilgileri sitemizin sunucusuna kaydedilmez; cihazınızda WhatsApp mesajına dönüştürülür ve yalnızca siz <b>Gönder</b>&apos;e bastığınızda bize ulaşır. Telefon veya e-posta ile ilettiğiniz bilgiler de bu kapsamdadır.</li>
+        <li><b>Yapay zekâ asistanı:</b> sohbet penceresine yazdığınız mesajlar ve asistanın yanıtları, yazışmanın tarihi ve başladığı sayfa (ayrıntılar <a className="link" href="#asistan">aşağıda</a>).</li>
         <li><b>Site kullanımı:</b> IP adresi, tarayıcı/cihaz bilgisi, ziyaret zamanı ve istenen sayfa (barındırma sağlayıcısının sunucu kayıtları); yalnızca çerez bandında onay verirseniz Google Analytics çerez kimliği ve sayfa/tıklama olayları.</li>
       </ul>
       <h2>Amaçlar ve hukuki sebepler</h2>
@@ -73,14 +74,27 @@ export function PrivacyContent() {
       </ul>
       <h2>Aktarım</h2>
       <p>
-        Hizmet aldığımız WhatsApp LLC / Meta Platforms (mesajlaşma), Google (analitik; yalnızca onayınızla), barındırma hizmeti aldığımız sunucu sağlayıcısı ve e-posta
+        Hizmet aldığımız WhatsApp LLC / Meta Platforms (mesajlaşma), Google (analitik; yalnızca onayınızla), Anthropic PBC (yapay zekâ asistanı; yalnızca kişisel bilgileri gizlenmiş mesaj metni), barındırma hizmeti aldığımız sunucu sağlayıcısı ve e-posta
         hizmet sağlayıcımız; servis talebinizde ePropulsion Türkiye distribütörü Erke Marine; talep hâlinde yetkili kamu kurumları ile hukuk ve
         mali danışmanlarımız. Verileriniz pazarlama listelerine eklenmez, satılmaz.
       </p>
+      <h2 id="asistan">Yapay zekâ asistanı</h2>
+      <p>
+        Sitenin sağ alt köşesindeki asistan bir <b>yapay zekâ</b> uygulamasıdır; gerçek bir kişi değildir. Ürün seçimi, kullanım ve bakım
+        sorularınızı yanıtlar; yanıtlar otomatik üretilir ve hatalı olabilir, fiyat ve stokta mağaza sayfası esastır. Asistan hakkınızda
+        hukuki ya da benzeri önemli bir karar vermez; sipariş ve ödeme bilgilerinize erişmez.
+      </p>
+      <ul>
+        <li><b>Anonim kullanım:</b> asistana ad, telefon, e-posta, adres, T.C. kimlik no gibi kişisel bilgilerinizi yazmamanızı rica ederiz; yalnızca teknenizi ve sorunuzu yazmanız yeterlidir. Yine de yazılırsa bu bilgiler, mesaj yapay zekâya gönderilmeden ve kaydedilmeden önce otomatik olarak gizlenir.</li>
+        <li><b>Aktarım:</b> yanıtın üretilmesi için gizlenmiş mesaj metni hizmet sağlayıcımız Anthropic PBC&apos;ye (ABD) iletilir. Asistan teknik bir soruyu yanıtlamak için web araması yapabilir; aramalarda kişisel bilgi kullanılmaz.</li>
+        <li><b>Saklama:</b> yazışmalar, yanıt kalitesinin denetlenmesi ve kötüye kullanımın önlenmesi için (meşru menfaat, m.5/2-f) sunucumuzda kişisel bilgiler gizlenmiş olarak son mesajdan itibaren en fazla 90 gün saklanır ve süre sonunda kendiliğinden silinir. Tarayıcınızda yalnızca konuşmanızın rastgele belirteci tutulur; penceredeki “Yeni konuşma” düğmesi bu belirteci siler.</li>
+        <li><b>Gerçek kişiyle görüşme:</b> pencerede “Bize yazın” ile dilediğiniz an WhatsApp veya telefonla bize ulaşabilirsiniz.</li>
+      </ul>
       <h2>Yurt dışına aktarım</h2>
       <p>
         WhatsApp ve Google sunucuları yurt dışında (ağırlıklı olarak ABD ve AB) bulunur. Google Analytics kapsamındaki aktarım, çerez
-        bandında vereceğiniz açık rızaya (KVKK m.9) dayanır. WhatsApp, sizin tercih ettiğiniz iletişim kanalıdır; istemezseniz bize telefon
+        bandında vereceğiniz açık rızaya (KVKK m.9) dayanır. Yapay zekâ asistanına yazılan mesajlar, kişisel bilgiler otomatik gizlendikten sonra
+        Anthropic&apos;in ABD&apos;deki sunucularına iletilir; asistan kişisel veri aktarılmadan kullanılacak şekilde tasarlanmıştır. WhatsApp, sizin tercih ettiğiniz iletişim kanalıdır; istemezseniz bize telefon
         ({PHONE}) veya e-posta (<Mail />) ile ulaşabilirsiniz.
       </p>
       <h2>Saklama süresi</h2>
@@ -118,7 +132,7 @@ export function CookieContent() {
   return (
     <>
       <h1>Çerez Politikası</h1>
-      <p className="meta">Son güncelleme: 4 Aralık 2026</p>
+      <p className="meta">Son güncelleme: 28 Aralık 2026</p>
       <p>Bu politika, {OPERATOR} tarafından işletilen epropulsionmotor.com sitesinde kullanılan çerezleri ve benzeri teknolojileri açıklar.</p>
       <h2>Çerez nedir?</h2>
       <p>
@@ -130,6 +144,7 @@ export function CookieContent() {
         <thead><tr><th>Tür</th><th>Amaç ve süre</th></tr></thead>
         <tbody>
           <tr><td><b>Zorunlu</b></td><td>Çerez tercihinizin ve ürün listesinde seçtiğiniz kategori filtresinin hatırlanması (tarayıcınızın yerel depolama alanında, siz silene kadar). Sitenin çalışması için gereklidir; kapatılamaz.</td></tr>
+          <tr><td><b>Yapay zekâ asistanı</b></td><td>Asistanı kullanırsanız konuşmanızın rastgele belirteci (sayfa değişince konuşma sürsün diye) tarayıcınızın yerel depolama alanında, pencerenin açık olup olmadığı bilgisi ise yalnızca o sekme boyunca tutulur. “Yeni konuşma” düğmesi belirteci siler.</td></tr>
           <tr><td><b>YouTube videoları</b></td><td>Ürün sayfalarındaki videolar youtube-nocookie.com üzerinden ve yalnızca oynat düğmesine bastığınızda yüklenir. Oynattığınızda YouTube (Google) tarayıcınızın yerel depolama alanına veri yazabilir ve izleme verilerini kendi politikası kapsamında işler. Video önizleme görseli YouTube sunucularından (i.ytimg.com) yüklenir; bu sırada IP adresiniz Google&apos;a iletilir.</td></tr>
           <tr><td><b>Instagram bağlantısı</b></td><td>Instagram yalnızca bağlantı olarak verilir; sitemize Instagram içeriği gömülmez ve Instagram çerezi yerleştirilmez.</td></tr>
           <tr><td><b>Analitik (Google Analytics 4)</b></td><td>Yalnızca çerez bandında “Kabul et”e basarsanız yüklenir. Hangi sayfaların ziyaret edildiği ve hangi düğmelere tıklandığı gibi bilgileri takma ad niteliğinde bir çerez kimliğiyle ölçer; GA4 IP adreslerini saklamaz. Veriler Google&apos;ın yurt dışındaki sunucularına aktarılır ve en fazla 14 ay tutulur. Çerezler: _ga (2 yıl), _ga_&lt;kimlik&gt; (2 yıl).</td></tr>

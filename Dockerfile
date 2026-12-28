@@ -26,6 +26,9 @@ COPY --from=build --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/.next ./.next
 COPY --from=build --chown=node:node /app/public ./public
 COPY --from=build --chown=node:node /app/package.json /app/next.config.ts ./
+# Yapay zekâ asistanının yazışma ve harcama kayıtları (Easypanel'de bu yola kalıcı volume bağlanır: /app/kayit)
+RUN mkdir -p /app/kayit && chown node:node /app/kayit
+ENV ASISTAN_KAYIT=/app/kayit
 USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=40s --retries=3 \

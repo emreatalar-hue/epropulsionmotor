@@ -35,6 +35,11 @@ await esbuild.build({ ...common, entryPoints: [join(ROOT, 'test/unit.ts')], outf
 try { console.log(execFileSync('node', [join(OUT, '.unit.cjs'), ROOT]).toString().trim()); }
 catch (e) { console.log(e.stdout?.toString()); failures++; results.push('✗ birim testleri başarısız'); }
 
+// 1b) Asistan birim testleri (sahte API, geçici kayıt klasörü; ağ yok)
+await esbuild.build({ ...common, entryPoints: [join(ROOT, 'test/asistan.ts')], outfile: join(OUT, '.asistan.cjs'), platform: 'node', format: 'cjs' });
+try { console.log(execFileSync('node', [join(OUT, '.asistan.cjs')], { env: { ...process.env, ASISTAN: '', ANTHROPIC_API_KEY: '' } }).toString().trim()); }
+catch (e) { console.log(e.stdout?.toString()); failures++; results.push('✗ asistan testleri başarısız'); }
+
 // 2) SSR
 await esbuild.build({ ...common, entryPoints: [join(ROOT, 'test/ssr.tsx')], outfile: join(OUT, '.ssr.cjs'), platform: 'node', format: 'cjs',
   define: { 'process.env.NODE_ENV': '"production"' } });
@@ -382,6 +387,81 @@ for (const l of internalLinks) {
   const order = await page.evaluate(() => ['.pgal', '.pd h1', '.pfaq'].map((s) => document.querySelector(s).getBoundingClientRect().top));
   check(order[0] < order[1] && order[1] < order[2], 'telefonda sıra: görsel → başlık/fiyat → sorular');
   await page.close();
+}
+
+// 7) Yapay zekâ asistanı penceresi (sunucu uçları sahte: Playwright yönlendirmesi; gerçek uç mantığı test/asistan.ts'te)
+async function openAssist(route, width = 1280) {
+  const page = await browser.newPage({ viewport: { width, height: 900 } });
+  const errors = [];
+  page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
+  page.on('console', (m) => { if (m.type() === 'error' && !EXTERNAL.test(m.text()) && !/Failed to load resource/.test(m.text())) errors.push(m.text()); });
+  const sent = [];
+  await page.route('**/api/asistan/durum', (r) => r.fulfill({ json: { enabled: true, welcome: 'Merhaba, ben bu sitenin **yapay zekâ asistanıyım**.', maxChars: 1000 } }));
+  await page.route('**/api/asistan/mesaj', (r) => {
+    sent.push(JSON.parse(r.request().postData() || '{}'));
+    const ev = (e, d) => `event: ${e}\ndata: ${JSON.stringify(d)}\n\n`;
+    r.fulfill({ status: 200, headers: { 'content-type': 'text/event-stream' }, body: ev('meta', { cid: 'A'.repeat(43), ref: 'E-ABC234' }) + ev('redacted', {}) + ev('status', { text: 'Ürün bilgisine bakıyorum…' })
+      + ev('delta', { t: '3,3 m şişme bot için [ePropulsion Spirit 1.0 Plus](/urun/spirit-1-plus) uygun. ' }) + ev('delta', { t: '**Kısa şaft** seçin. <img src=x onerror=alert(1)>' }) + ev('done', {}) });
+  });
+  await page.route('**/api/asistan/temsilci', (r) => r.fulfill({ json: { ok: true } }));
+  await page.goto(BASE + route + (route.endsWith('/') ? '' : '/'), { waitUntil: 'load' });
+  await page.waitForFunction(() => window.__hydrated === true, null, { timeout: 10000 }).catch(() => errors.push('hydrate tamamlanmadı'));
+  return { page, errors, sent };
+}
+{
+  const { page: p0 } = await openPage('/');
+  await p0.waitForTimeout(1200);
+  check(!(await p0.$('.as-fab')), 'asistan kapalıyken (uç yok) düğme görünmez');
+  await p0.close();
+  for (const width of [1280, 768, 390, 320]) {
+    const { page, errors, sent } = await openAssist('/', width);
+    if (width <= 600) await page.click('.ck-btn').catch(() => {});
+    await page.waitForSelector('.as-fab', { timeout: 5000 }).catch(() => {});
+    check(await page.isVisible('.as-fab'), `asistan düğmesi görünür (${width}px)`);
+    const fab = await page.$eval('.as-fab', (e) => e.getBoundingClientRect().toJSON());
+    const wa = await page.$eval('.wa', (e) => e.getBoundingClientRect().toJSON());
+    check(fab.bottom <= wa.top - 4 && fab.right <= width, `asistan düğmesi WhatsApp'ın üstünde, üst üste binmez (${width}px)`);
+    check(!(await page.evaluate(() => document.querySelector('.as-fab').textContent.match(/PEKA/i))), 'düğmede isim yok');
+    await page.click('.as-fab');
+    await page.waitForSelector('.as[role=dialog]');
+    const box = await page.$eval('.as', (e) => e.getBoundingClientRect().toJSON());
+    check(box.left >= 0 && box.right <= width + 0.5 && box.top >= 0, `pencere ekrana sığar (${width}px)`);
+    if (width <= 600) check(Math.round(box.width) === width, `dar ekranda pencere tam ekran (${width}px)`);
+    check((await page.textContent('.as-title')).includes('Yapay zekâ asistanı') && (await page.textContent('.as-list')).includes('yapay zekâ asistanıyım'), 'pencere başlığı ve karşılama');
+    const sw = await page.evaluate(() => document.documentElement.scrollWidth);
+    check(sw <= width, `asistan açıkken yatay taşma yok (${width}px): ${sw}`);
+    const hs = await page.$$eval('.as-head > *, .as-foot > *, .as-hint', (els) => els.filter((e) => !e.classList.contains('sr') && e.scrollWidth > e.clientWidth + 1).map((e) => e.className || e.tagName));
+    check(hs.length === 0, `pencere başlık ve alt satırında taşma yok (${width}px): ${hs.join(',')}`);
+    await page.fill('.as-input textarea', 'Numaram 05321234567, 330 şişme botuma hangi motor?');
+    await page.keyboard.press('Enter');
+    await page.waitForSelector('.as-msg.bot a[href="/urun/spirit-1-plus/"], .as-msg.bot a[href="/urun/spirit-1-plus"]', { timeout: 5000 }).catch(() => {});
+    check(sent.length === 1 && sent[0].text.includes('330') && sent[0].path === '/', 'mesaj uca gider');
+    check(await page.$('.as-msg.bot a[href^="/urun/spirit-1-plus"]') !== null, 'yanıttaki ürün bağlantısı');
+    check(await page.$('.as-msg.bot strong') !== null && !(await page.$('.as-msg img')), 'kalın yazı çizilir, HTML çizilmez');
+    check((await page.textContent('.as-msg.me')).includes('330') && (await page.isVisible('.as-red')), 'müşteri mesajı ve gizleme notu');
+    check(await page.evaluate(() => localStorage.getItem('epm_asistan_cid')) === 'A'.repeat(43), 'konuşma belirteci tarayıcıda');
+    await page.click('.as-link');
+    check(await page.isVisible('.as-card .as-wa'), '"Bize yazın" → WhatsApp kartı');
+    const waHref = await page.getAttribute('.as-card .as-wa', 'href');
+    check(waHref.includes('905321714864') && decodeURIComponent(waHref).includes('E-ABC234'), 'WhatsApp bağlantısı görüşme numarasıyla');
+    const sw2 = await page.evaluate(() => document.documentElement.scrollWidth);
+    check(sw2 <= width, `yanıtlardan sonra yatay taşma yok (${width}px)`);
+    await page.keyboard.press('Escape');
+    check(!(await page.$('.as[role=dialog]')) && (await page.isVisible('.as-fab')), 'Esc pencereyi kapatır');
+    check(errors.length === 0, `asistan konsol hatası yok (${width}px): ${errors.join(' | ').slice(0, 300)}`);
+    await page.close();
+  }
+  // ürün sayfası: dar ekranda satın alma düğmeleri görünürken yüzen düğme gizlenir
+  const { page } = await openAssist('/urun/spirit-2', 390);
+  await page.waitForSelector('.as-fab', { timeout: 5000, state: 'attached' }).catch(() => {});
+  await page.$eval('.buy', (e) => e.scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(400);
+  check(await page.$eval('.as-fab', (e) => e.classList.contains('off')), 'satın al düğmeleri görünürken asistan düğmesi gizlenir');
+  await page.close();
+  // gizlilik sayfasında asistan bölümü
+  const { page: pg } = await openPage('/gizlilik');
+  check(await pg.isVisible('#asistan') && (await pg.textContent('main')).includes('Anthropic'), 'gizlilik metninde asistan bölümü');
+  await pg.close();
 }
 
 await browser.close();

@@ -87,6 +87,27 @@ NEXT_PUBLIC_PRICE_API=/api/fiyatlar.php npm run build:static
 
 `.env.example` dosyasını `.env.local` olarak kopyalayıp doldurun.
 
+## Yapay zekâ asistanı
+
+Sağ altta, WhatsApp düğmesinin üstünde duran sohbet asistanı (pesinkaca.com'daki asistanın isimsiz uyarlaması; kod `lib/asistan/`,
+`components/asistan/`, uçlar `app/api/asistan/[islem]`, yönetim `app/yonetim/asistan`). Anthropic Claude ile çalışır; ürün bilgisini,
+canlı fiyat ve stoğu sitenin kendi verisinden alır, teknik ayrıntı için web araması yapabilir. Varsayılan **kapalıdır**.
+
+Easypanel → servis → **Ortam** (Environment):
+
+| Değişken | Açıklama |
+| --- | --- |
+| `ASISTAN` | `1` asistanı açar; başka değer/boş → düğme görünmez, uçlar 404. |
+| `ANTHROPIC_API_KEY` | Anthropic API anahtarı (yalnız sunucuda; tarayıcıya gitmez). |
+| `ASISTAN_GUNLUK_LIMIT_USD` | Günlük harcama tavanı (varsayılan `3`). Dolunca asistan susar, WhatsApp gösterilir. |
+| `ASISTAN_YONETIM_SIFRE` | `/yonetim/asistan` sayfasının şifresi (en az 12 karakter; kullanıcı adı `yonetim`). Boşsa sayfa kapalı. |
+| `ASISTAN_MODEL` | İsteğe bağlı model kimliği (varsayılan `lib/asistan/ayar.ts` → `DEFAULT_MODEL`). |
+| `ASISTAN_SAKLAMA_GUN` | Yazışma saklama süresi, gün (varsayılan `90`). |
+
+Easypanel → servis → **Depolama** (Mounts): **Volume** ekleyin, bağlama yolu `/app/kayit`. Yazışmalar ve günlük harcama buraya
+yazılır; volume yoksa her yayında silinir (asistan yine çalışır). Yazışmalara yalnızca kişisel bilgileri gizlenmiş metin yazılır, IP adresi
+saklanmaz. Kurallar ve gizlilik metni: `lib/asistan/istem.ts`, `components/legal.tsx` (#asistan).
+
 ## Klasörler
 
 | Yol | İçerik |

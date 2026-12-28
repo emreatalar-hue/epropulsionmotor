@@ -403,3 +403,51 @@ nav:not(.s) .btn.o{color:#fff;border-color:#ffffffcc}
 #payback{font-size:clamp(18px,2vw,26px);overflow-wrap:anywhere}
 footer a[href^="tel:"],footer a[href*="whatsapp"]{white-space:nowrap}
 .cards3 div{overflow-wrap:break-word}
+/* Yapay zekâ asistanı (components/asistan/). Düğme sağ altta, WhatsApp düğmesinin üstünde; pencere masaüstünde sağ altta, dar ekranda tam ekran. */
+.as-fab{position:fixed;right:18px;bottom:88px;z-index:50;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 20px 0 14px;border:0;border-radius:30px;background:var(--blue);color:#fff;font:700 15px var(--ff);cursor:pointer;box-shadow:0 8px 24px #0003;transition:opacity .2s,transform .15s}
+.as-fab:hover{background:var(--deep)}
+.as-fab:disabled{cursor:progress}
+.as-fab.off{opacity:0;pointer-events:none}
+body:has(.as-fab) .totop{bottom:152px}
+@media(max-width:600px){.as-fab{right:21px;width:52px;padding:0;justify-content:center}.as-fab-t{display:none}body:has(.ck:not([hidden])) .as-fab{bottom:182px}body:has(.ck:not([hidden])):has(.as-fab) .totop{bottom:246px}}
+.as{position:fixed;right:16px;bottom:16px;z-index:60;width:380px;max-width:calc(100vw - 32px);height:min(600px,calc(100vh - 32px));height:min(600px,calc(100dvh - 32px));display:flex;flex-direction:column;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 48px #0004;overflow:hidden;font-size:15px;line-height:1.5}
+@media(max-width:600px){.as{inset:0;width:100%;max-width:none;height:100%;height:100dvh;border:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}}
+.as-head{display:flex;align-items:center;gap:10px;padding:10px 6px 10px 14px;background:var(--blue);color:#fff}
+.as-avatar{flex:0 0 36px;height:36px;border-radius:50%;background:#fff;color:var(--blue);display:flex;align-items:center;justify-content:center}
+.as-title{flex:1;min-width:0;margin:0;font-size:16px;line-height:1.25;color:#fff;display:flex;flex-direction:column}
+.as-sub{font-size:13px;font-weight:500;color:#dbe8f6}
+.as-hbtn{min-height:44px;min-width:44px;padding:0 8px;border:0;border-radius:10px;background:transparent;color:#fff;font:600 14px var(--ff);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px}
+.as-hbtn:hover{background:#ffffff1f}.as-hbtn:disabled{opacity:.5;cursor:default}
+.as-new{white-space:nowrap}
+.as-list{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--soft)}
+.as-msg{max-width:88%;padding:10px 12px;border-radius:14px;overflow-wrap:anywhere}
+.as-msg p{margin:0;max-width:none}
+.as-msg p+p,.as-msg p+ul,.as-msg ul+p,.as-msg p+ol,.as-msg ol+p{margin-top:8px}
+.as-msg ul,.as-msg ol{margin:0;padding-left:20px}.as-msg li+li{margin-top:4px}
+.as-msg a{font-weight:600;color:var(--blue)}
+.as-msg.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
+.as-msg.me{align-self:flex-end;background:var(--ink);color:#fff;border-bottom-right-radius:4px;white-space:pre-wrap}
+.as-msg.err{border-color:#b42318;color:#7a1a12}
+.as-red{font-size:13px;opacity:.85;margin-top:6px!important}
+.as-src{font-size:13px;color:var(--mute);margin-top:8px!important}
+.as-typing{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:14px}
+.as-msg .as-typing{margin-top:4px}
+.as-dots{display:inline-flex;gap:4px}.as-dots i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:as-dot 1.2s infinite ease-in-out}
+.as-dots i:nth-child(2){animation-delay:.15s}.as-dots i:nth-child(3){animation-delay:.3s}
+@keyframes as-dot{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.as-dots i{animation:none;opacity:.6}.as-fab{transition:none}}
+.as-card{align-self:stretch;background:#fff;border:1.5px solid var(--blue);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.as-card p{margin:0;max-width:none}
+.as-btns{display:flex;flex-wrap:wrap;gap:8px}.as-btns .btn{flex:1 1 auto;padding:0 14px;min-height:44px;white-space:nowrap}
+.as-wa{background:#1e7b3a;color:#fff}.as-wa:hover{background:#17652f}
+.as-meta{font-size:13px;color:var(--mute);margin:0}
+.as-hint{margin:0;max-width:none;padding:6px 12px;font-size:12.5px;line-height:1.4;color:var(--mute);background:#fff;border-top:1px solid var(--line)}
+.as-input{display:flex;align-items:flex-end;gap:8px;padding:4px 10px 6px;background:#fff}
+.as-input textarea{flex:1;min-height:44px;max-height:140px;resize:none;font:16px/1.4 var(--ff);padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;color:var(--ink);field-sizing:content}
+.as-input textarea:focus-visible{outline:3px solid var(--blue);outline-offset:0;border-color:var(--blue)}
+.as-send{flex:0 0 48px;height:48px;border:0;border-radius:12px;background:var(--blue);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.as-send:disabled{opacity:.45;cursor:default}
+.as-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;max-width:none;padding:0 12px 6px;background:#fff;font-size:13px;color:var(--mute)}
+.as-foot a{color:var(--mute)}
+.as-link{min-height:44px;border:0;background:none;color:var(--blue);font:700 14px var(--ff);cursor:pointer;white-space:nowrap;padding:0 4px}
+.as-errt{color:#b42318}

@@ -11,7 +11,7 @@ declare module 'react' {
   export interface ChangeEvent<T> { target: T & { value: string } }
   export interface SyntheticEvent<T = Element> { currentTarget: T; target: EventTarget | null; stopPropagation(): void; preventDefault(): void }
   export interface TouchEvent<T = Element> extends SyntheticEvent<T> { touches: TouchList; changedTouches: TouchList }
-  export interface KeyboardEvent<T = Element> extends SyntheticEvent<T> { key: string }
+  export interface KeyboardEvent<T = Element> extends SyntheticEvent<T> { key: string; shiftKey: boolean; nativeEvent: { isComposing: boolean } }
   export interface MouseEvent<T = Element> extends SyntheticEvent<T> { clientX: number; clientY: number }
   export interface FormEvent<T = Element> extends SyntheticEvent<T> {}
   export interface RefObject<T> { current: T }
@@ -19,6 +19,8 @@ declare module 'react' {
   export function useRef<T>(init: T | null): RefObject<T | null>;
   export function useCallback<T>(fn: T, deps: unknown[]): T;
   export function useMemo<T>(fn: () => T, deps: unknown[]): T;
+  export function useId(): string;
+  export type ComponentType<P = Record<string, unknown>> = (props: P) => ReactElement | null;
   export const Fragment: unknown;
   export interface DOMAttributes<T> { children?: ReactNode; onClick?: (e: { currentTarget: T; target: EventTarget | null }) => void; onChange?: (e: { target: T & { value: string } }) => void; onError?: () => void; dangerouslySetInnerHTML?: { __html: string } }
   export interface HTMLAttributes<T> extends DOMAttributes<T> { className?: string; id?: string; style?: CSSProperties; role?: string; title?: string; tabIndex?: number; hidden?: boolean; [k: `aria-${string}`]: unknown; [k: `data-${string}`]: unknown }

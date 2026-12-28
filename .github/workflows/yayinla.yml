@@ -47,6 +47,9 @@ jobs:
           k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: www.epropulsionmotor.com" http://127.0.0.1:3000/rehber); echo "$k  www yönlendirmesi"; [ "$k" = "308" ] || hata=1
           k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: epropulsionmotor.com" http://127.0.0.1:3000/urun/spirit-2.html); echo "$k  eski .html adresi"; [ "$k" = "308" ] || hata=1
           k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: epropulsionmotor.com" http://127.0.0.1:3000/urun/olmayan-urun); echo "$k  bilinmeyen ürün"; [ "$k" = "404" ] || hata=1
+          d=$(curl -s -H "Host: epropulsionmotor.com" http://127.0.0.1:3000/api/asistan/durum); echo "asistan durumu: $d"; [ "$d" = '{"enabled":false}' ] || hata=1
+          k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: epropulsionmotor.com" -H "Origin: https://evil.example" -X POST -d '{"text":"x"}' http://127.0.0.1:3000/api/asistan/mesaj); echo "$k  asistan başka kökenden"; [ "$k" = "403" ] || hata=1
+          k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: epropulsionmotor.com" http://127.0.0.1:3000/yonetim/asistan); echo "$k  yönetim (şifresiz kapalı)"; [ "$k" = "404" ] || hata=1
           echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
           exit $hata
   # Easypanel'deki görüntünün aynısını 1024 MB sınırla çalıştırır: açılış, sayfalar, görsel işleme, bellek tavanı
