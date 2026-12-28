@@ -460,4 +460,6 @@ body:has(.as-fab) .totop{bottom:152px}
 @media(max-width:680px){body:has(.as-fab) .hero .in{padding-right:max(78px,5vw)}}
 /* Sayfa en alta kaydırılınca alt bilgi metni yüzen düğmelerin (asistan, WhatsApp, yukarı çık) altında kalmasın */
 body:has(.as-fab) footer{padding-bottom:210px}
-@media(max-width:600px){body:has(.as-fab):has(.ck:not([hidden])) footer{padding-bottom:300px}}
+@media(max-width:680px){body:has(.as-fab):has(.ck:not([hidden])) footer{padding-bottom:300px}}
+/* Dar ekranda kargo şeridi yazısı sağdaki yüzen düğmelerin altında kalmasın */
+@media(max-width:680px){.strip .wrap{padding-right:78px}}

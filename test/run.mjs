@@ -479,13 +479,14 @@ async function openAssist(route, width = 1280) {
     }
   }
   // sayfa en alttayken alt bilgi metni yüzen düğmelerin altında kalmaz
-  for (const [w, hgt] of [[1440, 900], [1280, 900], [1024, 768], [768, 1024], [390, 844], [320, 640]]) {
-    for (const route of ['/gizlilik', '/']) {
+  for (const [w, hgt] of [[1440, 900], [1280, 900], [1024, 768], [768, 1024], [680, 800], [640, 700], [390, 844], [320, 640]]) {
+    for (const [route, ck] of [['/gizlilik', false], ['/', false], ['/gizlilik', true]]) {
       const p = await browser.newPage({ viewport: { width: w, height: hgt } });
       await p.route('**/api/asistan/durum', (r) => r.fulfill({ json: { enabled: true, welcome: 'Merhaba', maxChars: 1000 } }));
       await p.goto(BASE + route + (route.endsWith('/') ? '' : '/'), { waitUntil: 'load' });
-      await p.click('.ck-btn').catch(() => {});
+      if (!ck) await p.click('.ck-btn').catch(() => {});
       await p.waitForSelector('.as-fab', { timeout: 5000 }).catch(() => {});
+      if (ck) check(await p.isVisible('.ck'), `çerez bandı açık durumda denendi (${w}px)`);
       await p.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
       await p.waitForTimeout(400);
       const over = await p.evaluate(() => {
@@ -499,7 +500,7 @@ async function openAssist(route, width = 1280) {
         }
         return out;
       });
-      check(over.length === 0, `alt bilgi yüzen düğmelerin altında kalmaz (${route} ${w}×${hgt}): ${over.join(' | ')}`);
+      check(over.length === 0, `alt bilgi yüzen düğmelerin altında kalmaz (${route} ${w}×${hgt}, çerez bandı ${ck ? 'açık' : 'kapalı'}): ${over.join(' | ')}`);
       await p.close();
     }
   }
