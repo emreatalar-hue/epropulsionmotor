@@ -25,6 +25,10 @@ async function dir(sub = '') {
     const want = storeDir();
     try {
       await mkdir(join(want, 'sohbet'), { recursive: true });
+      // Klasör var ama yazılamıyor olabilir (ör. köke ait bind mount): küçük bir deneme dosyasıyla sınanır.
+      const probe = join(want, `.yazma-denemesi-${randomBytes(4).toString('hex')}`);
+      await writeFile(probe, '');
+      await unlink(probe);
       base = want;
     } catch (err) {
       base = join(tmpdir(), 'asistan-kayit');
@@ -34,6 +38,8 @@ async function dir(sub = '') {
   }
   return sub ? join(base, sub) : base;
 }
+/** Gerçekte kullanılan kayıt klasörü (yönetim sayfası; geçici klasöre düşüldüyse o görünür). */
+export const activeDir = async () => dir();
 /** Testler için: klasörü sıfırlar. */
 export const resetStoreForTests = () => {
   base = null;
@@ -184,6 +190,11 @@ export async function cleanup(now = Date.now()) {
 
 const buckets = new Map<string, { n: number; reset: number }>();
 /** Anahtar başına pencere içinde en çok `max` istek. IP adresi özetlenerek anahtar olur. */
+/** Sayacı artırmadan sınır dolmuş mu (yönetim girişinde, şifre denetiminden önce). */
+export function limitReached(key: string, max: number, now = Date.now()) {
+  const b = buckets.get(createHash('sha256').update(key).digest('hex').slice(0, 24));
+  return Boolean(b && b.reset > now && b.n >= max);
+}
 export function rateLimit(key: string, max: number, windowSec: number, now = Date.now()) {
   const k = createHash('sha256').update(key).digest('hex').slice(0, 24);
   const b = buckets.get(k);

@@ -6,6 +6,7 @@
 // POST'larda köken denetimi, gövde sınırı, IP başına hız sınırı. Kapalıyken (ASISTAN≠1) tüm uçlar 404 döner (durum hariç).
 import { clientIp, sameOrigin, readJson } from '@/lib/asistan/istek';
 import { prepareMessage, streamMessage, history, markHuman, widgetConfig } from '@/lib/asistan/hizmet';
+import { assistantEnabled } from '@/lib/asistan/ayar';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -30,6 +31,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ isle
 export async function POST(request: Request, { params }: { params: Promise<{ islem: string }> }) {
   const { islem } = await params;
   if (!['mesaj', 'temsilci'].includes(islem)) return fail(404, 'Bulunamadı.');
+  // Asistan kapalıyken gövde hiç okunmaz.
+  if (!assistantEnabled()) return fail(404, 'Asistan şu an kapalı.');
   if (!sameOrigin(request)) return fail(403, 'Geçersiz istek kaynağı.');
   let body: Record<string, unknown>;
   try {

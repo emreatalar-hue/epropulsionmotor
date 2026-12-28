@@ -3,7 +3,7 @@
 // (en az 12 karakter; tanımsızsa sayfa kapalıdır). Hatalı denemeler IP başına 15 dakikada 10 ile sınırlı. Arama motorlarına kapalı.
 import { timingSafeEqual, createHash } from 'node:crypto';
 import { ADMIN_USER, LIMITS, adminPassword, dailyLimitUsd, istanbulTime, retentionDays, storeDir, usdText } from '@/lib/asistan/ayar';
-import { getConversation, listConversations, spendHistory, rateLimit } from '@/lib/asistan/kayit';
+import { getConversation, listConversations, spendHistory, rateLimit, limitReached, activeDir } from '@/lib/asistan/kayit';
 import { clientIp } from '@/lib/asistan/istek';
 
 export const runtime = 'nodejs';
@@ -42,9 +42,12 @@ export async function GET(req: Request) {
   const pass = adminPassword();
   if (!pass) return new Response(page('Kapalı', '<h1>Yönetim sayfası kapalı</h1><p>Easypanel\'de ASISTAN_YONETIM_SIFRE (en az 12 karakter) tanımlanınca açılır.</p>'), { status: 404, headers: HEAD });
   const ip = clientIp(req.headers);
+  // Sınır dolmuşsa şifre hiç denetlenmez (doğru şifre de 15 dakika beklemek zorunda).
+  const tooMany = () => new Response(page('Çok fazla deneme', '<h1>Çok fazla hatalı deneme</h1><p>15 dakika sonra tekrar deneyin.</p>'), { status: 429, headers: HEAD });
+  if (limitReached(`admin:${ip}`, LIMITS.adminFails15m[0])) return tooMany();
   if (!authorized(req, pass)) {
-    const allowed = rateLimit(`admin:${ip}`, ...LIMITS.adminFails15m);
-    if (!allowed) return new Response(page('Çok fazla deneme', '<h1>Çok fazla hatalı deneme</h1><p>15 dakika sonra tekrar deneyin.</p>'), { status: 429, headers: HEAD });
+    // Yalnız şifre denendiyse (Authorization başlığı varsa) hatalı deneme sayılır; ilk açılıştaki şifre penceresi sayılmaz.
+    if (req.headers.get('authorization') && !rateLimit(`admin:${ip}`, ...LIMITS.adminFails15m)) return tooMany();
     return new Response(page('Giriş gerekli', '<h1>Giriş gerekli</h1>'), { status: 401, headers: { ...HEAD, 'www-authenticate': 'Basic realm="Asistan yonetimi", charset="UTF-8"' } });
   }
   const url = new URL(req.url);
@@ -73,7 +76,7 @@ export async function GET(req: Request) {
   const nav = pages > 1 ? `<nav>${pg > 1 ? `<a href="?sayfa=${pg - 1}">← Önceki</a>` : ''}<span class="m">Sayfa ${pg}/${pages}</span>${pg < pages ? `<a href="?sayfa=${pg + 1}">Sonraki →</a>` : ''}</nav>` : '';
   const sp = spend.length ? `<div class="wrap"><table><thead><tr><th>Gün</th><th>Harcama</th></tr></thead><tbody>${spend.map((s) => `<tr><td>${esc(s.day.split('-').reverse().join('.'))}</td><td>${esc(usdText(s.usd))}</td></tr>`).join('')}</tbody></table></div>` : '<p class="m">Henüz harcama yok.</p>';
   return new Response(page('Asistan yazışmaları', `<h1>Asistan yazışmaları</h1>
-<p class="m">Toplam ${total} yazışma · Günlük tavan ${esc(usdText(dailyLimitUsd()))} · Saklama ${retentionDays()} gün · Kayıt klasörü ${esc(storeDir())}. Yazışmalarda kişisel bilgiler yer tutucuyla gizlenmiş olarak tutulur.</p>
+<p class="m">Toplam ${total} yazışma · Günlük tavan ${esc(usdText(dailyLimitUsd()))} · Saklama ${retentionDays()} gün · Kayıt klasörü ${esc(await activeDir())}${(await activeDir()) !== storeDir() ? ' (kalıcı klasör yazılamadı; kayıtlar yeniden başlatmada silinir)' : ''}. Yazışmalarda kişisel bilgiler yer tutucuyla gizlenmiş olarak tutulur.</p>
 ${nav}<div class="wrap"><table><thead><tr><th>Görüşme no</th><th>İlk mesaj</th><th>Mesaj</th><th>Durum</th><th>Maliyet</th></tr></thead><tbody>${list || '<tr><td colspan="5">Henüz yazışma yok.</td></tr>'}</tbody></table></div>${nav}
 <h2>Son 14 günün harcaması</h2>${sp}`), { headers: HEAD });
 }

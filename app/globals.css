@@ -451,3 +451,7 @@ body:has(.as-fab) .totop{bottom:152px}
 .as-foot a{color:var(--mute)}
 .as-link{min-height:44px;border:0;background:none;color:var(--blue);font:700 14px var(--ff);cursor:pointer;white-space:nowrap;padding:0 4px}
 .as-errt{color:#b42318}
+@media(max-width:400px){.as-sub,.as-new{display:none}}
+.nw{white-space:nowrap}
+/* 601–680 px: çerez bandı (en çok 560 px) WhatsApp düğmesine binmesin */
+@media(min-width:601px) and (max-width:680px){body:has(.ck:not([hidden])) .wa{bottom:80px}body:has(.ck:not([hidden])) .as-fab{bottom:150px}body:has(.ck:not([hidden])):has(.as-fab) .totop{bottom:214px}}

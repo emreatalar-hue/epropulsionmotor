@@ -182,12 +182,17 @@ async function main() {
   process.env.ASISTAN = '';
   const durum = await apiGET(new Request('https://epropulsionmotor.com/api/asistan/durum'), { params: Promise.resolve({ islem: 'durum' }) });
   ok(JSON.stringify(await durum.json()) === '{"enabled":false}', 'durum: kapalı');
+  const offPost = await apiPOST(new Request('https://epropulsionmotor.com/api/asistan/mesaj', { method: 'POST', headers: { origin: 'https://epropulsionmotor.com', host: 'epropulsionmotor.com' }, body: '{"text":"x"}' }), { params: Promise.resolve({ islem: 'mesaj' }) });
+  ok(offPost.status === 404, 'kapalıyken mesaj 404 (gövde okunmadan)');
+  process.env.ASISTAN = '1';
+  process.env.ANTHROPIC_API_KEY = 'test-anahtar';
   const cross = await apiPOST(new Request('https://epropulsionmotor.com/api/asistan/mesaj', { method: 'POST', headers: { origin: 'https://evil.example', host: 'epropulsionmotor.com' }, body: '{"text":"x"}' }), { params: Promise.resolve({ islem: 'mesaj' }) });
   ok(cross.status === 403, 'başka kökenden POST reddedilir');
   const big = await apiPOST(new Request('https://epropulsionmotor.com/api/asistan/mesaj', { method: 'POST', headers: { origin: 'https://epropulsionmotor.com', host: 'epropulsionmotor.com' }, body: JSON.stringify({ text: 'x'.repeat(9000) }) }), { params: Promise.resolve({ islem: 'mesaj' }) });
   ok(big.status === 400, 'büyük gövde reddedilir');
-  const off = await apiPOST(new Request('https://epropulsionmotor.com/api/asistan/mesaj', { method: 'POST', headers: { origin: 'https://epropulsionmotor.com', host: 'epropulsionmotor.com' }, body: '{"text":"x"}' }), { params: Promise.resolve({ islem: 'mesaj' }) });
-  ok(off.status === 404, 'kapalıyken mesaj 404');
+  const bigCl = await apiPOST(new Request('https://epropulsionmotor.com/api/asistan/mesaj', { method: 'POST', headers: { origin: 'https://epropulsionmotor.com', host: 'epropulsionmotor.com', 'content-length': '50000000' }, body: '{"text":"x"}' }), { params: Promise.resolve({ islem: 'mesaj' }) });
+  ok(bigCl.status === 400, 'büyük Content-Length okunmadan reddedilir');
+  process.env.ASISTAN = '';
 
   // ---------------------------------------------------------------- Yönetim sayfası
   process.env.ASISTAN_YONETIM_SIFRE = '';
@@ -209,9 +214,13 @@ async function main() {
   const det = await adminGET(new Request(`https://epropulsionmotor.com/yonetim/asistan?id=${p4.conv.id}`, { headers: auth }));
   ok(det.status === 200 && (await det.text()).includes('Yanıt'), 'yazışma ayrıntısı');
   ok((await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan?id=../../etc', { headers: auth }))).status === 404, 'geçersiz kimlik 404');
+  const wrong = { 'x-forwarded-for': '7.7.7.7', authorization: `Basic ${Buffer.from('yonetim:yanlis-sifre').toString('base64')}` };
   let blocked = false;
-  for (let i = 0; i < 12; i++) if ((await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan', { headers: { 'x-forwarded-for': '7.7.7.7' } }))).status === 429) blocked = true;
+  for (let i = 0; i < 12; i++) if ((await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan', { headers: wrong }))).status === 429) blocked = true;
   ok(blocked, 'hatalı deneme sınırı');
+  const afterBlock = await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan', { headers: { ...auth, 'x-forwarded-for': '7.7.7.7' } }));
+  ok(afterBlock.status === 429, 'sınır dolunca doğru şifre de denetlenmez (429)');
+  ok((await adminGET(new Request('https://epropulsionmotor.com/yonetim/asistan', { headers: { 'x-forwarded-for': '8.8.8.8' } }))).status === 401, 'şifresiz açılış hatalı deneme sayılmaz');
 
   rmSync(DIR, { recursive: true, force: true });
   console.log(`Asistan testleri: ${passes} geçti, ${fails} başarısız`);

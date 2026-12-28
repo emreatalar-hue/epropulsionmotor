@@ -37,7 +37,7 @@ Büyük şişme bot üreticilerinin güncel kataloglarında görülen azami moto
 Gözlemler:
 - Aynı boyda **rulo tabanlı** botların azami gücü daha düşüktür; **alüminyum/sert tabanlı** ve **RIB** (sert gövdeli) botlar daha yüksek güç taşır.
 - Bu botların neredeyse tamamı **kısa şaft** için tasarlanmıştır.
-- Elektrikli motorların gücü (0,5–6 kW) bu plakaların çoğunun altında kalır. Asıl sorun genellikle güç sınırı değil, **doğru şaft, batarya kapasitesi ve ağırlık** olur. Yine de küçük botlarda plakayı mutlaka kontrol ettir.
+- Şişme botlara uygun elektrikli motorların gücü (0,5–6 kW) bu plakaların çoğunun altında kalır. Asıl sorun genellikle güç sınırı değil, **doğru şaft, batarya kapasitesi ve ağırlık** olur. Yine de küçük botlarda plakayı mutlaka kontrol ettir.
 
 ### 1.3 Yaygın bot ölçülerine göre ePropulsion önerisi
 Sitedeki tekne tipi seçici ve rehberlerle aynı mantık: eLite tek kişi ve kısa mesafe; Spirit 1.0 Plus / Spirit 1 (1 kW sınıfı) 2,5–3,5 m şişme bot ve yat botu; Spirit 2 (2 kW) büyük şişme bot, RIB tender, yük ve rüzgâr; Navy serisi (48 V harici batarya) ağır yük ve uzun saatler.
@@ -181,7 +181,7 @@ Model bazında değerler ürün verisinden alınır. Burada mimari ve planlama b
 - X-Serisi ve büyük sistemlerde ihtiyaç analizi şarttır: tekne boyu, ağırlığı, hedef seyir hızı, günlük kullanım ve marinadaki elektrik altyapısı. Bunlar olmadan kapasite önerme; teklif formuna yönlendir.
 
 ### 3.5 Hidrojenerasyon hangi modellerde?
-- **Var:** Spirit 1.0 Evo, yeni Spirit 1, Spirit 2, Navy 3.0 Evo ve Navy 6.0 Evo, Pod Drive 1.0/3.0/6.0 Evo, Pod Drive eSSA, X-Serisi, I-Serisi.
+- **Var:** Spirit 1.0 Evo, yeni Spirit 1, Spirit 2, Navy 3.0 Evo (sitedeki Navy 3.0 için ürün verisine ve mağazadaki sürüme bak) ve Navy 6.0 Evo, Pod Drive 1.0/3.0/6.0 Evo, Pod Drive eSSA, X-Serisi, I-Serisi.
 - **Yok:** Spirit 1.0 Plus, eLite.
 - Üretici notu: hidrojenerasyon belirli koşullarda ve **yalnız ePropulsion bataryalarıyla** çalışır (Spirit 2'de Spirit Battery Ultra ve E-Serisi). Üretim değerleri için ürün verisini kullan.
 
@@ -216,7 +216,7 @@ Spirit 1.0 Plus kılavuzundaki kodların anlamı (yalnız bu model için örnek)
 | E56/E57 | Şarj/deşarj aşırı akım | Kapatıp aç, düşük hızda devam; sıcaklığı kontrol et |
 | E58/E59 | Batarya donanım/hücre arızası | **Kullanma, servise başvur** |
 
-Spirit 2 / yeni Spirit 1'de kodlar farklıdır (üç haneli kodlar da var). Bu modellerde genel davranış: batarya %10'un altına inince ve bazı hatalarda motor **güç sınırlama moduna** girer (çoğu hatada azami güç %50'ye düşer); batarya %50 ve %10'da sesli uyarı verir; Spirit 2'de boost için batarya en az %20–30 dolu olmalı. Aşırı ısınma kodlarında motoru soğumaya bırak, pervane sıkışması kodunda pervaneyi temizle, düşük batarya kodlarında şarj et; sürerse yetkili bayi.
+Spirit 2 / yeni Spirit 1'de kodlar farklıdır (üç haneli kodlar da var). Bu modellerde genel davranış: batarya %10'un altına inince ve bazı hatalarda motor **güç sınırlama moduna** girer (çoğu hatada azami güç %50'ye düşer); batarya %50 ve %10'da sesli uyarı verir; Spirit 2 ve yeni Spirit 1'de boost yalnız yekeli sürümde, bir seferde en fazla 1 dakika ve batarya en az %20 doluyken çalışır. Aşırı ısınma kodlarında motoru soğumaya bırak, pervane sıkışması kodunda pervaneyi temizle, düşük batarya kodlarında şarj et; sürerse yetkili bayi.
 
 ### 4.2 Batarya bakımı ve depolama
 - Her kullanımdan sonra şarj et; uzun süre boş bekletme.
@@ -252,7 +252,7 @@ Spirit 2 / yeni Spirit 1'de kodlar farklıdır (üç haneli kodlar da var). Bu m
 - Motoru veya bataryayı açmayı, kabloyu kesip eklemeyi, şarj cihazı değiştirmeyi, güvenlik sistemini devre dışı bırakmayı **asla önerme**.
 - Kullanıcının yapabilecekleri: kapatıp açma, pervane temizliği (güç kesikken), durulama, şarj, kılavuzdaki kalibrasyon, konektör temizliği.
 - Bunların ötesinde: "Model, seri numarası, hata kodu fotoğrafı ve fatura bilgisiyle yetkili servise başvurun; Türkiye'de servis distribütör Erke Marine üzerinden yürür, isterseniz mağazamız da yardımcı olur."
-- Garanti: üreticinin standart garantisi 24 ay ya da 1.000 çalışma saati (hangisi önce dolarsa); ayrıntı için SSS ve mağaza. Kendi müdahalesinin garantiyi etkileyebileceğini belirt.
+- Garanti: üreticinin standart garantisi hobi kullanımında 24 ay ya da 1.000 çalışma saati (hangisi önce dolarsa), ticari kullanımda 12 aydır; ayrıntı için SSS ve mağaza. Kendi müdahalesinin garantiyi etkileyebileceğini belirt.
 
 ---
 

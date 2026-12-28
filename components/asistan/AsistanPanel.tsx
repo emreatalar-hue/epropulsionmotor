@@ -73,7 +73,7 @@ function ContactCard({ refNo, intro }: { refNo: string; intro: string }) {
         <a className="btn as-wa" href={c.wa} target="_blank" rel="noopener noreferrer" data-ev="whatsapp_click">WhatsApp&apos;tan yaz</a>
         <a className="btn o" href={c.tel}>Ara: {c.phone}</a>
       </div>
-      <p className="as-meta">{c.hours ? `Çalışma saatleri: ${c.hours}. ` : ''}{refNo ? <>Görüşme no: <strong>{refNo}</strong></> : null}</p>
+      <p className="as-meta">{c.hours ? `Çalışma saatleri: ${c.hours}. ` : ''}{refNo ? <span className="nw">Görüşme no: <strong>{refNo}</strong></span> : null}</p>
     </div>
   );
 }
@@ -119,8 +119,9 @@ export default function AsistanPanel({ cfg, onClose }: { cfg: { welcome: string;
     return () => document.removeEventListener('keydown', k);
   }, [onClose]);
   useEffect(() => {
+    // Karşılama metni baştan okunsun: yalnız yeni mesaj, akış ya da iletişim kartı varken en alta kaydırılır.
     const el = list.current;
-    if (el) el.scrollTop = el.scrollHeight;
+    if (el && (msgs.length || live || handoff || budget)) el.scrollTop = el.scrollHeight;
   }, [msgs, live, handoff, budget]);
 
   const onKey = useCallback((e: KeyboardEvent<HTMLDivElement>) => {
@@ -218,9 +219,9 @@ export default function AsistanPanel({ cfg, onClose }: { cfg: { welcome: string;
           <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" /></svg>
         </span>
         <h2 className="as-title" id={titleId}>Yapay zekâ asistanı<span className="as-sub">Tekneniz için doğru motoru bulalım</span></h2>
-        <button type="button" className="as-hbtn" onClick={reset} disabled={busy} title="Yeni konuşma">
+        <button type="button" className="as-hbtn" onClick={reset} disabled={busy} title="Yeni konuşma" aria-label="Yeni konuşma">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 5v14M5 12h14" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
-          <span className="as-new">Yeni<span className="sr"> konuşma</span></span>
+          <span className="as-new" aria-hidden="true">Yeni</span>
         </button>
         <button type="button" className="as-hbtn" onClick={onClose} aria-label="Asistanı kapat">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>

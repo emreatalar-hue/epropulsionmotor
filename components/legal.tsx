@@ -85,7 +85,7 @@ export function PrivacyContent() {
         hukuki ya da benzeri önemli bir karar vermez; sipariş ve ödeme bilgilerinize erişmez.
       </p>
       <ul>
-        <li><b>Anonim kullanım:</b> asistana ad, telefon, e-posta, adres, T.C. kimlik no gibi kişisel bilgilerinizi yazmamanızı rica ederiz; yalnızca teknenizi ve sorunuzu yazmanız yeterlidir. Yine de yazılırsa bu bilgiler, mesaj yapay zekâya gönderilmeden ve kaydedilmeden önce otomatik olarak gizlenir.</li>
+        <li><b>Anonim kullanım:</b> asistana ad, telefon, e-posta, adres, T.C. kimlik no gibi kişisel bilgilerinizi yazmamanızı rica ederiz; yalnızca teknenizi ve sorunuzu yazmanız yeterlidir. Yine de yazılırsa bu bilgiler, mesaj yapay zekâya gönderilmeden ve kaydedilmeden önce otomatik olarak gizlenmeye çalışılır; bu gizleme her durumda kusursuz olmayabilir.</li>
         <li><b>Aktarım:</b> yanıtın üretilmesi için gizlenmiş mesaj metni hizmet sağlayıcımız Anthropic PBC&apos;ye (ABD) iletilir. Asistan teknik bir soruyu yanıtlamak için web araması yapabilir; aramalarda kişisel bilgi kullanılmaz.</li>
         <li><b>Saklama:</b> yazışmalar, yanıt kalitesinin denetlenmesi ve kötüye kullanımın önlenmesi için (meşru menfaat, m.5/2-f) sunucumuzda kişisel bilgiler gizlenmiş olarak son mesajdan itibaren en fazla 90 gün saklanır ve süre sonunda kendiliğinden silinir. Tarayıcınızda yalnızca konuşmanızın rastgele belirteci tutulur; penceredeki “Yeni konuşma” düğmesi bu belirteci siler.</li>
         <li><b>Gerçek kişiyle görüşme:</b> pencerede “Bize yazın” ile dilediğiniz an WhatsApp veya telefonla bize ulaşabilirsiniz.</li>
@@ -93,14 +93,14 @@ export function PrivacyContent() {
       <h2>Yurt dışına aktarım</h2>
       <p>
         WhatsApp ve Google sunucuları yurt dışında (ağırlıklı olarak ABD ve AB) bulunur. Google Analytics kapsamındaki aktarım, çerez
-        bandında vereceğiniz açık rızaya (KVKK m.9) dayanır. Yapay zekâ asistanına yazılan mesajlar, kişisel bilgiler otomatik gizlendikten sonra
+        bandında vereceğiniz açık rızaya (KVKK m.9) dayanır. Yapay zekâ asistanına yazılan mesajlar, kişisel bilgiler otomatik olarak gizlenmeye çalışıldıktan sonra
         Anthropic&apos;in ABD&apos;deki sunucularına iletilir; asistan kişisel veri aktarılmadan kullanılacak şekilde tasarlanmıştır. WhatsApp, sizin tercih ettiğiniz iletişim kanalıdır; istemezseniz bize telefon
         ({PHONE}) veya e-posta (<Mail />) ile ulaşabilirsiniz.
       </p>
       <h2>Saklama süresi</h2>
       <p>
         Satışa dönüşmeyen teklif yazışmaları son yazışmadan itibaren 1 yıl, satışa dönüşenler ilgili mevzuattaki süreler boyunca (TTK, VUK)
-        saklanır. Analitik veriler Google Analytics&apos;te en fazla 14 ay tutulur; süre sonunda silinir veya anonim hâle getirilir.
+        saklanır. Yapay zekâ asistanı yazışmaları, kişisel bilgiler gizlenmiş olarak son mesajdan itibaren en fazla 90 gün saklanır. Analitik veriler Google Analytics&apos;te en fazla 14 ay tutulur; süre sonunda silinir veya anonim hâle getirilir.
       </p>
       <h2>Haklarınız (KVKK m.11)</h2>
       <p>

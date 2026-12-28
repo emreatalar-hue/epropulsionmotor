@@ -1,9 +1,10 @@
 // Uç güvenlik yardımcıları: istemci IP (yalnız hız sınırı için), aynı köken denetimi, sınırlı JSON gövdesi.
 
-/** Ters vekilin (Easypanel/Traefik) eklediği ilk X-Forwarded-For adresi; yoksa X-Real-IP. */
+/** Ziyaretçi IP'si: Cloudflare arkasındaysa CF-Connecting-IP, değilse ters vekilin (Easypanel/Traefik) eklediği ilk X-Forwarded-For; yoksa X-Real-IP. */
 export function clientIp(h: Headers) {
+  const cf = (h.get('cf-connecting-ip') || '').trim();
   const xff = (h.get('x-forwarded-for') || '').split(',')[0].trim();
-  return (xff || h.get('x-real-ip') || 'yok').slice(0, 64);
+  return (cf || xff || h.get('x-real-ip') || 'yok').slice(0, 64);
 }
 
 /** POST istekleri yalnız sitenin kendi sayfalarından: Origin (yoksa Referer) istek yapılan alan adıyla aynı olmalı. */
@@ -18,11 +19,28 @@ export function sameOrigin(req: Request) {
   }
 }
 
-/** Gövdeyi en çok `max` bayt okur; aşarsa ya da JSON değilse hata fırlatır. */
+/**
+ * Gövdeyi en çok `max` bayt okur: önce Content-Length'e bakar, sonra parça parça okur ve sınır aşılınca okumayı keser
+ * (gövdenin tamamı belleğe alınmaz). Aşarsa ya da JSON nesnesi değilse hata fırlatır.
+ */
 export async function readJson(req: Request, max = 8000) {
-  const raw = await req.text();
-  if (raw.length > max) throw new Error('çok büyük');
-  const v = JSON.parse(raw);
+  if (Number(req.headers.get('content-length') || 0) > max) throw new Error('çok büyük');
+  const reader = req.body?.getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  if (reader) {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.length;
+      if (size > max) {
+        await reader.cancel().catch(() => {});
+        throw new Error('çok büyük');
+      }
+      chunks.push(value);
+    }
+  }
+  const v = JSON.parse(Buffer.concat(chunks).toString('utf8') || '{}');
   if (!v || typeof v !== 'object' || Array.isArray(v)) throw new Error('nesne değil');
   return v as Record<string, unknown>;
 }

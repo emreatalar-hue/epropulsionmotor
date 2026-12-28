@@ -10,6 +10,12 @@ type PanelType = ComponentType<{ cfg: Required<AsistanCfg>; onClose: () => void 
 const OPEN_KEY = 'epm_asistan_acik';
 let loader: Promise<PanelType> | null = null;
 const loadPanel = () => (loader ||= import('./AsistanPanel').then((m) => m.default as PanelType));
+/** Üzerine gelince / dokununca önceden yükleme: hata olursa sessizce bırakılır, tıklamada yeniden denenir. */
+const preload = () => {
+  loadPanel().catch(() => {
+    loader = null;
+  });
+};
 
 export default function AsistanLauncher() {
   const [cfg, setCfg] = useState<Required<AsistanCfg> | null>(null);
@@ -80,10 +86,10 @@ export default function AsistanLauncher() {
           type="button"
           className={`as-fab${buyVisible ? ' off' : ''}`}
           aria-haspopup="dialog"
-          aria-label="Yapay zekâ asistanına sor"
-          onPointerEnter={loadPanel}
-          onFocus={loadPanel}
-          onTouchStart={loadPanel}
+          aria-label="Asistana sor (yapay zekâ)"
+          onPointerEnter={preload}
+          onFocus={preload}
+          onTouchStart={preload}
           onClick={show}
           disabled={busy}
         >
