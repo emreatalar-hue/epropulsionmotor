@@ -455,5 +455,6 @@ body:has(.as-fab) .totop{bottom:152px}
 .nw{white-space:nowrap}
 /* 601–680 px: çerez bandı (en çok 560 px) WhatsApp düğmesine binmesin */
 @media(min-width:601px) and (max-width:680px){body:has(.ck:not([hidden])) .wa{bottom:80px}body:has(.ck:not([hidden])) .as-fab{bottom:150px}body:has(.ck:not([hidden])):has(.as-fab) .totop{bottom:214px}}
-/* Dar ekranda ana sayfa düğmeleri sağdaki yüzen asistan düğmesinin altında kalmasın */
-@media(max-width:420px){body:has(.as-fab) .hero .cta{padding-right:62px}}
+/* 680 px'e kadar asistan düğmesi yuvarlak (yalnız simge); ana sayfa giriş metni ve düğmeleri onun altında kalmasın diye sağda boşluk */
+@media(min-width:601px) and (max-width:680px){.as-fab{width:52px;padding:0;justify-content:center}.as-fab-t{display:none}}
+@media(max-width:680px){body:has(.as-fab) .hero .in{padding-right:max(78px,5vw)}}

@@ -453,6 +453,31 @@ async function openAssist(route, width = 1280) {
     check(errors.length === 0, `asistan konsol hatası yok (${width}px): ${errors.join(' | ').slice(0, 300)}`);
     await page.close();
   }
+  // ana sayfa giriş metni ve düğmeleri, yüzen asistan düğmesinin altında kalmaz (çerez bandı açık ve kapalı)
+  for (const [w, hgt] of [[320, 568], [320, 640], [360, 640], [390, 844], [440, 568], [520, 740], [520, 900], [600, 800], [640, 740], [640, 900], [680, 900], [700, 900], [820, 900]]) {
+    for (const ck of [true, false]) {
+      const p = await browser.newPage({ viewport: { width: w, height: hgt } });
+      await p.route('**/api/asistan/durum', (r) => r.fulfill({ json: { enabled: true, welcome: 'Merhaba', maxChars: 1000 } }));
+      await p.goto(BASE + '/', { waitUntil: 'load' });
+      await p.waitForSelector('.as-fab', { timeout: 5000 }).catch(() => {});
+      if (!ck) await p.click('.ck-btn').catch(() => {});
+      await p.waitForTimeout(150);
+      const over = await p.evaluate(() => {
+        const f = document.querySelector('.as-fab')?.getBoundingClientRect();
+        if (!f) return ['düğme yok'];
+        const hit = (r) => r.right > f.left && r.left < f.right && r.bottom > f.top && r.top < f.bottom;
+        const out = [];
+        for (const el of document.querySelectorAll('.hero h1, .hero p, .hero .cta .btn')) {
+          // metin satırları: Range ile her satırın kutusu
+          const rg = document.createRange(); rg.selectNodeContents(el);
+          for (const r of rg.getClientRects()) if (hit(r)) { out.push(el.tagName + ':' + (el.textContent || '').slice(0, 20)); break; }
+        }
+        return out;
+      });
+      check(over.length === 0, `ana sayfa girişi asistan düğmesinin altında kalmaz (${w}×${hgt}, çerez bandı ${ck ? 'açık' : 'kapalı'}): ${over.join(', ')}`);
+      await p.close();
+    }
+  }
   // ürün sayfası: dar ekranda satın alma düğmeleri görünürken yüzen düğme gizlenir
   const { page } = await openAssist('/urun/spirit-2', 390);
   await page.waitForSelector('.as-fab', { timeout: 5000, state: 'attached' }).catch(() => {});

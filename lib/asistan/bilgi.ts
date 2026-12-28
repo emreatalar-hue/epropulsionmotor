@@ -72,7 +72,7 @@ Sitedeki tekne tipi seçici ve rehberlerle aynı mantık: eLite tek kişi ve kı
 - Bot ve motor kılavuzlarında azami güç ve yük sınırları ayrıca yazar; ikisini de aşma.
 
 ### 1.6 Üreticinin genel eşleştirmesi (resmî rehberlerden)
-- Spirit 1.0 Plus: yat botları, şişme botlar ve **1,5 tona kadar** günübirlik yelkenliler için.
+- Spirit 1.0 Plus: yat botları ve şişme botlar için. Yelkenlilerde tonaj ve model önerisi için sitedeki tekne tipi önerilerini ve ürün verisini kullan.
 - Navy 3.0 ve Navy 6.0 Evo daha ağır tekneler içindir; tonaj sınırı için ürün verisindeki ve rehberlerdeki değerleri kullan, kendi sayını üretme.
 - Üretici, botun plakasındaki azami gücü aşmamayı ve ihtiyacı karşılayan en küçük motoru seçmeyi öğütler.
 
