@@ -458,3 +458,6 @@ body:has(.as-fab) .totop{bottom:152px}
 /* 680 px'e kadar asistan düğmesi yuvarlak (yalnız simge); ana sayfa giriş metni ve düğmeleri onun altında kalmasın diye sağda boşluk */
 @media(min-width:601px) and (max-width:680px){.as-fab{width:52px;padding:0;justify-content:center}.as-fab-t{display:none}}
 @media(max-width:680px){body:has(.as-fab) .hero .in{padding-right:max(78px,5vw)}}
+/* Sayfa en alta kaydırılınca alt bilgi metni yüzen düğmelerin (asistan, WhatsApp, yukarı çık) altında kalmasın */
+body:has(.as-fab) footer{padding-bottom:210px}
+@media(max-width:600px){body:has(.as-fab):has(.ck:not([hidden])) footer{padding-bottom:300px}}

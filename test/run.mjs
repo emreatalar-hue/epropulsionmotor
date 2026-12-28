@@ -478,6 +478,31 @@ async function openAssist(route, width = 1280) {
       await p.close();
     }
   }
+  // sayfa en alttayken alt bilgi metni yüzen düğmelerin altında kalmaz
+  for (const [w, hgt] of [[1440, 900], [1280, 900], [1024, 768], [768, 1024], [390, 844], [320, 640]]) {
+    for (const route of ['/gizlilik', '/']) {
+      const p = await browser.newPage({ viewport: { width: w, height: hgt } });
+      await p.route('**/api/asistan/durum', (r) => r.fulfill({ json: { enabled: true, welcome: 'Merhaba', maxChars: 1000 } }));
+      await p.goto(BASE + route + (route.endsWith('/') ? '' : '/'), { waitUntil: 'load' });
+      await p.click('.ck-btn').catch(() => {});
+      await p.waitForSelector('.as-fab', { timeout: 5000 }).catch(() => {});
+      await p.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+      await p.waitForTimeout(400);
+      const over = await p.evaluate(() => {
+        const fabs = [...document.querySelectorAll('.as-fab, .wa, .totop.on')].map((e) => e.getBoundingClientRect());
+        const out = [];
+        const walker = document.createTreeWalker(document.querySelector('footer'), NodeFilter.SHOW_TEXT);
+        for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+          if (!n.textContent.trim()) continue;
+          const rg = document.createRange(); rg.selectNodeContents(n);
+          for (const r of rg.getClientRects()) if (fabs.some((f) => r.right > f.left && r.left < f.right && r.bottom > f.top && r.top < f.bottom)) { out.push(n.textContent.trim().slice(0, 25)); break; }
+        }
+        return out;
+      });
+      check(over.length === 0, `alt bilgi yüzen düğmelerin altında kalmaz (${route} ${w}×${hgt}): ${over.join(' | ')}`);
+      await p.close();
+    }
+  }
   // ürün sayfası: dar ekranda satın alma düğmeleri görünürken yüzen düğme gizlenir
   const { page } = await openAssist('/urun/spirit-2', 390);
   await page.waitForSelector('.as-fab', { timeout: 5000, state: 'attached' }).catch(() => {});

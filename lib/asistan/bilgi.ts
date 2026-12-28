@@ -47,8 +47,8 @@ Sitedeki tekne tipi seçici ve rehberlerle aynı mantık: eLite tek kişi ve kı
 | 200–230 cm | Tek kişi, kısa mesafe: **eLite 500 W**. 2 kişi: **Spirit 1.0 Plus** veya **Spirit 1** | Küçük botların plakası 3–4 HP olabilir; boost/sport gücünü de plakayla karşılaştır. |
 | 250–270 cm | **Spirit 1.0 Plus** veya **Spirit 1** | Sık rüzgâra karşı, 3 kişi + eşya: **Spirit 2**. |
 | 290–310 cm | **Spirit 1** veya **Spirit 1.0 Plus** (sakin kullanım); yük/hız için **Spirit 2** | Gün boyu kullanım: yedek batarya ya da büyük bataryalı model. |
-| 320–330 cm | **Spirit 2** | Çok kişi + uzun saat: **Navy 3.0** + E-Serisi batarya. |
-| 350–360 cm | **Spirit 2** | Ağır yük, uzun süre: **Navy 3.0**. |
+| 320–330 cm | **Spirit 1.0 Plus** veya **Spirit 1** | Yük, rüzgâr ve hız için **Spirit 2**; çok kişi + uzun saat: **Navy 3.0** + E-Serisi batarya. |
+| 350–360 cm | **Spirit 1** veya **Spirit 2** (yük ve hıza göre) | Ağır yük, uzun süre: **Navy 3.0**. |
 | 380 cm ve RIB | **Spirit 2** veya **Navy 3.0** | Daha hızlı/ağır RIB: **Navy 6.0 Evo** (plaka izin veriyorsa; motor ve batarya ağırlığı belirgin artar). |
 
 Önerirken sor: kaç kişi, ne kadar eşya, günde kaç saat ve hangi hızda, rüzgâr/akıntı, motor arabayla mı taşınacak, yattan mı indirilecek. Menzil hesabını ürün kartındaki üretici test tablosu ve "Wh ÷ W = saat" formülüyle yap.
@@ -225,7 +225,7 @@ Spirit 2 / yeni Spirit 1'de kodlar farklıdır (üç haneli kodlar da var). Bu m
 - Donma altında şarj etme (bazı modellerde 0 °C altı şarj yalnız hızlı şarj cihazıyla mümkündür; model kılavuzuna bak). Sıcakken (kullanım hemen sonrası, güneş altında) şarja takma.
 - Konektör kapaklarını kapalı tut; elektrik kontaklarını ~2–3 ayda bir kontak temizleyiciyle temizle.
 - Bataryayı açma, delme, ezme; farklı tip bataryaları birbirine bağlama. Şişme, koku, ısınma, hücre hatası varsa kullanmayı bırak, servise başvur.
-- **Uçak:** IATA kurallarına göre 160 Wh'i aşan lityum bataryalar yolcu bagajında (kabin ya da bagaj) taşınamaz; yalnız tehlikeli madde kargosu olarak gider. Sitedeki tüm motor bataryaları bu sınırın üzerindedir.
+- **Uçak:** IATA kurallarına göre 160 Wh'i aşan lityum bataryalar yolcu bagajında (kabin ya da bagaj) taşınamaz; yalnız tehlikeli madde kargosu olarak gider. eLite (378 Wh), Spirit 1.0 Plus/Evo (1.276 Wh) ve Spirit 1/Spirit 2 (1.539 Wh) bataryaları bu sınırın üzerindedir; diğer modellerin kapasitesi için ürün verisine bak, yoksa kesin konuşma.
 
 ### 4.3 Tuzlu su sonrası ve düzenli bakım
 - Her tuzlu su kullanımından sonra motoru (şaft, pervane, kelepçe, trim mekanizması) tatlı suyla durula; bataryaya ve konektörlere su püskürtme, nemli bezle sil.
