@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import BlogPost from '@/components/blog/BlogPost';
 import { POSTS, POST_BY_SLUG, isLive } from '@/lib/blog';
 import { SITE_URL } from '@/lib/site';
-import { BASE_OG, OG_IMAGE, ORG_ID, breadcrumbLd, ld } from '@/lib/seo';
+import { BASE_OG, OG_IMAGE, ORG_ID, breadcrumbLd, ld, pageTitle } from '@/lib/seo';
 
 export const revalidate = 3600;
 // Sunucuda (Node.js / Docker) gelecek tarihli yazılar tarihi gelince istek anında üretilir.
@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = POST_BY_SLUG[slug];
   if (!p || !isLive(p)) return {};
   return {
-    title: p.title,
-    description: p.excerpt,
+    title: { absolute: pageTitle(p.seoTitle || p.title) },
+    description: p.seoDesc || p.excerpt,
     alternates: { canonical: `/rehber/${p.slug}` },
     openGraph: { ...BASE_OG, type: 'article', title: p.title, description: p.excerpt, url: `/rehber/${p.slug}`, publishedTime: `${p.date}T09:00:00+03:00` },
   };

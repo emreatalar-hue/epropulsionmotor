@@ -4,6 +4,7 @@ slug: sig-suda-kullanim-trim-yatirma
 date: 2027-01-13
 cat: Bakım ve kullanım
 excerpt: Kumsala yanaşırken ya da sığ bir koya girerken pervaneyi dibe vurdurmamak için motorunuzun sığ su modunu ve yatırma ayarlarını nasıl kullanacağınızı anlatıyoruz.
+seoDesc: Kumsala yanaşırken ya da sığ bir koya girerken pervaneyi dibe vurdurmamak için motorunuzun sığ su modu ve yatırma ayarları nasıl kullanılır?
 products: spirit-2, elite, navy-3
 ---
 Ege'nin en güzel koylarının çoğu sığdır. Kumsala yanaşmak, taşlık bir girişten geçmek ya da kayalıklar arasında manevra yapmak, pervanenin dibe vurma riskini artırır. Elektrikli motorların sığ suya uygun ayarları bu riski büyük ölçüde azaltır.

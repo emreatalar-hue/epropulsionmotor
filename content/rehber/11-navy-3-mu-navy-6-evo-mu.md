@@ -1,5 +1,6 @@
 ---
 title: "Navy 3.0 mı, Navy 6.0 Evo mu? 4–8 metre tekneler için karşılaştırma"
+seoTitle: "Navy 3.0 mı, Navy 6.0 Evo mu? 4–8 m tekneler için karşılaştırma"
 slug: navy-3-mu-navy-6-evo-mu
 date: 2026-12-06
 cat: Seçim rehberi

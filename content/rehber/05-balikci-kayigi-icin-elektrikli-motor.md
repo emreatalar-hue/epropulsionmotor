@@ -4,6 +4,7 @@ slug: balikci-kayigi-icin-elektrikli-motor
 date: 2026-12-04
 cat: Seçim rehberi
 excerpt: 3,5–5 metrelik ahşap ya da alüminyum kayıklarda elektrikli motor hem yakıt masrafını siler hem de balığı ürkütmeden yaklaşmanızı sağlar. Hangi güç, hangi batarya?
+seoDesc: 3,5–5 metrelik ahşap ya da alüminyum kayıklarda elektrikli motor yakıt masrafını siler, balığı ürkütmeden yaklaştırır. Hangi güç, hangi batarya?
 products: spirit-2, navy-3, spirit-1
 ---
 Kıyıdan birkaç mil açılıp oltayı atan amatör balıkçı için motor iki iş görür: meraya gitmek ve orada sessizce konum tutmak. Elektrikli motor ikincisinde benzinliden açık ara iyidir, birincisinde de çoğu zaman yeterlidir.

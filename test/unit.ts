@@ -6,6 +6,7 @@ import { parseFeed, fallbackPrices } from '@/lib/prices';
 import { PRODUCTS, BY_SLUG, BY_ID, CATEGORIES } from '@/lib/products';
 import { buildHomeData } from '@/lib/home';
 import { POSTS, BLOG_CATS, livePosts, isLive } from '@/lib/blog';
+import { DESC_MAX, TITLE_MAX, pageTitle, productDesc, productTitle } from '@/lib/seo';
 import { renderToString } from 'react-dom/server';
 import { createElement } from 'react';
 import Reviews from '@/components/product/Reviews';
@@ -108,6 +109,20 @@ for (const p of POSTS) {
     ok(path !== `/rehber/${p.slug}`, `${p.slug} kendine bağlantı vermez`);
   }
 }
+
+// arama başlıkları ve açıklamaları
+for (const p of POSTS) {
+  ok(pageTitle(p.seoTitle || p.title).length <= TITLE_MAX, `${p.slug} arama başlığı ≤${TITLE_MAX}`);
+  ok((p.seoDesc || p.excerpt).length <= DESC_MAX, `${p.slug} arama açıklaması ≤${DESC_MAX}`);
+}
+for (const p of PRODUCTS) {
+  ok(pageTitle(productTitle(p)).length <= TITLE_MAX, `${p.slug} başlık ≤${TITLE_MAX}: ${productTitle(p)}`);
+  for (const stok of [0, 1]) { const d = productDesc(p, ['1.125.051,84 TL', '', stok]); ok(d.length <= DESC_MAX, `${p.slug} açıklama ${d.length} ≤${DESC_MAX}`); }
+}
+ok(new Set(PRODUCTS.map(productTitle)).size === PRODUCTS.length, 'ürün başlıkları tekil');
+eq(productTitle(BY_SLUG['spirit-tasima-cantasi']), 'ePropulsion Spirit 1.0 Taşıma Çantası Seti Fiyatı', 'parça adı başlık düzeninde');
+eq(productTitle(BY_SLUG.elite), 'ePropulsion eLite 500 W Fiyatı – Elektrikli Kano ve SUP Motoru', 'eLite yazımı korunur');
+eq(pageTitle('Gizlilik'), 'Gizlilik | ePropulsion Motor', 'kısa başlıkta site eki kalır');
 
 // yorumlar ve Instagram bileşenleri
 ok(Array.isArray(REVIEWS) && Array.isArray(IG_POSTS), 'yorum ve Instagram verisi dizi');

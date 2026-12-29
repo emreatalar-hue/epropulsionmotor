@@ -1,5 +1,6 @@
 ---
 title: "48 V ve 96 V nedir? Elektrikli tekne sistemlerinde voltaj neden önemli?"
+seoTitle: "48 V ve 96 V nedir? Elektrikli teknede voltaj neden önemli?"
 slug: 48v-96v-sistem-voltaji
 date: 2027-03-06
 cat: Teknik

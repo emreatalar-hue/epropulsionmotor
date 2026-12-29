@@ -1,5 +1,6 @@
 ---
 title: "eLite 500 W yakından: en hafif ePropulsion'ın artıları ve sınırları"
+seoTitle: "eLite 500 W: en hafif ePropulsion'ın artıları ve sınırları"
 slug: elite-500w-inceleme
 date: 2027-03-19
 cat: Seçim rehberi

@@ -4,6 +4,7 @@ slug: kano-ve-kayak-icin-elektrikli-motor
 date: 2026-12-04
 cat: Seçim rehberi
 excerpt: Kürekle gidilen hafif teknelere motor takmak mümkün mü, mantıklı mı? eLite 500 W'ın neden bu iş için tasarlandığını ve nelere dikkat etmeniz gerektiğini anlatıyoruz.
+seoDesc: Kürekle gidilen hafif teknelere motor takmak mantıklı mı? eLite 500 W'ın neden bu iş için tasarlandığı ve kullanırken nelere dikkat etmeniz gerektiği.
 products: elite
 ---
 Kano ve kayak sahipleri genellikle aynı ikilemi yaşar: Kürek çekmek keyiflidir ama uzak bir koya gitmek ya da rüzgâra karşı dönmek yorucudur. Hafif bir elektrikli motor bu dengeyi değiştirir; gidişte motor, keyif aldığınızda kürek.

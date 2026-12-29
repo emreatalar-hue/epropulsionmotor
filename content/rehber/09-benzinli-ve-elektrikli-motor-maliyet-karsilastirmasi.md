@@ -1,5 +1,6 @@
 ---
 title: "Benzinli mi, elektrikli mi? Tekne motorunda yıllık maliyet karşılaştırması"
+seoTitle: "Benzinli mi, elektrikli mi? Tekne motorunda yıllık maliyet"
 slug: benzinli-ve-elektrikli-motor-maliyet-karsilastirmasi
 date: 2026-12-04
 cat: Maliyet ve çevre

@@ -1,5 +1,6 @@
 ---
 title: Şişme bota hangi elektrikli motor? 2,5–4 metre botlar için seçim rehberi
+seoTitle: "Şişme bota hangi elektrikli motor? 2,5–4 m botlar için seçim"
 slug: sisme-bota-hangi-elektrikli-motor
 date: 2026-12-04
 cat: Seçim rehberi

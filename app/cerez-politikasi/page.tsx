@@ -5,7 +5,7 @@ import { CookieContent } from '@/components/legal';
 
 export const metadata: Metadata = {
   title: 'Çerez Politikası',
-  description: 'epropulsionmotor.com çerez politikası.',
+  description: 'epropulsionmotor.com çerez politikası: zorunlu kayıtlar, YouTube videoları ve onayınıza bağlı analitik çerezler; tercihinizi nasıl değiştireceğiniz.',
   alternates: { canonical: '/cerez-politikasi' },
   openGraph: { ...BASE_OG, type: 'website', url: '/cerez-politikasi', title: 'Çerez Politikası' },
 };

@@ -1,5 +1,6 @@
 ---
 title: "Sezon başı kontrol listesi: elektrikli motorunuzu denize hazırlayın"
+seoTitle: "Sezon başı kontrol listesi: elektrikli motoru denize hazırlama"
 slug: sezon-basi-kontrol-listesi
 date: 2027-01-18
 cat: Bakım ve kullanım

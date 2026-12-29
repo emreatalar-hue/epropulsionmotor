@@ -1,5 +1,5 @@
 // content/rehber/*.md → data/blog.json
-// Biçim: üstte --- ile ayrılmış başlık bilgileri (title, slug, date, cat, excerpt, products), altında sade markdown:
+// Biçim: üstte --- ile ayrılmış başlık bilgileri (title, slug, date, cat, excerpt, products; isteğe bağlı seoTitle, seoDesc), altında sade markdown:
 //   ## Başlık · ### Alt başlık · - madde · 1. sıralı madde · > ipucu kutusu · **kalın** · [bağlantı](/urun/spirit-2)
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -56,6 +56,7 @@ function parse(file) {
   const words = m[2].split(/\s+/).filter(Boolean).length;
   return {
     slug: meta.slug, title: meta.title, date: meta.date, cat: meta.cat, excerpt: meta.excerpt,
+    ...(meta.seoTitle && { seoTitle: meta.seoTitle }), ...(meta.seoDesc && { seoDesc: meta.seoDesc }),
     products: (meta.products || '').split(',').map((s) => s.trim()).filter(Boolean),
     read: Math.max(2, Math.round(words / 180)), words, blocks,
   };

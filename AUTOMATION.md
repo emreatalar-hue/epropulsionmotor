@@ -23,6 +23,7 @@ Site sahibinin kuralı: **hiçbir değişiklik, ayrı bir kontrol ajanı onaylam
 - `content/rehber/` altına yeni bir `.md` dosyası ekle. Dosya adı: sıradaki numara + slug (ör. `53-....md`).
 - Biçim README'deki "Rehber yazısı eklemek" bölümündeki gibidir. `date` = görevin çalıştığı gün (Türkiye saati), `YYYY-AA-GG`.
 - Kategori şu altısından biri: Seçim rehberi, Batarya ve menzil, Bakım ve kullanım, Seyir ve rota, Teknik, Maliyet ve çevre. En az yazısı olan kategoriye öncelik ver.
+- `title` en çok 65, `excerpt` en çok 160 karakter (hedef 130–158). Sayfadaki başlık ya da özet daha uzun olacaksa yalnız arama sonuçları için `seoTitle` (≤65) ve `seoDesc` (130–158) satırları eklenir; `validate-content.mjs` denetler. Başlığa site adı yazılmaz.
 - Konu, mevcut yazıların hiçbirinin tekrarı olmamalı (önce `data/blog.json` içindeki başlık ve slugları oku). Mevsime uygun konular tercih edilir.
 - 300–450 kelime, Türkçe, sade ve bilgi veren bir dil. En az iki `##` ara başlık, en az bir liste, bir `>` ipucu kutusu.
 - Teknik rakamlar yalnızca `data/products.json` içinden ya da ePropulsion'ın resmi kaynaklarından alınır; uydurma rakam, fiyat, test sonucu veya müşteri hikâyesi yazılmaz.

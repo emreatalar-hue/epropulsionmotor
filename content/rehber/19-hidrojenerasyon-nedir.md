@@ -4,6 +4,7 @@ slug: hidrojenerasyon-nedir
 date: 2026-12-26
 cat: Batarya ve menzil
 excerpt: Bazı ePropulsion motorları yelkenle seyrederken pervanenin suyla dönmesinden elektrik üretebilir. Nasıl çalıştığını, ne kadar enerji ürettiğini ve hangi modellerde bulunduğunu anlatıyoruz.
+seoDesc: Bazı ePropulsion motorları yelkenle seyrederken pervanenin dönmesinden elektrik üretir. Nasıl çalışır, ne kadar enerji verir, hangi modellerde var?
 products: spirit-2, spirit-1-evo, navy-3, navy-6-evo
 ---
 Elektrikli motor aslında bir jeneratördür de. Motoru elektrikle döndürdüğünüzde pervane itki üretir; tersine, pervaneyi su akışıyla döndürdüğünüzde motor elektrik üretir. Hidrojenerasyon, bu prensibin yelkenlilerde kullanılmasıdır.

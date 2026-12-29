@@ -42,6 +42,10 @@ for (const b of blog) {
   if (titles.has(b.title)) bad(`rehber: tekrar eden başlık ${b.title}`);
   slugs.add(b.slug); titles.add(b.title);
   if (!iso(b.date)) bad(`${b.slug}: tarih`);
+  // arama sonucunda kesilmesin: sınırlar lib/seo.ts TITLE_MAX / DESC_MAX ile aynı
+  const st = b.seoTitle || b.title, sd = b.seoDesc || b.excerpt;
+  if (st.length > 65) bad(`${b.slug}: arama başlığı ${st.length} karakter (en çok 65); title'ı kısaltın ya da seoTitle ekleyin`);
+  if (sd.length > 160) bad(`${b.slug}: arama açıklaması ${sd.length} karakter (en çok 160); excerpt'i kısaltın ya da seoDesc ekleyin`);
   if (b.words < 200) bad(`${b.slug}: 200 kelimeden kısa`);
   for (const s of b.products) if (!bySlug[s]) bad(`${b.slug}: bilinmeyen ürün ${s}`);
 }

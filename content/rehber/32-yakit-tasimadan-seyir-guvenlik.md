@@ -1,5 +1,6 @@
 ---
 title: "Yakıt taşımadan seyir: elektrikli motorun güvenlik ve konfor avantajları"
+seoTitle: "Yakıt taşımadan seyir: elektrikli motorda güvenlik ve konfor"
 slug: yakit-tasimadan-seyir-guvenlik
 date: 2027-01-28
 cat: Maliyet ve çevre

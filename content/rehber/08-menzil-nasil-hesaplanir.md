@@ -1,5 +1,6 @@
 ---
 title: "Elektrikli tekne motorunda menzil nasıl hesaplanır? Wh, hız ve süre"
+seoTitle: "Elektrikli tekne motorunda menzil hesabı: Wh, hız ve süre"
 slug: menzil-nasil-hesaplanir
 date: 2026-12-04
 cat: Batarya ve menzil

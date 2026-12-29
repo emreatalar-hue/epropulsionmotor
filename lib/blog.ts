@@ -4,6 +4,8 @@ export type Inline = string | { b: string } | { a: string; h: string };
 export interface Block { t: 'h2' | 'h3' | 'p' | 'ul' | 'ol' | 'tip'; c?: Inline[]; i?: Inline[][] }
 export interface Post {
   slug: string; title: string; date: string; cat: string; excerpt: string;
+  /** Yalnız arama sonuçları için kısa başlık/açıklama; yoksa title/excerpt kullanılır */
+  seoTitle?: string; seoDesc?: string;
   products: string[]; read: number; words: number; blocks: Block[];
 }
 

@@ -1,5 +1,6 @@
 ---
 title: "Yaz sıcağında batarya performansı: ısı lityum bataryayı nasıl etkiler?"
+seoTitle: "Yaz sıcağında lityum batarya: ısı bataryayı nasıl etkiler?"
 slug: sicak-havada-batarya
 date: 2027-02-12
 cat: Batarya ve menzil

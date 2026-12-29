@@ -4,6 +4,7 @@ slug: yelkenliye-elektrikli-motor-secimi
 date: 2026-12-04
 cat: Seçim rehberi
 excerpt: Küçük yelkenlilerde elektrikli motor limana giriş-çıkış ve rüzgârsız anlar için idealdir. Tekne boyuna göre Spirit, Navy ve Pod Drive seçeneklerini karşılaştırıyoruz.
+seoDesc: Küçük yelkenlide elektrikli motor limana giriş-çıkış ve rüzgârsız anlar içindir. Tekne boyuna göre Spirit, Navy ve Pod Drive seçeneklerinin karşılaştırması.
 products: spirit-2, navy-3, navy-6-evo, pod-drive-1-evo
 ---
 Bir yelkenlide motor çoğu zaman günde yarım saatten az çalışır: limandan çıkış, rüzgârın kesildiği bir an, marinaya yanaşma. Bu kısa ama kritik kullanım, elektrikli motorun en güçlü olduğu senaryodur. Anında tork verir, sessizdir ve yakıt kokusu yelkenlinin kamarasına sinmez.

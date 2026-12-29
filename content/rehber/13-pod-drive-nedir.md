@@ -4,6 +4,7 @@ slug: pod-drive-nedir
 date: 2026-12-11
 cat: Seçim rehberi
 excerpt: Pod sürücü, motorun teknenin altına sabitlendiği bir tahrik çözümüdür. Pod Drive 1.0 Evo'nun dıştan takma motordan farkını ve hangi teknelerde mantıklı olduğunu anlatıyoruz.
+seoDesc: Pod sürücü, teknenin altına sabitlenen bir motordur. Pod Drive 1.0 Evo'nun dıştan takma motordan farkı ve hangi teknelerde mantıklı olduğu.
 products: pod-drive-1-evo
 ---
 Çoğu küçük tekne motoru kıç aynasına takılan dıştan takma tiptedir. Bazı teknelerde ise motorun gövdenin altına, bir gondol (pod) içinde sabitlenmesi daha uygun olur. ePropulsion'ın [Pod Drive 1.0 Evo](/urun/pod-drive-1-evo) modeli bu iş için tasarlanmıştır.

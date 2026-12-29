@@ -117,7 +117,7 @@ title: Yazı başlığı
 slug: yazi-adresi
 date: 2027-05-02
 cat: Seçim rehberi
-excerpt: Listede ve arama sonuçlarında görünen bir-iki cümlelik özet.
+excerpt: Listede ve arama sonuçlarında görünen bir-iki cümlelik özet (en çok 160 karakter).
 products: spirit-2, navy-3
 ---
 Giriş paragrafı…
@@ -127,6 +127,8 @@ Giriş paragrafı…
 > İpucu kutusu
 [bağlantı](/urun/spirit-2) ve **kalın** yazı
 ```
+
+Başlık 65, özet 160 karakteri aşacaksa arama sonuçları için `seoTitle:` ve `seoDesc:` satırları eklenir (sayfada görünmez).
 
 `npm run dev` ve `npm run build` yazıları kendiliğinden derler (elle: `npm run blog`). Kategoriler: Seçim rehberi, Batarya ve menzil, Bakım ve kullanım, Seyir ve rota, Teknik, Maliyet ve çevre.
 

@@ -4,6 +4,7 @@ slug: 12v-akuden-sarj-dc-dc
 date: 2026-12-21
 cat: Batarya ve menzil
 excerpt: Yatınızın ya da aracınızın 12 V aküsünden Spirit bataryasını şarj etmek mümkün. Spirit 1.0 Plus 12 V şarj cihazının değerleri ve pratikte ne kadar sürede doldurduğu.
+seoDesc: Yatınızın ya da aracınızın 12 V aküsünden Spirit bataryası şarj edilebilir. Spirit 1.0 Plus 12 V şarj cihazının değerleri ve pratikteki dolum süresi.
 products: spirit-sarj-12v, spirit-sarj-220v, spirit-1-plus
 ---
 Yat botu olarak Spirit 1.0 Plus kullanan birçok kişi, motoru gün içinde yatın elektrik sisteminden şarj etmek ister. Ya da karavanla göle giden biri arabanın aküsünden şarj etmek ister. Bunun için bir DC/DC şarj cihazı gerekir.
