@@ -6,7 +6,7 @@
  "elite": {
   "cls": "1 HP sınıfı",
   "rows": [],
-  "none": "eLite 500 W ile 1 HP sınıfında bir motordur; bu güç sınıfında doğrudan bir rakip model bulunmadığı için karşılaştırma yapılmamıştır."
+  "none": "eLite 500 W ile 1 HP sınıfında bir motordur; bu model için karşılaştırma hazırlanmadı."
  },
  "spirit-1-plus": {
   "cls": "1 kW sınıfı",
@@ -210,7 +210,7 @@
     "src": "https://media.torqeedo.com/downloads/manuals/Cruise48V/039-00586%20BA_Cruise%203.0%20-%206.0%20R-T%20%2848V%29_de-en.pdf"
    }
   ],
-  "note": "Ağırlık, üretici verilerindeki tutarsızlık giderilene kadar karşılaştırmaya alınmamıştır."
+  "note": "Ağırlık bu karşılaştırmaya dahil edilmemiştir."
  },
  "x12": {
   "cls": "12 kW sınıfı",

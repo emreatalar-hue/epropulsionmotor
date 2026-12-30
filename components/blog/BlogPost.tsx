@@ -3,25 +3,16 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import Nav from '../Nav';
 import QuoteButton from '../quote/QuoteButton';
-import { POST_BY_SLUG, isLive, relatedPosts, trDate, type Block, type Inline, type Post } from '@/lib/blog';
+import { liveBlocks, relatedPosts, trDate, type Block, type Inline, type Post } from '@/lib/blog';
 import { BY_SLUG } from '@/lib/products';
 import { productUrl, WA_GENERAL } from '@/lib/site';
 
-/** Henüz yayına girmemiş bir rehbere verilen bağlantı, o yazı yayınlanana kadar düz metin olarak gösterilir */
-function linkLive(h: string, now: number): boolean {
-  const m = h.match(/^\/rehber\/([^/?#]+)/);
-  if (!m) return true;
-  const p = POST_BY_SLUG[m[1]];
-  return !!p && isLive(p, now);
-}
-
-function Rich({ c, now }: { c?: Inline[]; now: number }) {
+function Rich({ c }: { c?: Inline[] }) {
   return (
     <>
       {(c || []).map((x, i) => {
         if (typeof x === 'string') return x;
         if ('b' in x) return <strong key={i}>{x.b}</strong>;
-        if (!linkLive(x.h, now)) return <span key={i}>{x.a}</span>;
         const ext = /^https?:/.test(x.h);
         return ext
           ? <a key={i} href={x.h} target="_blank" rel="noopener">{x.a}</a>
@@ -31,16 +22,16 @@ function Rich({ c, now }: { c?: Inline[]; now: number }) {
   );
 }
 
-function Body({ blocks, now }: { blocks: Block[]; now: number }) {
+function Body({ blocks }: { blocks: Block[] }) {
   const out: ReactNode[] = [];
   blocks.forEach((b, i) => {
-    if (b.t === 'h2') out.push(<h2 key={i}><Rich c={b.c} now={now} /></h2>);
-    else if (b.t === 'h3') out.push(<h3 key={i}><Rich c={b.c} now={now} /></h3>);
-    else if (b.t === 'p') out.push(<p key={i}><Rich c={b.c} now={now} /></p>);
-    else if (b.t === 'tip') out.push(<aside key={i} className="btip"><Rich c={b.c} now={now} /></aside>);
+    if (b.t === 'h2') out.push(<h2 key={i}><Rich c={b.c} /></h2>);
+    else if (b.t === 'h3') out.push(<h3 key={i}><Rich c={b.c} /></h3>);
+    else if (b.t === 'p') out.push(<p key={i}><Rich c={b.c} /></p>);
+    else if (b.t === 'tip') out.push(<aside key={i} className="btip"><Rich c={b.c} /></aside>);
     else {
       const L = b.t === 'ol' ? 'ol' : 'ul';
-      out.push(<L key={i}>{(b.i || []).map((it, k) => <li key={k}><Rich c={it} now={now} /></li>)}</L>);
+      out.push(<L key={i}>{(b.i || []).map((it, k) => <li key={k}><Rich c={it} /></li>)}</L>);
     }
   });
   return <>{out}</>;
@@ -59,7 +50,7 @@ export default function BlogPost({ post, now = Date.now() }: { post: Post; now?:
           <h1>{post.title}</h1>
           <div className="bmeta"><time dateTime={post.date}>{trDate(post.date)}</time> · {post.read} dk okuma</div>
           <p className="blead">{post.excerpt}</p>
-          <div className="pbody"><Body blocks={post.blocks} now={now} /></div>
+          <div className="pbody"><Body blocks={liveBlocks(post.blocks, now)} /></div>
 
           <div className="bcta">
             <div>

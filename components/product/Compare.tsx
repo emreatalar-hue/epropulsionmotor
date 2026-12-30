@@ -17,7 +17,7 @@ export default function Compare({ slug, name }: { slug: string; name: string }) 
       <section className="band" id="karsilastirma">
         <div className="wrap">
           <h2>{name}: rakip karşılaştırması</h2>
-          <p className="lead">Rakibi yok. {e.none}</p>
+          <p className="lead">{e.none}</p>
         </div>
       </section>
     );

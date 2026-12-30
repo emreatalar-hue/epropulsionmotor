@@ -110,8 +110,8 @@ export function OrderSection() {
         <div>
           <h2>Sipariş &amp; kargo</h2>
           <p className="lead">
-            Her ürün sayfasındaki &quot;Satın al&quot; butonu, ürünün resmi satış mağazasındaki sayfasını açar. Siparişini oradan güvenle
-            verirsin; tüm Türkiye&apos;ye aynı gün kargoya verilir. Model ya da şaft boyu seçiminde emin değilsen bize yaz, birlikte seçelim.
+            Stoktaki ürünlerin sayfasındaki &quot;Satın al&quot; düğmesi, ürünün resmi satış mağazasındaki sayfasını açar. Siparişini oradan güvenle
+            verirsin; stoktaki ürünler tüm Türkiye&apos;ye aynı gün kargoya verilir. Model ya da şaft boyu seçiminde emin değilsen bize yaz, birlikte seçelim.
           </p>
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
             <a className="btn p" href={STORE_ALL} target="_blank" rel="noopener" data-ev="store_click">Mağazaya git</a>
@@ -123,7 +123,7 @@ export function OrderSection() {
         <div className="box">
           <dl>
             <dt>Kargo</dt><dd>{KARGO}</dd>
-            <dt>Sipariş</dt><dd><a href={STORE_ALL} target="_blank" rel="noopener">magaza.atalarmakina.com</a></dd>
+            <dt>Sipariş</dt><dd><a href={STORE_ALL} target="_blank" rel="noopener">magaza.<wbr />atalarmakina.com</a></dd>
             <dt>Telefon</dt><dd><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></dd>
             <dt>WhatsApp</dt><dd><a href={waLink('Merhaba, ePropulsion motorlar hakkında bilgi almak istiyorum.')} target="_blank" rel="noopener" data-ev="whatsapp_click">{WHATSAPP}</a></dd>
           </dl>

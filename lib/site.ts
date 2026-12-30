@@ -1,7 +1,7 @@
 export const SITE_URL = 'https://epropulsionmotor.com';
 export const SITE_NAME = 'ePropulsion Motor';
 /** Site içeriğinin (ürün verisi, sayfalar) son güncellenme günü — sitemap'te kullanılır; içerik değişince güncelleyin */
-export const SITE_UPDATED = '2026-12-04';
+export const SITE_UPDATED = '2026-12-30';
 
 export const STORE = 'https://magaza.atalarmakina.com/';
 export const STORE_ALL = 'https://magaza.atalarmakina.com/elektrikli-distan-takma-motorlar-pmk81?ob=0&marka=Epropulsion';
@@ -37,7 +37,7 @@ export const IG_URL = 'https://www.instagram.com/erkemarine/';
 export const IG_HANDLE = '@erkemarine';
 export const YEAR = 2027;
 
-export const LEGAL_MAIN = `Bu site ePropulsion Türkiye Distribütörü Erke Marine'nin yetkili bayisi ${OPERATOR} tarafından işletilmektedir.`;
+export const LEGAL_MAIN = `Bu site ePropulsion Türkiye Distribütörü Erke Marine'in yetkili bayisi ${OPERATOR} tarafından işletilmektedir.`;
 export const LEGAL_SUB = `ePropulsion ve ilgili ürün adları ePropulsion Technology Ltd.'nin markalarıdır; ürün görselleri ve teknik veriler üreticiye aittir. Online satışlar magaza.atalarmakina.com üzerinden gerçekleştirilir; fiyat, stok ve kampanyalar için mağaza sayfası geçerlidir.`;
 
 export function waLink(message: string): string {

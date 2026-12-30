@@ -25,7 +25,7 @@ Elektrikli motorun satın alma fiyatı çoğu zaman benzinli eşdeğerinden yük
 
 9,9 HP'lik bir benzinli motor ortalama saatte 3,5 litre civarında yakar: 100 saatte 350 litre, **25.550 TL**. [Navy 6.0 Evo](/urun/navy-6-evo) ortalama 4 kW'ta 100 saatte yaklaşık 440 kWh, yani **yaklaşık 1.540 TL** elektrik harcar.
 
-> Bu iki örnekte elektrikli motorun enerji masrafı, benzinlinin yakıt masrafının yaklaşık yüzde 3,3 ile 6'sı kadardır. Bakım dahil edildiğinde ilk örnekte benzinlinin yıllık gideri 12.260 TL'ye çıkarken elektrikli tarafta yaklaşık 290 TL'de kalır. Asıl fark yıllar içinde birikir.
+> Bu iki örnekte elektrikli motorun enerji masrafı, benzinlinin yakıt masrafının yaklaşık yüzde 3,3'ü ile 6'sı arasındadır. Bakım dahil edildiğinde ilk örnekte benzinlinin yıllık gideri 12.260 TL'ye çıkarken elektrikli tarafta yaklaşık 290 TL'de kalır. Asıl fark yıllar içinde birikir.
 
 ## Hesaba katılması gerekenler
 

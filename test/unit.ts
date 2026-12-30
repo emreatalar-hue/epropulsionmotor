@@ -5,7 +5,7 @@ import { formatTL, toRow, pickVariant, formatDate } from '@/lib/pricing';
 import { parseFeed, fallbackPrices } from '@/lib/prices';
 import { PRODUCTS, BY_SLUG, BY_ID, CATEGORIES } from '@/lib/products';
 import { buildHomeData } from '@/lib/home';
-import { POSTS, BLOG_CATS, livePosts, isLive } from '@/lib/blog';
+import { POSTS, BLOG_CATS, livePosts, isLive, liveBlocks, liveInline, type Inline } from '@/lib/blog';
 import { DESC_MAX, TITLE_MAX, pageTitle, productDesc, productTitle } from '@/lib/seo';
 import { renderToString } from 'react-dom/server';
 import { createElement } from 'react';
@@ -91,6 +91,25 @@ ok(POSTS.every((p) => !/^["'].*["']$/.test(p.title) && !/^["'].*["']$/.test(p.ex
 ok(livePosts(Date.parse('2026-12-05T12:00:00+03:00')).length === 10, 'yayın günü 10 yazı yayında, kalanı ileri tarihli');
 ok(dset.size === POSTS.length - 9, 'lansman dışındaki her yazının tarihi farklı');
 ok(!isLive({ ...POSTS[0], date: '2099-01-01' }, Date.parse('2026-12-02T12:00:00+03:00')), 'ileri tarihli yazı yayına girmez');
+// yayında olmayan yazıya gönderme cümlesi gizlenir, yazı yayına girince görünür
+{
+  const FUT = POSTS[0], before = Date.parse(`${FUT.date}T00:00:00+03:00`) - 1, L = { a: 'bu yazıda', h: `/rehber/${FUT.slug}` };
+  eq(liveInline(['Rüzgâr 3.5 kat etkiler. Ayrıntılar ', L, '. Son cümle.'], before), ['Rüzgâr 3.5 kat etkiler.', ' Son cümle.'], 'yalnız gönderme cümlesi çıkar');
+  eq(liveInline([{ b: 'Pervaneyi sökün.' }, ' Bkz. ', L, '.'], before), [{ b: 'Pervaneyi sökün.' }], '"Bkz." cümleyi bölmez');
+  eq(liveInline(['Ayrıntılar ', L, '.'], before + 1), ['Ayrıntılar ', L, '.'], 'yazı yayınlanınca cümle geri gelir');
+  eq(liveBlocks([{ t: 'p', c: [L, ' anlattık.'] }, { t: 'ul', i: [[L], ['Kalan.']] }], before), [{ t: 'ul', i: [['Kalan.']] }], 'boş paragraf ve madde kalmaz');
+  const text = (c?: Inline[]) => (c || []).map((x) => (typeof x === 'string' ? x : 'b' in x ? x.b : x.a)).join('');
+  for (const day of dset) {
+    const now = Date.parse(`${day}T12:00:00+03:00`);
+    for (const p of livePosts(now)) {
+      const bl = liveBlocks(p.blocks, now);
+      for (const [k, b] of bl.entries()) {
+        if (b.t === 'h2' || b.t === 'h3') ok(bl[k + 1] && bl[k + 1].t !== 'h2', `${p.slug} ${day}: "${text(b.c)}" başlığının altı boş kalmaz`);
+        for (const s of b.i ? b.i.map(text) : [text(b.c)]) ok(s.trim() && !/^[\s.,;)]|\(\s*\)|(Bkz|bkz)\.$/.test(s), `${p.slug} ${day}: yarım cümle "${s.slice(0, 60)}"`);
+      }
+    }
+  }
+}
 const known = new Set(['/', '/teklif', '/rehber', '/iletisim', '/gizlilik', '/cerez-politikasi']);
 for (const p of POSTS) {
   ok(/^\d{4}-\d{2}-\d{2}$/.test(p.date), `${p.slug} tarih biçimi`);

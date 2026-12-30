@@ -25,7 +25,7 @@ export const ORG_LD = {
       logo: `${SITE_URL}/icon-512.png`,
       email: EMAIL,
       sameAs: [IG_URL],
-      description: "ePropulsion elektrikli tekne motorlarının yetkili satış noktası (Türkiye distribütörü Erke Marine'nin yetkili bayisi).",
+      description: "ePropulsion elektrikli tekne motorlarının yetkili satış noktası (Türkiye distribütörü Erke Marine'in yetkili bayisi).",
       contactPoint: [{ '@type': 'ContactPoint', telephone: PHONE_TEL, contactType: 'sales', areaServed: 'TR', availableLanguage: ['tr'] }],
     },
     { '@type': 'WebSite', '@id': `${SITE_URL}/#site`, name: SITE_NAME, url: SITE_URL, inLanguage: 'tr-TR', publisher: { '@id': ORG_ID } },

@@ -36,6 +36,6 @@ Kış boyunca ya da uzun aralarda motoru ve bataryayı kuru, serin ve donmayan b
 
 ## Uçakla ya da kargoyla
 
-Lityum bataryalar havayolu taşımasında tehlikeli madde kurallarına (IATA) tabidir. 160 Wh'in üzerindeki lityum bataryalar yolcu bagajında, ne kabinde ne de bagajda, taşınamaz; ancak kargo olarak, tehlikeli madde kurallarına uygun şekilde gönderilebilir. ePropulsion bataryalarının hepsi bu sınırın üzerindedir: eLite'ın dahili 378 Wh bataryası, Spirit 1.0 Plus'ın 1.276 Wh ve Spirit 1 / Spirit 2'nin 1.539 Wh bataryası. eLite'ta batarya motorun içinde olduğu için motorun kendisi de bu kurala girer. Yurt dışına motor götürecekseniz tehlikeli madde gönderimi yapan bir kargo firmasıyla önceden görüşün.
+Lityum bataryalar havayolu taşımasında tehlikeli madde kurallarına (IATA) tabidir. 160 Wh'in üzerindeki lityum bataryalar yolcu beraberinde, kabinde de bagajda da taşınamaz; ancak kargo olarak, tehlikeli madde kurallarına uygun şekilde gönderilebilir. ePropulsion bataryalarının hepsi bu sınırın üzerindedir: eLite'ın dahili 378 Wh bataryası, Spirit 1.0 Plus'ın 1.276 Wh ve Spirit 1 / Spirit 2'nin 1.539 Wh bataryası. eLite'ta batarya motorun içinde olduğu için motorun kendisi de bu kurala girer. Yurt dışına motor götürecekseniz tehlikeli madde gönderimi yapan bir kargo firmasıyla önceden görüşün.
 
-Kargoyla gönderim gerekiyorsa mağazadan aldığınız ürünler zaten güvenli ambalajla gönderilir; [tüm Türkiye'ye aynı gün kargo](/#urunler) yapıyoruz.
+Kargoyla gönderim gerekiyorsa mağazadan aldığınız ürünler zaten güvenli ambalajla gönderilir; stoktaki ürünlerde [tüm Türkiye'ye aynı gün kargo](/#urunler) yapıyoruz.

@@ -290,7 +290,7 @@ for (const l of internalLinks) {
   check(olc.sw <= olc.cw + 1, `karşılaştırma tablosu yana taşmıyor (${olc.sw}/${olc.cw})`);
   await page.close();
   const { page: p3 } = await openPage('/urun/elite');
-  check(((await p3.textContent('#karsilastirma')) || '').includes('Rakibi yok') && !(await p3.$('#karsilastirma table')), 'eLite: rakibi yok notu');
+  check(((await p3.textContent('#karsilastirma')) || '').includes('karşılaştırma hazırlanmadı') && !/rakibi yok/i.test(await p3.textContent('#karsilastirma')) && !(await p3.$('#karsilastirma table')), 'eLite: karşılaştırma yok notu, üstünlük iddiası yok');
   await p3.close();
   const { page: p2 } = await openPage('/urun/vaquita');
   check(!(await p2.$('#karsilastirma')), 'eşdeğeri olmayan üründe karşılaştırma yok');
@@ -362,6 +362,49 @@ for (const l of internalLinks) {
   check((await page.getAttribute('nav .nq', 'href')) === '/teklif', 'menüde Teklif al butonu');
   check(await page.$$eval('nav .links a', (as) => as.some((a) => a.getAttribute('href') === '/rehber')), 'menüde Rehber bağlantısı');
   await page.close();
+}
+{
+  // açık menü: başlık üst şeridin altında kalmaz, menü ekrana sığar ya da kayar, hiçbir öğenin üstü örtülmez
+  for (const [w, h] of [[320, 568], [360, 740], [390, 844], [568, 320], [667, 375], [740, 360], [844, 390]]) {
+    for (const route of ['/', '/urun/spirit-2', '/rehber']) {
+      const { page } = await openPage(route, w);
+      await page.setViewportSize({ width: w, height: h });
+      await page.click('.mbtn');
+      await page.waitForTimeout(300);
+      const r = await page.evaluate(() => {
+        const hit = (e) => { const b = e.getBoundingClientRect(); const x = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return !!x && (e.contains(x) || x.contains(e)); };
+        const m = document.querySelector('.mmenu');
+        const bad = [...document.querySelectorAll('#nav .logo, .mbtn')].filter((e) => !hit(e)).map((e) => e.className);
+        const bottom = m.getBoundingClientRect().bottom;
+        for (const a of m.querySelectorAll('a')) { a.scrollIntoView({ block: 'nearest' }); if (!hit(a)) bad.push(a.textContent); }
+        return { bad, bottom, wa: getComputedStyle(document.querySelector('.wa')).visibility };
+      });
+      check(r.bad.length === 0 && r.bottom <= h + 1, `${route} ${w}×${h}: menü açıkken her öğe erişilir (${r.bad.join(', ')}; alt ${Math.round(r.bottom)})`);
+      check(r.wa === 'hidden', `${route} ${w}×${h}: menü açıkken WhatsApp balonu gizli`);
+      await page.close();
+    }
+  }
+}
+{
+  // dar ekranda özet kutusu ve iletişim bilgilerinde sözcük ortadan bölünmez
+  for (const w of [320, 390, 768]) {
+    for (const route of ['/', '/iletisim', ...ROUTES.filter((r) => r.startsWith('/urun/'))]) {
+      const { page } = await openPage(route, w);
+      const cut = await page.evaluate(() => {
+        const out = [];
+        for (const e of document.querySelectorAll('.keys strong, .keys span, .box dd, .cc dd, .cards3 div')) {
+          const it = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
+          for (let n = it.nextNode(); n; n = it.nextNode()) for (const m of n.data.matchAll(/[\p{L}\p{N}.]+/gu)) {
+            const g = document.createRange(); g.setStart(n, m.index); g.setEnd(n, m.index + m[0].length);
+            if (new Set([...g.getClientRects()].map((b) => Math.round(b.top))).size > 1) out.push(m[0]);
+          }
+        }
+        return out;
+      });
+      check(cut.length === 0, `${route} ${w}px: bölünen sözcük yok (${cut.join(', ')})`);
+      await page.close();
+    }
+  }
 }
 {
   const { page } = await openPage('/urun/spirit-1-plus');

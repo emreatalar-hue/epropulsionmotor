@@ -19,7 +19,7 @@ Elektrikli motor alacak herkesin ilk sorusu "ne kadar gider?" olur. Cevap tek bi
 
 ## Neden yavaş gitmek bu kadar fark ettirir?
 
-Bir teknenin suyu yarmak için harcadığı güç, hız arttıkça orantılıdan çok daha hızlı artar. Hızı biraz düşürmek gücü belirgin şekilde azaltır. Bu yüzden Spirit 1.0 Plus çok düşük güçte (35 W) üretici testine göre 129 km'ye kadar gidebilir. Gerçek hayatta kimse saatlerce yürüme hızında gitmez, ama yarı güçte gitmek menzili kabaca ikiye katlamaktan fazlasını sağlar.
+Bir teknenin suyu yarmak için harcadığı güç, hız arttıkça orantılıdan çok daha hızlı artar. Hızı biraz düşürmek gücü belirgin şekilde azaltır. Bu yüzden Spirit 1.0 Plus çok düşük güçte (35 W) üretici testine göre 129 km'ye kadar gidebilir. Gerçek hayatta kimse saatlerce yürüme hızında gitmez, ama yarı güçte gitmek de menzili belirgin biçimde uzatır: üretici testlerinde Spirit 1'de 17 km'den 27 km'ye, eLite'ta 5,6 km'den 9 km'ye (yaklaşık 1,6 kat), Spirit 2'de ise 13 km'den 15,4 km'ye (yaklaşık 1,2 kat) çıkar.
 
 > Pratik ipucu: Menzilinizin sınırına yaklaştığınızda hızınızı biraz düşürmek, eve dönüş için en etkili sigortadır.
 

@@ -35,3 +35,41 @@ export function relatedPosts(p: Post, n = 3, now = Date.now()): Post[] {
 }
 
 export const postUrl = (slug: string) => `/rehber/${slug}`;
+
+/** Bağlantı, henüz yayına girmemiş bir rehbere mi gidiyor? */
+function toFuturePost(x: Inline, now: number): boolean {
+  if (typeof x === 'string' || !('h' in x)) return false;
+  const p = POST_BY_SLUG[x.h.match(/^\/rehber\/([^/?#]+)/)?.[1] ?? ''];
+  return !!p && !isLive(p, now);
+}
+
+/** Cümle sonu: nokta/soru/ünlem + boşluk + büyük harf, rakam ya da tırnak ("Bkz." gibi kısaltmalar hariç) */
+const DOT = String.raw`(?<=[.!?…])(?<!(?:^|[^\p{L}])(?:[Bb]kz|vb|vs|[Öö]rn)\.)`;
+const NEXT = String.raw`\s+(?:[\p{Lu}\p{N}"“(]|$)`;
+const SPLIT = new RegExp(`${DOT}(?=${NEXT})`, 'u');
+const ENDS = new RegExp(`${DOT}$`, 'u');
+const STARTS = new RegExp(`^${NEXT}`, 'u');
+const inlineText = (x: Inline) => (typeof x === 'string' ? x : 'b' in x ? x.b : x.a);
+
+/** Yayında olmayan yazıya gönderme yapan cümleyi, o yazı yayınlanana kadar metinden çıkarır; cümlenin kalan bilgisi yazıda ayrı cümle olmalıdır */
+export function liveInline(c: Inline[], now = Date.now()): Inline[] {
+  if (!c.some((x) => toFuturePost(x, now))) return c;
+  const sentences: Inline[][] = [];
+  let prev = '';
+  for (const x of c.flatMap<Inline>((y) => (typeof y === 'string' ? y.split(SPLIT) : [y]))) {
+    const text = inlineText(x);
+    if (!sentences.length || (ENDS.test(prev) && STARTS.test(text))) sentences.push([]);
+    sentences[sentences.length - 1].push(x);
+    prev = text;
+  }
+  const out = sentences.filter((s) => !s.some((x) => toFuturePost(x, now))).flat();
+  if (typeof out[0] === 'string') out[0] = out[0].trimStart();
+  return out.filter((x) => x !== '');
+}
+
+/** Yazının, şu an gösterilecek blokları (boş kalan paragraf, madde ve liste atlanır) */
+export function liveBlocks(blocks: Block[], now = Date.now()): Block[] {
+  return blocks
+    .map((b) => ({ ...b, ...(b.c && { c: liveInline(b.c, now) }), ...(b.i && { i: b.i.map((it) => liveInline(it, now)).filter((it) => it.length) }) }))
+    .filter((b) => (b.c || b.i || []).length > 0);
+}

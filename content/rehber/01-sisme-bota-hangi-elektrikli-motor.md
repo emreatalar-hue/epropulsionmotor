@@ -21,7 +21,7 @@ Ayna, motorun takıldığı arka paneldir ve şaft eşleşmesi modele göre değ
 
 Menzil, motorun gücünden çok bataryanın kapasitesine ve sizin hızınıza bağlıdır. Spirit 1.0 Plus'ın 1.276 Wh bataryası tam güçte (1 kW) yaklaşık 12,5 km, çok düşük güçte ise üretici testine göre 129 km'ye kadar gider. Yat ile kıyı arasında günde birkaç kez gidip gelmek için bu fazlasıyla yeterlidir. Gün boyu koy gezecekseniz ikinci bir batarya ya da daha büyük 1.539 Wh bataryalı Spirit 1 ve Spirit 2 düşünülebilir.
 
-> Pratik kural: Hızınızı yarıya indirdiğinizde menziliniz kabaca iki katından fazla artar. Şişme botlar düşük hızda en verimli halindedir.
+> Pratik kural: Hızınızı yarıya indirdiğinizde menziliniz kabaca iki katından fazlasına çıkar. Şişme botlar düşük hızda en verimli halindedir.
 
 ## 4. Taşıma ve saklama
 

@@ -3,7 +3,7 @@ title: "Kışın elektrikli motor ve batarya nasıl saklanır?"
 slug: kisin-batarya-saklama
 date: 2026-12-16
 cat: Batarya ve menzil
-excerpt: Sezon kapandığında birkaç basit adım, bahara bataryanızı ve motorunuzu ilk günkü gibi bulmanızı sağlar. Kışlık saklama kontrol listesi.
+excerpt: Sezon kapandığında birkaç basit adım, baharda bataryanızı ve motorunuzu ilk günkü gibi bulmanızı sağlar. Kışlık saklama kontrol listesi.
 products: spirit-plus-batarya, spirit-tasima-cantasi, navy-batarya
 ---
 Türkiye'nin kıyılarında tekne sezonu genellikle Ekim–Kasım'da yavaşlar. Benzinli motorlarda kışlık bakım yakıt boşaltma, yağ değişimi ve karbüratör koruması demektir. Elektrikli motorda işler çok daha basittir, ama yine de birkaç önemli adım vardır.

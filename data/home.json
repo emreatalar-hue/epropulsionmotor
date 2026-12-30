@@ -371,7 +371,7 @@
   },
   {
    "k": "ticari",
-   "t": "Su taksi / kiralama / ticari",
+   "t": "Su taksisi / kiralama / ticari",
    "s": "Yoğun kullanım, filo",
    "r": "x40",
    "h": "X40",
@@ -561,11 +561,11 @@
  "F": [
   [
    "Kargo ne zaman çıkar?",
-   "Tüm Türkiye'ye aynı gün kargo. Siparişin onaylandığı gün ürün kargoya verilir; takip bilgisi mağaza üzerinden iletilir."
+   "Stoktaki ürünlerde tüm Türkiye'ye aynı gün kargo. Siparişin onaylandığı gün ürün kargoya verilir; takip bilgisi mağaza üzerinden iletilir."
   ],
   [
    "Sipariş nasıl verilir?",
-   "Ürün sayfalarındaki \"Satın al\" butonu ilgili ürünün magaza.atalarmakina.com sayfasını açar; siparişi oradan verirsin. Telefon (+90 232 504 86 33), WhatsApp (+90 532 171 48 64) veya info@atalarmakina.com üzerinden de bilgi alabilirsin."
+   "Stoktaki ürünlerin sayfasındaki \"Satın al\" düğmesi ilgili ürünün magaza.atalarmakina.com sayfasını açar; siparişi oradan verirsin. Telefon (+90 232 504 86 33), WhatsApp (+90 532 171 48 64) veya info@atalarmakina.com üzerinden de bilgi alabilirsin."
   ],
   [
    "Ödeme ve taksit seçenekleri nelerdir?",
@@ -573,7 +573,7 @@
   ],
   [
    "Satışı ve faturayı kim yapar?",
-   "Bu site ve online satışlar (magaza.atalarmakina.com), ePropulsion Türkiye Distribütörü Erke Marine'nin yetkili bayisi Atalar İleri Teknoloji Makina Sanayi ve Ticaret Limited Şirketi tarafından işletilir; fatura bu firma tarafından düzenlenir."
+   "Bu site ve online satışlar (magaza.atalarmakina.com), ePropulsion Türkiye Distribütörü Erke Marine'in yetkili bayisi Atalar İleri Teknoloji Makina Sanayi ve Ticaret Limited Şirketi tarafından işletilir; fatura bu firma tarafından düzenlenir."
   ],
   [
    "Elektrikli motor kaç beygir benzinliye denk?",
@@ -581,7 +581,7 @@
   ],
   [
    "Menzil ne kadar?",
-   "Menzil hıza çok bağlıdır: yarım güçte gitmek menzili birkaç kat artırır. Örneğin Spirit 2 tek bataryayla 1 kW'ta ~15 km, 2 kW'ta ~13 km; Spirit 1.0 Plus düşük hızda 129 km'ye kadar gider. Her ürün sayfasında üreticinin test tablosu var."
+   "Menzil hıza çok bağlıdır: üretici testlerinde yarım güçte gitmek menzili modele göre yaklaşık 1,2–1,6 katına çıkarır. Örneğin Spirit 1 tam güçte (1 kW) ~17 km, yarım güçte ~27 km; Spirit 2 tam güçte (2 kW) ~13 km, yarım güçte ~15 km gider. Spirit 1.0 Plus çok düşük güçte (35 W) 129 km'ye kadar gider. Her ürün sayfasında üreticinin test tablosu var."
   ],
   [
    "Batarya ne kadar sürede dolar?",
@@ -605,7 +605,7 @@
   ],
   [
    "Kışın nasıl saklamalıyım?",
-   "Motoru tatlı suyla durulayıp kurutun. Lityum bataryayı tamamen boş ya da tam dolu bırakmayın; yaklaşık yarı dolu olarak serin ve kuru bir yerde saklayın ve birkaç ayda bir şarj seviyesini kontrol edin."
+   "Motoru tatlı suyla durulayıp kurutun. Lityum bataryayı tamamen boş ya da tam dolu bırakmayın; yaklaşık yarı dolu olarak serin ve kuru bir yerde saklayın ve ayda bir şarj seviyesini kontrol edin."
   ],
   [
    "Hangi şaft boyunu almalıyım?",
@@ -625,7 +625,7 @@
   ],
   [
    "Bataryayı arabayla ya da uçakla taşıyabilir miyim?",
-   "Arabayla taşımak sorun değil; Spirit için taşıma çantası seti var. Uçakta ise IATA kurallarına göre 160 Wh'i aşan lityum bataryalar yolcu bagajında (ne kabinde ne bagajda) taşınamaz; yalnızca tehlikeli madde kargosu olarak gönderilebilir. Sitedeki tüm bataryalar bu sınırın üzerindedir: eLite'ın motora gömülü 378 Wh bataryası, Spirit 1.0 Plus/Evo'nun 1.276 Wh ve Spirit 1/Spirit 2'nin 1.539 Wh bataryası."
+   "Arabayla taşımak sorun değil; Spirit için taşıma çantası seti var. Uçakta ise IATA kurallarına göre 160 Wh'i aşan lityum bataryalar yolcu beraberinde, kabinde de bagajda da taşınamaz; yalnızca tehlikeli madde kargosu olarak gönderilebilir. Sitedeki tüm bataryalar bu sınırın üzerindedir: eLite'ın motora gömülü 378 Wh bataryası, Spirit 1.0 Plus/Evo'nun 1.276 Wh ve Spirit 1/Spirit 2'nin 1.539 Wh bataryası."
   ],
   [
    "Çocuklar ve kiralama için güvenli mi?",

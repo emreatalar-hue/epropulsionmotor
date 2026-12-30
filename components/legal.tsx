@@ -7,7 +7,7 @@ import {
   SERVIS, STORE_ALL, STORE_CO, WA_GENERAL, WHATSAPP, COMPANY,
 } from '@/lib/site';
 
-const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
+const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL.split('@')[0]}@<wbr />{EMAIL.split('@')[1]}</a>;
 
 export function ContactContent() {
   const cards: [string, ReactNode][] = [

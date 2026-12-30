@@ -33,7 +33,7 @@ Elektrikli motor alırken çoğu karar birbirine bağlıdır: tekne boyu gücü,
 
 ## Satın alma sonrası
 
-12. **Servis ve destek:** Türkiye'de servis ve yedek parça erişimi. ePropulsion'ın Türkiye distribütörü Erke Marine'dir; satış ve destek tarafını [servis yazımızda](/rehber/servis-ve-destek) anlattık.
+12. **Servis ve destek:** Türkiye'de servis ve yedek parça erişimi. ePropulsion'ın Türkiye distribütörü Erke Marine'dir. Satış ve destek tarafını [servis yazımızda](/rehber/servis-ve-destek) anlattık.
 
 > Bu listedeki ilk altı maddeyi bilmeniz, doğru modeli seçmenin yüzde doksanıdır.
 

@@ -24,7 +24,7 @@ function ContactCard({ name }: { name: string }) {
       <dl>
         <dt>Telefon</dt><dd><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></dd>
         <dt>WhatsApp</dt><dd><a href={wa} target="_blank" rel="noopener" data-ev="whatsapp_click">{WHATSAPP}</a></dd>
-        <dt>E-posta</dt><dd><a href={`mailto:${EMAIL}`}>{EMAIL}</a></dd>
+        <dt>E-posta</dt><dd><a href={`mailto:${EMAIL}`}>{EMAIL.split('@')[0]}@<wbr />{EMAIL.split('@')[1]}</a></dd>
         <dt>Mesai</dt><dd>{HOURS}</dd>
         <dt>Kargo</dt><dd>{KARGO}</dd>
         <dt>Servis</dt><dd><a href={SERVIS} target="_blank" rel="noopener">Erke Marine servis</a></dd>

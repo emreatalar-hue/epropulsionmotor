@@ -42,7 +42,7 @@ export default function Nav({ solid = false }: { solid?: boolean }) {
   }, [solid]);
 
   return (
-    <nav id="nav" className={solid || scrolled || open ? 's' : undefined} aria-label="Ana menü">
+    <nav id="nav" className={solid || scrolled ? 's' : open ? 's ust' : undefined} aria-label="Ana menü">
       <div className="wrap">
         <Link className="logo" href="/" aria-label="ePropulsion Motor ana sayfa">
           <Logo />

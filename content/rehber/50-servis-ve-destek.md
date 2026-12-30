@@ -10,9 +10,9 @@ Bir tekne motoru alırken ürün kadar önemli olan bir konu: Satın aldıktan s
 
 ## Satış
 
-Bu site, ePropulsion Türkiye distribütörü Erke Marine'nin yetkili bayisi Atalar İleri Teknoloji Makina Sanayi ve Ticaret Limited Şirketi tarafından işletilmektedir. Online satışlar [magaza.atalarmakina.com](https://magaza.atalarmakina.com/elektrikli-distan-takma-motorlar-pmk81?ob=0&marka=Epropulsion) üzerinden yapılır. Ürün sayfalarında gördüğünüz fiyat ve stok bilgileri mağazadan anlık çekilir.
+Bu site, ePropulsion Türkiye distribütörü Erke Marine'in yetkili bayisi Atalar İleri Teknoloji Makina Sanayi ve Ticaret Limited Şirketi tarafından işletilmektedir. Online satışlar [magaza.atalarmakina.com](https://magaza.atalarmakina.com/elektrikli-distan-takma-motorlar-pmk81?ob=0&marka=Epropulsion) üzerinden yapılır. Ürün sayfalarında gördüğünüz fiyat ve stok bilgileri mağazadan anlık çekilir.
 
-- **Kargo:** Tüm Türkiye'ye aynı gün kargo
+- **Kargo:** Stoktaki ürünlerde tüm Türkiye'ye aynı gün kargo
 - **Fiyat ve taksit:** Güncel bilgiler mağaza sayfasında
 
 ## Satış öncesi destek

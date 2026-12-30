@@ -1954,7 +1954,7 @@
   "faq": [
    {
     "q": "Fiyata neler dahil?",
-    "a": "Pod motor dahildir; kontrol ünitesi ve akü fiyata dahil değildir."
+    "a": "Pod motor dahildir; kontrol ünitesi ve batarya fiyata dahil değildir."
    },
    {
     "q": "Dişlisiz tahrikin avantajı ne?",
@@ -2223,7 +2223,7 @@
    },
    {
     "q": "Neden yedek batarya almalıyım?",
-    "a": "İkinci batarya ile suda kalma süreniz iki katına çıkar; biri biterken diğeriyle devam edersiniz."
+    "a": "İkinci batarya ile suda kalma süreniz iki katına çıkar; biri bitince diğeriyle devam edersiniz."
    },
    {
     "q": "Nasıl şarj edilir?",

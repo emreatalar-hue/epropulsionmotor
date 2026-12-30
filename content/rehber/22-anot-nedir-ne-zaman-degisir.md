@@ -34,6 +34,6 @@ Anotlarınız olağandan çok hızlı aşınıyorsa, marinadaki elektrik kaçakl
 
 ## Yedek anot
 
-Her modelin anodu farklıdır. Doğru parçayı model ve seri numarasına göre seçmek gerekir. Yedek parça ve servis konusunda [servis ve destek yazımıza](/rehber/servis-ve-destek) bakabilir ya da [bize yazabilirsiniz](/teklif).
+Her modelin anodu farklıdır. Doğru parçayı model ve seri numarasına göre seçmek gerekir. Yedek parça ve servis konusunda [bize yazabilirsiniz](/teklif). Kanalların tamamı [servis ve destek yazımızda](/rehber/servis-ve-destek).
 
 Genel bakım rutinini [tuzlu su sonrası bakım yazımızda](/rehber/tuzlu-su-sonrasi-bakim) bulabilirsiniz.
