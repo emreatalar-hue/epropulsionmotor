@@ -43,8 +43,11 @@ export const LEGAL_SUB = `ePropulsion ve ilgili ürün adları ePropulsion Techn
 export function waLink(message: string): string {
   return `https://api.whatsapp.com/send?phone=${WHATSAPP_NUM}&text=${encodeURIComponent(message)}`;
 }
-export const WA_GENERAL = waLink('Merhaba, ePropulsion motorlar hakkında bilgi almak istiyorum.');
-export const waProduct = (name: string) => waLink(`Merhaba, ePropulsion ${name} hakkında bilgi almak istiyorum.`);
+// WhatsApp'ta hazır gelen mesaj (Emre'nin kararı, 2026-12-31): "Merhaba ePropulsion Ekibi! … hakkında bilgi alabilir miyim?"
+export const WA_GREETING = 'Merhaba ePropulsion Ekibi!';
+export const waAsk = (topic: string) => waLink(`${WA_GREETING} ${topic} hakkında bilgi alabilir miyim?`);
+export const WA_GENERAL = waAsk('ePropulsion motorlar');
+export const waProduct = (name: string) => waAsk(`ePropulsion ${name}`);
 
 export const productUrl = (slug: string) => `/urun/${slug}`;
 export const storeUrl = (path: string) => STORE + path;

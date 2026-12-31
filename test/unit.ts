@@ -12,6 +12,7 @@ import { createElement } from 'react';
 import Reviews from '@/components/product/Reviews';
 import { InstagramBox } from '@/components/home/Sections';
 import { REVIEWS, IG_POSTS } from '@/lib/reviews';
+import { WA_GENERAL, waProduct } from '@/lib/site';
 
 const ROOT = process.argv[2];
 let fails = 0, passes = 0;
@@ -43,6 +44,11 @@ eq(parseFeed(rss)['1221'], ['200.180,88 TL', '', 1], 'parseFeed RSS');
 
 // veri bütünlüğü
 const prices = fallbackPrices();
+{
+  const txt = (u: string) => new URL(u).searchParams.get('text');
+  ok(txt(WA_GENERAL) === 'Merhaba ePropulsion Ekibi! ePropulsion motorlar hakkında bilgi alabilir miyim?', `WhatsApp genel mesajı: ${txt(WA_GENERAL)}`);
+  ok(txt(waProduct('Spirit 2')) === 'Merhaba ePropulsion Ekibi! ePropulsion Spirit 2 hakkında bilgi alabilir miyim?', `WhatsApp ürün mesajı: ${txt(waProduct('Spirit 2'))}`);
+}
 ok(PRODUCTS.length === 23, `ürün sayısı 23 (bulunan ${PRODUCTS.length})`);
 const slugs = new Set<string>();
 for (const p of PRODUCTS) {

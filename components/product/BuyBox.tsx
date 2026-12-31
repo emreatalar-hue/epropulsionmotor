@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import type { PriceMap } from '@/lib/pricing';
 import { useLivePrices } from '@/lib/useLivePrices';
-import { KARGO, storeUrl, waLink } from '@/lib/site';
+import { KARGO, storeUrl, waLink, WA_GREETING } from '@/lib/site';
 import { TruckIcon } from '../icons';
 import QuoteButton from '../quote/QuoteButton';
 
@@ -18,7 +18,7 @@ export default function BuyBox({ variants, initial, vlabel, prices: initialPrice
   const row = prices[v.pid];
   const inStock = !!row?.[2];
   const vtxt = variants.length > 1 ? ` (${v.label})` : '';
-  const stockAsk = waLink(`Merhaba, ${name || 'ePropulsion'}${vtxt} ne zaman stoğa girer, teslim süresi nedir?`);
+  const stockAsk = waLink(`${WA_GREETING} ${name ? `ePropulsion ${name}` : 'ePropulsion'}${vtxt} ne zaman stoğa girer, teslim süresi nedir?`);
   return (
     <>
       {row && (

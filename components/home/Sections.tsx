@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { InstagramIcon } from '../icons';
 import type { IgPost } from '@/lib/reviews';
-import { IG_HANDLE, IG_URL, PHONE, PHONE_TEL, STORE_ALL, WHATSAPP, KARGO, waLink } from '@/lib/site';
+import { IG_HANDLE, IG_URL, PHONE, PHONE_TEL, STORE_ALL, WHATSAPP, KARGO, WA_GENERAL } from '@/lib/site';
 
 export function PhotoBand({ img, alt, title, text, href, cta }: {
   img: string; alt: string; title: ReactNode; text: string; href?: string; cta?: string;
@@ -115,7 +115,7 @@ export function OrderSection() {
           </p>
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
             <a className="btn p" href={STORE_ALL} target="_blank" rel="noopener" data-ev="store_click">Mağazaya git</a>
-            <a className="btn o" href={waLink('Merhaba, epropulsionmotor.com üzerinden yazıyorum.')} target="_blank" rel="noopener" data-ev="whatsapp_click">
+            <a className="btn o" href={WA_GENERAL} target="_blank" rel="noopener" data-ev="whatsapp_click">
               WhatsApp&apos;tan yaz
             </a>
           </div>
@@ -125,7 +125,7 @@ export function OrderSection() {
             <dt>Kargo</dt><dd>{KARGO}</dd>
             <dt>Sipariş</dt><dd><a href={STORE_ALL} target="_blank" rel="noopener">magaza.<wbr />atalarmakina.com</a></dd>
             <dt>Telefon</dt><dd><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></dd>
-            <dt>WhatsApp</dt><dd><a href={waLink('Merhaba, ePropulsion motorlar hakkında bilgi almak istiyorum.')} target="_blank" rel="noopener" data-ev="whatsapp_click">{WHATSAPP}</a></dd>
+            <dt>WhatsApp</dt><dd><a href={WA_GENERAL} target="_blank" rel="noopener" data-ev="whatsapp_click">{WHATSAPP}</a></dd>
           </dl>
         </div>
       </div>

@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { useState, type FormEvent } from 'react';
-import { EMAIL, PHONE, PHONE_TEL, waLink, WHATSAPP } from '@/lib/site';
+import { EMAIL, PHONE, PHONE_TEL, waLink, WA_GREETING, WHATSAPP } from '@/lib/site';
 import { hasAnalyticsConsent } from '../CookieBanner';
 
 export const BOAT_TYPES = ['Şişme bot / dingi', 'Kano, kayak, SUP', 'Balıkçı kayığı', 'Yelkenli', 'Gezi teknesi / yat', 'Yat botu (tender)', 'Ticari / kiralık tekne', 'Diğer'];
@@ -40,7 +40,7 @@ export default function QuoteForm({ product = '', models, idPrefix = 'q' }: Quot
     const g = (window as unknown as { gtag?: Gtag }).gtag;
     if (hasAnalyticsConsent()) g?.('event', 'quote_submit', { model: data.model || 'belirsiz' });
     const text = [
-      'Merhaba, ePropulsion için teklif almak istiyorum.',
+      `${WA_GREETING} ePropulsion için teklif almak istiyorum.`,
       `Ad: ${data.ad}`, `Telefon: ${data.telefon}`, data.eposta && `E-posta: ${data.eposta}`, data.il && `İl: ${data.il}`,
       data.tekne && `Tekne: ${data.tekne}${data.boy ? `, ${data.boy} m` : ''}`, data.kullanim && `Kullanım: ${data.kullanim}`,
       `İlgilendiğim model: ${data.model || 'Emin değilim'}`, data.mesaj && `Not: ${data.mesaj}`,
