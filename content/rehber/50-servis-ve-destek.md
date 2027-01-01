@@ -4,6 +4,7 @@ slug: servis-ve-destek
 date: 2027-03-14
 cat: Bakım ve kullanım
 excerpt: Motorunuzu nereden alırsınız, bir sorun olduğunda kime ulaşırsınız, yedek parça nasıl temin edilir? Türkiye'deki satış ve destek yapısını özetledik.
+answer: Satış magaza.atalarmakina.com üzerinden, Erke Marine'in yetkili bayisi Atalar İleri Teknoloji Makina tarafından yapılır. Servis süreci Türkiye distribütörü Erke Marine üzerinden yürür. Sorun yaşarsanız motor modelini, seri numarasını, faturayı ve varsa hata kodunu hazırlayıp bize ya da Erke Marine'e ulaşın. Garanti koşullarını satın alırken mağazadan teyit edin.
 products: spirit-1-plus, navy-3, x20
 ---
 Bir tekne motoru alırken ürün kadar önemli olan bir konu: Satın aldıktan sonra ne olacak? Bir sorunla karşılaştığınızda kime ulaşacağınızı, yedek parçanın nasıl geleceğini bilmek gönül rahatlığı sağlar.
@@ -41,3 +42,8 @@ Anot, pervane, kill-switch, şarj cihazı ve batarya gibi yedek parçalar ve aks
 ## Kendi kendinize yapabilecekleriniz
 
 Elektrikli motorların günlük bakımı çok basittir. Rutin bakım için [tuzlu su sonrası bakım](/rehber/tuzlu-su-sonrasi-bakim) ve [sezon başı kontrol listesi](/rehber/sezon-basi-kontrol-listesi) yazılarımıza bakın. Motoru ya da bataryayı açmaya çalışmayın; bu hem güvenlik riski hem de garanti açısından sorun yaratabilir.
+
+## Kaynaklar
+
+- [ePropulsion – Bayi bulucu](https://www.epropulsion.com/contact/find-a-dealer): Türkiye kaydında Erke Marine
+- [ePropulsion – Garanti koşulları](https://www.epropulsion.com/service/warranty-terms): üreticinin garanti koşulları

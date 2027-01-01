@@ -2,8 +2,10 @@
 title: "Navy için batarya planlama: kaç Wh'e ihtiyacınız var?"
 slug: e-serisi-batarya-planlama
 date: 2026-12-29
+updated: 2027-01-01
 cat: Batarya ve menzil
 excerpt: Navy serisi harici 48 V bataryayla çalışır. Günlük kullanım sürenize ve seyir gücünüze göre batarya kapasitesini nasıl hesaplayacağınızı örneklerle anlatıyoruz.
+answer: Ortalama seyir gücünü (W) günlük kullanım süresiyle (saat) çarpın, %25 pay ekleyin. Örneğin Navy 3.0'ı günde 2 saat ortalama 1,5 kW'ta kullanıyorsanız yaklaşık 3.750 Wh; Navy 6.0 Evo'yu 1,5 saat ortalama 3 kW'ta kullanıyorsanız yaklaşık 5.600 Wh gerekir. Rüzgârlı ya da akıntılı bölgede payı biraz daha yüksek tutun.
 products: navy-3, navy-6-evo, navy-batarya
 ---
 Navy motorlar bataryasız satılır. Bu bir dezavantaj değil, esnekliktir: Teknenize ve kullanımınıza göre tam ihtiyacınız kadar kapasite seçersiniz. Ama doğru seçim için biraz hesap gerekir.
@@ -37,3 +39,10 @@ Batarya kapasitesi arttıkça ağırlık da artar. Bataryayı teknenin denge nok
 ## Sitemizde
 
 [Navy 3.0–6.0 bataryası](/urun/navy-batarya) ürün sayfasında güncel fiyat ve stok durumunu görebilirsiniz. Toplam kapasitenizi birlikte hesaplamak için tekne bilgilerinizi ve günlük kullanımınızı [teklif formunda](/teklif) paylaşın.
+
+## Kaynaklar
+
+- [ePropulsion – Batarya boyutu nasıl hesaplanır](https://www.epropulsion.com/news-media/electric-boating-blog/outboard-motor-battery-guide): Wh = W × saat hesabı
+- [ePropulsion – E-Serisi batarya sayfası](https://www.epropulsion.com/products/batteries/e-series-batteries): E-Serisi kapasiteleri ve en çok 16 batarya paralel bağlantı
+- [ePropulsion – E60 / E163 batarya kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050313003_e60_163__20261111_v15.pdf): yalnız aynı model bataryaların paralel bağlanması
+- [ePropulsion – Navy Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/navy-evo): Navy 3.0 ve 6.0 Evo güç ve tüketim testi

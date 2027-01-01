@@ -4,6 +4,7 @@ slug: sik-yapilan-hatalar
 date: 2027-03-11
 cat: Bakım ve kullanım
 excerpt: Yanlış şaft boyundan güneşte bırakılan bataryaya. Yeni elektrikli motor sahiplerinin sık yaptığı hataları ve kolay çözümlerini derledik.
+answer: En sık hatalar yanlış şaft boyu, sürekli tam güçte gitmek, dönüş payı bırakmamak, kill-switch'i takmamak ve bataryayı güneşte ya da boş bırakmaktır. Tatlı suyla durulamamak, misinayı fark etmemek, anotları ihmal etmek ve ani torka hazırlıksız olmak da listededir. Çoğu ilk kullanımlarda yapılır ve kolayca düzeltilir.
 products: spirit-1-plus, spirit-2, elite
 ---
 Elektrikli motor kullanmak basittir, ama benzinli motordan gelen alışkanlıklar ve elektrikliye özgü bazı detaylar yeni kullanıcıları zaman zaman yanıltır. İşte en sık gördüğümüz on hata.
@@ -51,3 +52,10 @@ Elektrikli motor gazı açtığınız anda tam tork verir. Marinada ve kalabalı
 > Bu hataların neredeyse hepsi ilk birkaç kullanımda yapılır ve kolayca düzeltilir. Ekranı izlemek, elektrikli motorunuzu tanımanın en hızlı yoludur.
 
 Motorunuzla ilgili bir sorunuz varsa [bize yazın](/teklif) ya da WhatsApp'tan ulaşın.
+
+## Kaynaklar
+
+- [ePropulsion – Ayna ölçümü ve şaft boyu seçimi](https://www.epropulsion.com/news-media/electric-boating-blog/how-to-measure-your-transom-and-choose-the-right-outboard-shaft-length): kısa ya da uzun kalan şaftın etkisi
+- [ePropulsion – Motoru tatlı suyla yıkama](https://www.epropulsion.com/news-media/electric-boating-blog/flushing-outboard-motors-guide): tuzlu sudan sonra yıkama
+- [ePropulsion – Spirit Battery Ultra kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050363001_spirit_battery_ultra_user_manual___20260915_v11.pdf): bataryayı düşük şarjda ve güneşte bırakmama
+- [ABD Sahil Güvenlik – Acil durdurma anahtarı](https://www.uscgboating.org/recreational-boaters/engine-cut-off-switch-faq.php): acil durdurma ipinin takılması

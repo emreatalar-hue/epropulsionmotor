@@ -4,6 +4,7 @@ slug: spirit-1-0-evo-hidrojenerasyonlu-spirit
 date: 2027-03-16
 cat: Seçim rehberi
 excerpt: Spirit 1.0 Plus'ın kardeşi Spirit 1.0 Evo, hidrojenerasyon, Evo kumanda sistemi ve uzaktan kumanda seçeneği getiriyor. Kimler için daha doğru tercih?
+answer: Küçük yelkenliniz varsa ya da motoru konsoldan kullanmak istiyorsanız Spirit 1.0 Evo daha uygundur: hidrojenerasyonla bataryayı şarj eder, uzaktan kumandalı sürümü vardır ve 85°'ye kadar yatırılır. Şişme bot ve kısa geçişlerde Spirit 1.0 Plus yeterlidir. İkisi de 1 kW güç verir ve aynı 1.276 Wh yüzen bataryayı kullanır.
 products: spirit-1-evo, spirit-1-plus, spirit-plus-batarya
 ---
 Spirit 1.0 ailesinin iki üyesi dışarıdan birbirine çok benzer: [Spirit 1.0 Plus](/urun/spirit-1-plus) ve [Spirit 1.0 Evo](/urun/spirit-1-evo). İkisi de 1 kW güç verir, 3 HP benzinliye denktir ve 1.276 Wh'lik yüzen bataryayı kullanır. Farklar ise belirli kullanıcılar için belirleyicidir.
@@ -46,3 +47,8 @@ Motor, 1.276 Wh batarya, kumanda ünitesi ve 220 V şarj cihazı.
 Daha büyük batarya (1.539 Wh), renkli ekran ve hidrojenerasyonu bir arada isterseniz yeni nesil [Spirit 1](/urun/spirit-1)'e de bakın. Karşılaştırma için [Spirit karşılaştırma yazımızı](/rehber/spirit-1-0-plus-spirit-1-spirit-2-karsilastirma) okuyabilirsiniz.
 
 Stok durumu ürün sayfasında anlık görünür; uygun varyant için [teklif isteyin](/teklif).
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): Plus, Evo ve Evo Remote karşılaştırması: ağırlık, yatırma, hidrojenerasyon, kumanda
+- [ePropulsion – Ayna ölçümü ve şaft boyu seçimi](https://www.epropulsion.com/news-media/electric-boating-blog/how-to-measure-your-transom-and-choose-the-right-outboard-shaft-length): kısa 62,5 cm ve uzun 75 cm şaft ölçüleri

@@ -5,6 +5,7 @@ slug: yakit-tasimadan-seyir-guvenlik
 date: 2027-01-28
 cat: Maliyet ve çevre
 excerpt: Teknede, arabada ve evde benzin bidonu taşımamak sadece koku meselesi değil. Elektrikli motorun günlük kullanımda getirdiği pratik güvenlik avantajları.
+answer: Teknede, arabada ve evde benzin bidonu taşımazsınız; yanıcı buhar, döküntü, leke ve koku ortadan kalkar. Motor ip çekmeden çalışır, gazı bıraktığınızda itki hemen kesilir. Buna karşılık batarya dikkat ister: orijinal şarj cihazı kullanın, aşırı sıcaktan ve darbeden koruyun. İlk denemeleri düşük güçte yapın.
 products: spirit-1-plus, spirit-2, elite
 ---
 Küçük bir benzinli dıştan takma motorun sahibiyseniz bidonla yaşamayı bilirsiniz: Bidonu doldurmak, arabaya koymak, kokusunu çekmek, teknede devrilmesin diye sabitlemek. Elektrikli motor bu döngüyü tamamen bitirir.
@@ -36,3 +37,9 @@ Elektrikli motorun yakıtı bataryadır ve lityum bataryalar da doğru kullanıl
 Yakıt kokusu ve egzoz olmaması, aileyle yapılan gezilerde konforu artırır. Çocuklarla seyir için önerilerimizi [bu yazıda](/rehber/cocuklarla-tekne-gezisi) topladık.
 
 Benzinli motorunuzu elektrikliye çevirmeyi düşünüyorsanız [teklif formunda](/teklif) mevcut motorunuzu belirtin; denk modeli birlikte seçelim.
+
+## Kaynaklar
+
+- [ePropulsion – Elektrikli motorlu küçük tekneler](https://www.epropulsion.com/news-media/electric-boating-blog/small-boat-with-electric-motor): yakıt ve yağ sızıntısı, egzoz ve ip çekme olmaması
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): elektrikli çalıştırma ve yüzen batarya
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): orijinal şarj cihazı, darbe ve sıcaklık uyarıları

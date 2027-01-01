@@ -2,8 +2,10 @@
 title: "Lityum batarya ömrünü uzatmanın 10 yolu"
 slug: lityum-batarya-omrunu-uzatmak
 date: 2026-12-14
+updated: 2027-01-01
 cat: Batarya ve menzil
 excerpt: Elektrikli motorun en değerli parçası bataryadır. Doğru şarj alışkanlıklarıyla bataryanın kullanım ömrünü belirgin şekilde uzatabilirsiniz.
+answer: Bataryayı kullanımdan sonra şarj edin, uzun süre boş bırakmayın ve orijinal şarj cihazı kullanın. Güneş altında ya da batarya çok sıcakken şarj etmeyin. Uzun süre kullanmayacaksanız yarı doluya yakın, kuru ve ılıman bir yerde saklayın. Sürekli tam güçte gitmemek, bağlantıları temiz tutmak ve darbeden korumak da ömrü uzatır.
 products: spirit-plus-batarya, spirit-2, navy-batarya
 ---
 Elektrikli tekne motorunda bataryanın ömrü, döngü sayısıyla ölçülür. Örneğin Spirit 2 ve Spirit 1 bataryaları %80 sağlıkta 1.000 döngü için tasarlanmıştır. Ama bu sayıya ulaşıp ulaşmayacağınızı büyük ölçüde kullanım alışkanlıklarınız belirler. İşte bataryanızı uzun yıllar sağlıklı tutmanın on yolu.
@@ -30,3 +32,9 @@ Elektrikli tekne motorunda bataryanın ömrü, döngü sayısıyla ölçülür. 
 > Batarya sağlığı ekranda ya da uygulamada izlenebilir. Ani bir kapasite düşüşü fark ederseniz servise danışın; kendiniz açmaya çalışmayın.
 
 Bataryanız yıllar içinde kapasite kaybettiğinde yedek batarya almak motoru yenilemekten çok daha ekonomiktir. [Yedek batarya yazımızda](/rehber/yedek-batarya-almali-miyim) hangi durumda mantıklı olduğunu anlattık.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): %80 sağlıkta 1.000 döngü
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): orijinal şarj cihazı, boşalınca hemen şarj, yaklaşık %60 dolu saklama
+- [ePropulsion – Spirit Battery Ultra kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050363001_spirit_battery_ultra_user_manual___20260915_v11.pdf): %45–50 dolu saklama, sıcaklık ve temizlik

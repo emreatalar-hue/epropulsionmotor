@@ -5,6 +5,7 @@ slug: sicak-havada-batarya
 date: 2027-02-12
 cat: Batarya ve menzil
 excerpt: Türkiye kıyılarında yaz sıcaklıkları 35–40 dereceyi bulabilir. Güneşin altında kalan bir bataryayı korumak için bilmeniz gerekenler.
+answer: Aşırı sıcakta batarya yönetim sistemi gücü sınırlayabilir ya da şarjı durdurabilir; sürekli yüksek sıcaklık ise kapasite kaybını hızlandırabilir. Bataryayı koyda gölgeye alın, kapalı ve güneş alan bölmede bırakmayın. Kullanımdan hemen sonra değil, biraz soğuduktan sonra ve mümkünse gece ya da sabah serinliğinde şarj edin.
 products: spirit-1-plus, spirit-2, elite
 ---
 Lityum bataryalar hem soğuğu hem aşırı sıcağı sevmez. Ama Türkiye kıyılarında asıl dikkat edilmesi gereken yaz sıcağıdır. Özellikle güneşin altında saatlerce kalan, koyu renkli bir yüzeye konmuş bir batarya, hava sıcaklığından çok daha fazla ısınabilir.
@@ -38,3 +39,10 @@ Bu değerler motorun çalışabileceği aralıktır; bataryanın uzun ömrü iç
 Tersine, soğuk havada bataryanın kullanılabilir kapasitesi geçici olarak düşer ve donma derecesinin altında şarj edilmemelidir. Kış saklama önerilerimiz [bu yazıda](/rehber/kisin-batarya-saklama).
 
 Batarya ömrünü uzatmak için diğer önerilerimizi [10 maddelik listemizde](/rehber/lityum-batarya-omrunu-uzatmak) bulabilirsiniz.
+
+## Kaynaklar
+
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): -5 – 55 °C çalışma aralığı
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): -10 – 65 °C çalışma aralığı
+- [ePropulsion – Spirit Battery Ultra kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050363001_spirit_battery_ultra_user_manual___20260915_v11.pdf): güneş ve yüksek sıcaklıktan koruma uyarıları
+- [ePropulsion – Navy 3.0 Evo kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050318002_11_navy_30_evo_user_manual__20251029.pdf): yüksek sıcaklıkta güç sınırlama

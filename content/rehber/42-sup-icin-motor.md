@@ -4,6 +4,7 @@ slug: sup-icin-motor
 date: 2027-02-22
 cat: Seyir ve rota
 excerpt: Kürek sörfü (SUP) ve kano için iki farklı yaklaşım. Tahtanın altına takılan Vaquita ile kıç tarafa takılan eLite arasındaki farklar.
+answer: Tahtanın altına takılan, görünümü bozmayan bir motor istiyorsanız 300 W'lık Vaquita; kano ya da kayakta daha fazla güç ve klasik dıştan takma motor istiyorsanız 500 W'lık eLite uygundur. Vaquita tam hızda yaklaşık 70 dakika, eLite yarım güçte yaklaşık 1,5 saat gider. Küçük şişme bot da kullanacaksanız eLite daha çok yönlüdür.
 products: vaquita, elite, vaquita-batarya
 ---
 SUP ve kano kullanıcıları için motor fikri ilk anda tuhaf gelebilir; sonuçta bu teknelerin keyfi kürekte. Ama uzun mesafelerde, rüzgâra karşı dönüşlerde ya da balık tutarken küçük bir motor çok işe yarar. ePropulsion'ın bu iş için iki farklı yaklaşımı var.
@@ -13,7 +14,7 @@ SUP ve kano kullanıcıları için motor fikri ilk anda tuhaf gelebilir; sonuçt
 [Vaquita](/urun/vaquita), SUP, kano ve kayakların altındaki fin (salma) yuvasına takılan 300 W'lık kompakt bir motordur. Kablosuz uzaktan kumandayla kontrol edilir.
 
 - **Güç:** 300 W
-- **Azami hız:** yaklaşık 9–11 km/s (üretici en fazla 11 km/s belirtir)
+- **Azami hız:** yaklaşık 9–11 km/sa (üretici en fazla 11 km/sa belirtir)
 - **Tam hızda süre:** yaklaşık 70 dakika
 - **Yarım hızda süre:** yaklaşık 5 saat
 - **Kumanda:** Kablosuz, 8 hız kademesi
@@ -41,3 +42,8 @@ Avantajı, tahtanın üstünde motor ve batarya taşımamaktır; tahta normal g�
 Vaquita için tahtanızın fin yuvasının uyumlu olması gerekir. eLite için kano ya da kayağınıza uygun bir motor braketi gerekir. Teknenizin modelini [teklif formunda](/teklif) belirtirseniz uyumu birlikte kontrol edelim.
 
 Kano ve kayak için ayrıntılı eLite rehberimizi [buradan](/rehber/kano-ve-kayak-icin-elektrikli-motor) okuyabilirsiniz.
+
+## Kaynaklar
+
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): eLite güç, ağırlık, süre ve menzil
+- [ePropulsion – Elektrikli kayak motorları](https://www.epropulsion.com/news-media/electric-boating-blog/electric-kayak-motors-explained-why-more-anglers-are-choosing-electric-propulsion): kayakta motor ve montaj seçenekleri

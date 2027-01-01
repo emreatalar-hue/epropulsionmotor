@@ -3,8 +3,10 @@ title: "Elektrikli tekne motorunda menzil nasıl hesaplanır? Wh, hız ve süre"
 seoTitle: "Elektrikli tekne motorunda menzil hesabı: Wh, hız ve süre"
 slug: menzil-nasil-hesaplanir
 date: 2026-12-04
+updated: 2027-01-01
 cat: Batarya ve menzil
 excerpt: Bataryanın Wh değerini bilmek, kaç saat ve kaç kilometre gidebileceğinizi kabaca hesaplamaya yeter. Basit formülü ve gerçek hayattaki sapmaları anlatıyoruz.
+answer: Batarya kapasitesini (Wh) ortalama güce (W) bölün: sonuç saat cinsinden süredir. Süreyi hızınızla (km/sa) çarpınca kilometre cinsinden menzili bulursunuz. Örneğin 1.276 Wh bataryalı Spirit 1.0 Plus 1.000 W'ta yaklaşık 1,25 saat çalışır ve yaklaşık 10 km/sa hızla 12,5 km gider. Hızı düşürmek menzili uzatır; rüzgâr, akıntı ve yük kısaltır.
 products: spirit-1-plus, spirit-2, navy-3
 ---
 Elektrikli motor alacak herkesin ilk sorusu "ne kadar gider?" olur. Cevap tek bir sayı değildir, çünkü menzil büyük ölçüde sizin ne kadar hızlı gittiğinize bağlıdır. Ama hesap şaşırtıcı derecede basittir.
@@ -13,9 +15,9 @@ Elektrikli motor alacak herkesin ilk sorusu "ne kadar gider?" olur. Cevap tek bi
 
 **Süre (saat) = Batarya kapasitesi (Wh) ÷ Ortalama güç (W)**
 
-**Menzil (km) = Süre × Hız (km/s)**
+**Menzil (km) = Süre × Hız (km/sa)**
 
-Örnek: [Spirit 1.0 Plus](/urun/spirit-1-plus) 1.276 Wh bataryaya sahiptir. Tam güçte, yani 1.000 W'ta yaklaşık 1,25 saat çalışır. Bu güçte hız yaklaşık 10 km/s olduğundan menzil 12,5 km civarındadır. Üreticinin verisi de bununla örtüşür.
+Örnek: [Spirit 1.0 Plus](/urun/spirit-1-plus) 1.276 Wh bataryaya sahiptir. Tam güçte, yani 1.000 W'ta yaklaşık 1,25 saat çalışır. Bu güçte hız yaklaşık 10 km/sa olduğundan menzil 12,5 km civarındadır. Üreticinin verisi de bununla örtüşür.
 
 ## Neden yavaş gitmek bu kadar fark ettirir?
 
@@ -40,3 +42,10 @@ Spirit ve Navy serilerinde ekran o anki gücü, kalan batarya yüzdesini ve o h�
 - [Spirit 2](/urun/spirit-2), 1.539 Wh: 2 kW'ta 54 dakika · 1 kW'ta 1 saat 48 dakika (üretici testi)
 
 Spirit 1.0 Plus süreleri bataryanın tamamının kullanılabildiği varsayımıyla kabaca hesaplanmıştır; Spirit 2 süreleri ePropulsion'ın test değerleridir. Gerçek değerler koşullara göre değişir. Ne kadar menzile ihtiyacınız olduğunu birlikte hesaplamak isterseniz [teklif formunu](/teklif) kullanın.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): 35–1.000 W arası hız, süre ve menzil testi
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): Spirit 1 ve Spirit 2 menzil testi
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): eLite menzil testi
+- [ePropulsion – Batarya boyutu nasıl hesaplanır](https://www.epropulsion.com/news-media/electric-boating-blog/outboard-motor-battery-guide): Wh = W × saat hesabı

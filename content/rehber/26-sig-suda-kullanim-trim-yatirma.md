@@ -4,6 +4,7 @@ slug: sig-suda-kullanim-trim-yatirma
 date: 2027-01-13
 cat: Bakım ve kullanım
 excerpt: Kumsala yanaşırken ya da sığ bir koya girerken pervaneyi dibe vurdurmamak için motorunuzun sığ su modunu ve yatırma ayarlarını nasıl kullanacağınızı anlatıyoruz.
+answer: Sığ suya girmeden hızınızı en aza indirin, motoru sığ su konumuna alın ve düşük güçte ilerleyin. Bu konum eLite'ta 36°, Spirit 1 ve Spirit 2'de 35°'dir; Navy serisi 0°–80° arasında kademeli yatırılır. Kumsala çok yaklaşınca motoru tamamen yatırın ve son metreleri kürekle geçin.
 seoDesc: Kumsala yanaşırken ya da sığ bir koya girerken pervaneyi dibe vurdurmamak için motorunuzun sığ su modu ve yatırma ayarları nasıl kullanılır?
 products: spirit-2, elite, navy-3
 ---
@@ -35,3 +36,9 @@ Ege'nin en güzel koylarının çoğu sığdır. Kumsala yanaşmak, taşlık bir
 Motoru durdurun, yatırın ve pervaneyi kontrol edin. Kanatlarda çentik ya da çatlak varsa, ilk fırsatta değiştirin. Ayrıntılar [pervane bakımı yazımızda](/rehber/pervane-bakimi).
 
 Koylarda keyifli bir gün planlamak için [Ege koy gezisi yazımıza](/rehber/ege-koy-gezisi-planlama) da göz atın.
+
+## Kaynaklar
+
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): trim 8°/17°/26°, yatırma 75°, sığ su 36°
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): trim 0°/7°/14°/21°, yatırma 70°/90°, sığ su 35°
+- [ePropulsion – Navy 3.0 Evo kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050318002_11_navy_30_evo_user_manual__20251029.pdf): Navy 3.0 Evo'da sığ suda uygun yatırma açısı seçimi

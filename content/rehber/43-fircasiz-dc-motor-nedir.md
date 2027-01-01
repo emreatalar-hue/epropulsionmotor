@@ -4,6 +4,7 @@ slug: fircasiz-dc-motor-nedir
 date: 2027-02-24
 cat: Teknik
 excerpt: ePropulsion motorlarının kalbinde fırçasız DC (BLDC) motorlar var. Çalışma prensibini ve tekne kullanımına neden uygun olduğunu sade bir dille anlatıyoruz.
+answer: Fırçasız DC motorda mıknatıslar dönen parçada, sargılar sabit gövdededir; akımı karbon fırça yerine elektronik kontrol ünitesi yönlendirir. Sürtünen fırça olmadığı için aşınma, kıvılcım ve bakım azalır, verim ve hız kontrolü artar. Doğrudan tahrikle birleştiğinde dişli kutusu da gerekmez; motor daha sessiz ve neredeyse bakımsız çalışır.
 products: spirit-1-plus, navy-3, navy-6-evo
 ---
 ePropulsion'ın ürün sayfalarında sık geçen bir ifade: "fırçasız DC motor". Peki bu ne anlama geliyor ve neden önemli?
@@ -35,3 +36,9 @@ ePropulsion'ın bazı modellerinde (örneğin Spirit 1.0 Plus ve Spirit 1.0 Evo 
 Kontrol ünitesi motorun akımını, sıcaklığını ve bataryanın durumunu sürekli izler. Ekranda gördüğünüz güç, kalan süre ve menzil bilgileri bu sayede hesaplanır. Aşırı yük ya da ısınma durumunda sistem kendini korumaya alır.
 
 Teknik konuları merak ediyorsanız [48 V ve 96 V sistemler](/rehber/48v-96v-sistem-voltaji) yazımızı da okuyabilirsiniz.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): fırçasız DC motor ve doğrudan tahrik
+- [ePropulsion – Navy Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/navy-evo): doğrudan tahrikte daha az hareketli parça
+- [ePropulsion – Dıştan takma motor ömrü ve bakımı](https://www.epropulsion.com/news-media/electric-boating-blog/how-long-do-outboard-motors-last): fırçasız motorun uzun çalışma ömrü

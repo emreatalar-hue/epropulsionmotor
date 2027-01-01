@@ -3,8 +3,10 @@ title: "Benzinli mi, elektrikli mi? Tekne motorunda yıllık maliyet karşılaş
 seoTitle: "Benzinli mi, elektrikli mi? Tekne motorunda yıllık maliyet"
 slug: benzinli-ve-elektrikli-motor-maliyet-karsilastirmasi
 date: 2026-12-04
+updated: 2027-01-01
 cat: Maliyet ve çevre
 excerpt: Benzin yaklaşık 73 TL/litre iken 3 HP'lik bir motorla yılda 100 saat kullanımda yakıt ve bakım masrafı ne tutar? Aynı hesabı elektrikli motorla yan yana koyduk.
+answer: Yılda 100 saatlik örnekte 3 HP benzinli motor yaklaşık 8.760 TL yakıt harcarken Spirit 1.0 Plus yaklaşık 290 TL elektrik harcar. 9,9 HP sınıfında fark 25.550 TL'ye karşı yaklaşık 1.540 TL'dir. Hesap 73 TL/litre benzin ve 3,5 TL/kWh elektrik varsayar; satın alma fiyatı elektriklide çoğu zaman daha yüksektir, tasarruf yıllar içinde birikir.
 products: spirit-1-plus, navy-3, navy-6-evo
 ---
 Elektrikli motorun satın alma fiyatı çoğu zaman benzinli eşdeğerinden yüksektir. Asıl soru, aradaki farkın kullanım sırasında ne kadar sürede kapandığıdır. Sitemizdeki tasarruf hesaplayıcısıyla aynı varsayımları kullanarak basit bir örnek yapalım.
@@ -36,3 +38,10 @@ Elektrikli motorun satın alma fiyatı çoğu zaman benzinli eşdeğerinden yük
 ## Kendi hesabınızı yapın
 
 Ana sayfadaki [tasarruf hesaplayıcısında](/#tasarruf) motor sınıfını seçip yıllık kullanım saatinizi ve güncel yakıt fiyatını girerek kendi tablonuzu görebilirsiniz. Bakım tarafının neden bu kadar hafif olduğunu da [bu yazımızda](/rehber/elektrikli-motorda-bakim-maliyeti) anlattık.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): 1 kW güç ve 3 HP eşdeğeri
+- [ePropulsion – Navy Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/navy-evo): 6 kW güç ve 9,9 HP eşdeğeri
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): batarya ömrü: %80 sağlıkta 1.000 döngü
+- [ePropulsion – Elektrikli motorlu küçük tekneler](https://www.epropulsion.com/news-media/electric-boating-blog/small-boat-with-electric-motor): elektrikli motorda düşük enerji ve bakım gideri

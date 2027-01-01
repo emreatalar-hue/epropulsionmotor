@@ -5,6 +5,7 @@ slug: elite-500w-inceleme
 date: 2027-03-19
 cat: Seçim rehberi
 excerpt: Dahili bataryası, 6,7 kg ağırlığı ve ayarlanabilir şaftıyla eLite, küçük teknelerin pratik motoru. Teknik özelliklerini ve kimlere uygun olduğunu inceledik.
+answer: eLite 500 W; kano, kayak, dingi ve 2,5 metreye kadar şişme bot için uygundur. 6,7 kg'lık gövdesi ve dahili 378 Wh bataryasıyla tek elle takılır, yarım güçte yaklaşık 1,5 saatte 9 km gider. Gün içinde batarya değiştirmek pratik değildir; iki kişiden fazla, ağır yük ya da uzun mesafe için 1 kW sınıfını seçin.
 products: elite
 ---
 [eLite 500 W](/urun/elite), ePropulsion'ın en küçük ve en hafif dıştan takma motorudur. Bataryası gövdesinin içindedir; ayrı bir batarya kutusu ya da kablo yoktur. Bu yazıda teknik özelliklerine ve gerçek kullanımdaki artılarına ve sınırlarına bakıyoruz.
@@ -47,3 +48,8 @@ products: elite
 Daha fazla menzil ve güç için [Spirit 1.0 Plus](/urun/spirit-1-plus) ya da [Spirit 1](/urun/spirit-1). Karşılaştırma için [şişme bot rehberimize](/rehber/sisme-bota-hangi-elektrikli-motor) bakın.
 
 Fiyat ve stok durumu [ürün sayfasında](/urun/elite) anlık görünür.
+
+## Kaynaklar
+
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): tüm teknik özellikler, hız ve menzil testi
+- [ePropulsion – eLite kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/user_manual_elite_202507.pdf): kullanım, sığ su ve şarj bilgileri

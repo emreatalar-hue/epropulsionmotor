@@ -116,7 +116,7 @@ ok(!isLive({ ...POSTS[0], date: '2099-01-01' }, Date.parse('2026-12-02T12:00:00+
     }
   }
 }
-const known = new Set(['/', '/teklif', '/rehber', '/iletisim', '/gizlilik', '/cerez-politikasi']);
+const known = new Set(['/', '/teklif', '/rehber', '/hakkimizda', '/iletisim', '/gizlilik', '/cerez-politikasi']);
 for (const p of POSTS) {
   ok(/^\d{4}-\d{2}-\d{2}$/.test(p.date), `${p.slug} tarih biçimi`);
   ok((BLOG_CATS as readonly string[]).includes(p.cat), `${p.slug} kategori ${p.cat}`);

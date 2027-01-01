@@ -18,7 +18,7 @@ function Lite({ id, title, poster }: { id: string; title: string; poster: string
       ) : (
         <button type="button" aria-label={`${title} videosunu oynat`} onClick={() => setOn(true)} data-ev="video_play">
           {/* eslint-disable-next-line @next/next/no-img-element -- dış önizleme görseli, hata olursa yerel görsele düşer */}
-          <img src={thumb} alt="" loading="lazy" onError={() => setThumb(poster)} />
+          <img src={thumb} alt="" width={480} height={360} loading="lazy" onError={() => setThumb(poster)} />
           <span className="play"><YouTubePlay /></span>
         </button>
       )}

@@ -4,6 +4,7 @@ slug: elektrikli-motorda-bakim-maliyeti
 date: 2027-01-20
 cat: Maliyet ve çevre
 excerpt: Yağ, buji, filtre, karbüratör, kışlık bakım. Benzinli motorun yıllık bakım kalemlerini elektrikli motorla yan yana koyduk.
+answer: Çünkü elektrikli motorda yağ, buji, yakıt filtresi ve karbüratör yoktur; doğrudan tahrikli modellerde dişli kutusu da bulunmaz. Geriye anot ve pervane kontrolü, kullanım sonrası tatlı suyla durulama ve ara sıra yağlama kalır. Benzinli motorun yıllık bakımı için hesaplayıcımız 3 HP sınıfında 3.500 TL, 9,9 HP sınıfında 8.000 TL varsayar.
 products: spirit-1-plus, navy-6-evo, x20
 ---
 Benzinli dıştan takma motor sahipleri iyi bilir: Her sezon bir servis faturası gelir. Elektrikli motorda bu fatura neredeyse tamamen ortadan kalkar. Nedeni basit: içten yanmalı bir motordaki parçaların çoğu elektrikli motorda yoktur.
@@ -39,3 +40,10 @@ Sitemizdeki [tasarruf hesaplayıcısında](/#tasarruf) varsayılan yıllık bak�
 Bakım masrafının yanında bir de zaman var: servise götürme, parça bekleme, sezon başı çalıştırma sorunları. Elektrikli motorda motoru takıp bataryayı bağladığınızda hazırsınız.
 
 Yakıt ve enerji tarafındaki farkı da merak ediyorsanız [maliyet karşılaştırma yazımıza](/rehber/benzinli-ve-elektrikli-motor-maliyet-karsilastirmasi) bakın.
+
+## Kaynaklar
+
+- [ePropulsion – Elektrikli motorlu küçük tekneler](https://www.epropulsion.com/news-media/electric-boating-blog/small-boat-with-electric-motor): elektrikli motorda düşük bakım, doğrudan tahrikte bakımsız yapı
+- [ePropulsion – Dıştan takma motor ömrü ve bakımı](https://www.epropulsion.com/news-media/electric-boating-blog/how-long-do-outboard-motors-last): benzinli motorda yağ, filtre ve buji bakımı
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): Spirit 1.0 Plus bakım tablosu: anot, yağlama, pervane
+- [ePropulsion – Navy Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/navy-evo): Navy serisinde doğrudan tahrik

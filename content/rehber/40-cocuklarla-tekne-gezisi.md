@@ -4,6 +4,7 @@ slug: cocuklarla-tekne-gezisi
 date: 2027-02-17
 cat: Seyir ve rota
 excerpt: Elektrikli motorun sessizliği ve kokusuzluğu aile gezilerini daha keyifli kılar. Çocuklarla suya çıkmadan önce dikkat etmeniz gereken güvenlik kuralları.
+answer: Her çocuğa kendi bedenine uygun can yeleği giydirin, kısa ve kıyıya yakın bir rota seçin, rüzgârlı günde açılmayın. Motoru kullanan yetişkin kill-switch'i takmalı, çocuklar pervaneden uzak oturmalıdır. Biri suya girecekse motoru durdurun ve kill-switch'i çıkarın. Bir yetişkin yalnızca çocukları izlemekle görevli olsun.
 products: spirit-1-plus, swimn-s1, elite
 ---
 Yakıt kokusu olmayan, sessiz bir tekne, çocuklarla yapılan gezilerde büyük konfor sağlar. Ama aile gezilerinde güvenlik her zaman önce gelir. İşte suya çıkmadan önce gözden geçirmeniz gereken on madde.
@@ -31,6 +32,12 @@ Yakıt kokusu olmayan, sessiz bir tekne, çocuklarla yapılan gezilerde büyük 
 
 ## Suda eğlence
 
-Çocuklar için güvenli su eğlencesi arıyorsanız [Swimn S1 yüzme tahtası](/urun/swimn-s1) 4 km/s hızla yüzme deneyimini eğlenceli hale getirir. Ayrıntılar [Swimn yazımızda](/rehber/swimn-s1-cocuklar-icin).
+Çocuklar için güvenli su eğlencesi arıyorsanız [Swimn S1 yüzme tahtası](/urun/swimn-s1) 4 km/sa hızla yüzme deneyimini eğlenceli hale getirir. Ayrıntılar [Swimn yazımızda](/rehber/swimn-s1-cocuklar-icin).
 
 Aileniz için uygun tekne motoru konusunda [bize danışın](/teklif).
+
+## Kaynaklar
+
+- [ABD Sahil Güvenlik – Can yeleği kullanımı](https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php): çocuğa uygun beden can yeleği
+- [Dünya Sağlık Örgütü – Boğulma](https://www.who.int/news-room/fact-sheets/detail/drowning): çocuklarda yakın yetişkin gözetiminin önemi
+- [ABD Sahil Güvenlik – Acil durdurma anahtarı](https://www.uscgboating.org/recreational-boaters/engine-cut-off-switch-faq.php): motoru kullananın acil durdurma ipini takması

@@ -121,19 +121,19 @@
    "rows": [
     [
      "250 W (yarım güç)",
-     "6,0 km/s",
+     "6,0 km/sa",
      "1 sa 30 dk",
      "9,0 km"
     ],
     [
      "500 W (tam güç)",
-     "7,5 km/s",
+     "7,5 km/sa",
      "45 dk",
      "5,6 km"
     ],
     [
      "750 W (sport)",
-     "8,3 km/s",
+     "8,3 km/sa",
      "—",
      "—"
     ]
@@ -261,7 +261,7 @@
    ],
    [
     "Azami hız",
-    "~10 km/s (1 kW)"
+    "~10 km/sa (1 kW)"
    ],
    [
     "Menzil",
@@ -277,13 +277,13 @@
    "rows": [
     [
      "35 W",
-     "3,5 km/s",
+     "3,5 km/sa",
      "—",
      "~129 km"
     ],
     [
      "1.000 W",
-     "~10 km/s",
+     "~10 km/sa",
      "—",
      "~12,5 km"
     ]
@@ -354,8 +354,9 @@
   "new": true,
   "tag": "Spirit'in iki kat güçlüsü: 2 kW sürekli, 3 kW boost, renkli ekran ve hidrojenerasyon.",
   "intro": [
-   "Spirit 2, yeni nesil Spirit ailesinin güçlü üyesidir. 2 kW sürekli güç verir; yekeli sürümde boost moduyla bir seferde en fazla 1 dakika (batarya en az %20 doluyken) 3 kW'a çıkar ve 21 km/s'ye kadar hız yapar.",
-   "1.539 Wh'lik bataryası hızlı şarj cihazıyla yaklaşık 2 saatte dolar; Type-C çıkışıyla cihazlarınızı da şarj eder. Yelkenlilerde hidrojenerasyon özelliği, yelkenle seyrederken bataryayı yeniden doldurur."
+   "Spirit 2, yeni nesil Spirit ailesinin güçlü üyesidir. 2 kW sürekli güç verir; yekeli sürümde boost moduyla bir seferde en fazla 1 dakika (batarya en az %20 doluyken) 3 kW'a çıkar ve saatte 21 km'ye kadar hız yapar.",
+   "1.539 Wh'lik bataryası hızlı şarj cihazıyla yaklaşık 2 saatte dolar; Type-C çıkışıyla cihazlarınızı da şarj eder. Yelkenlilerde hidrojenerasyon özelliği, yelkenle seyrederken bataryayı yeniden doldurur.",
+   "Büyük şişme botlar, 3,5–4,5 metrelik kayıklar ve 5–6 metreye kadar küçük yelkenliler için uygundur; sık sık rüzgâra karşı gidenlere ya da yük taşıyanlara güç payı bırakır. Yelkenlide uzun şaft seçin."
   ],
   "keys": [
    [
@@ -367,7 +368,7 @@
     "Hızlı şarj 2 sa"
    ],
    [
-    "21 km/s",
+    "21 km/sa",
     "Boost azami hız"
    ]
   ],
@@ -456,19 +457,19 @@
    "rows": [
     [
      "1.000 W",
-     "9,6 km/s",
+     "9,6 km/sa",
      "1 sa 48 dk",
      "15,4 km"
     ],
     [
      "2.000 W",
-     "17,5 km/s",
+     "17,5 km/sa",
      "54 dk",
      "13 km"
     ],
     [
      "3.000 W (boost)",
-     "21,0 km/s",
+     "21,0 km/sa",
      "—",
      "—"
     ]
@@ -500,7 +501,7 @@
   "faq": [
    {
     "q": "Boost modu nedir?",
-    "a": "Yalnızca yekeli sürümde, bir seferde en fazla 1 dakika ve batarya en az %20 doluyken 3 kW'a kadar ek güç verir; akıntıya veya dalgaya karşı ya da kalkışta işe yarar. Üretici testinde boost ile ~21 km/s."
+    "a": "Yalnızca yekeli sürümde, bir seferde en fazla 1 dakika ve batarya en az %20 doluyken 3 kW'a kadar ek güç verir; akıntıya veya dalgaya karşı ya da kalkışta işe yarar. Üretici testinde boost ile ~21 km/sa."
    },
    {
     "q": "Batarya ne kadar sürede dolar?",
@@ -540,7 +541,8 @@
   "tag": "Yeni nesil Spirit: 1 kW sürekli, 1,5 kW boost, renkli ekran ve 1.539 Wh batarya.",
   "intro": [
    "Spirit 1, yenilenen Spirit ailesinin 1 kW'lık modelidir. Spirit 2 ile aynı yeni gövdeyi, renkli ekranı ve 1.539 Wh'lik bataryayı paylaşır; yekeli sürümde boost moduyla bir seferde en fazla 1 dakika (batarya en az %20 doluyken) 1,5 kW'a çıkar.",
-   "Motor kısa şaftta yalnızca 9,4 kg'dır. 500 W'ta yaklaşık 27 km menzil sunar; hızlı şarj cihazıyla batarya yaklaşık 2 saatte dolar. Yelkenlilerde hidrojenerasyon ile seyir sırasında batarya şarj edilebilir."
+   "Motor kısa şaftta yalnızca 9,4 kg'dır. 500 W'ta yaklaşık 27 km menzil sunar; hızlı şarj cihazıyla batarya yaklaşık 2 saatte dolar. Yelkenlilerde hidrojenerasyon ile seyir sırasında batarya şarj edilebilir.",
+   "2,5–3,5 metrelik şişme botlar, yat botları, hafif kayıklar ve küçük yelkenliler için uygundur. Motoru aynaya takıp bataryayı üzerine oturtmanız yeterlidir; ayrı kablo yoktur."
   ],
   "keys": [
    [
@@ -641,19 +643,19 @@
    "rows": [
     [
      "500 W",
-     "8,5 km/s",
+     "8,5 km/sa",
      "3 sa 13 dk",
      "27 km"
     ],
     [
      "1.000 W",
-     "11,2 km/s",
+     "11,2 km/sa",
      "1 sa 37 dk",
      "17 km"
     ],
     [
      "1.500 W (boost)",
-     "13,5 km/s",
+     "13,5 km/sa",
      "—",
      "—"
     ]
@@ -980,7 +982,8 @@
   "tag": "12 kW, 96 V eSSA akıllı sistem, elektrikli dümen ve power trim.",
   "intro": [
    "X12, ePropulsion Smart System Architecture (eSSA) üzerine kurulu 12 kW'lık bir dıştan takma motordur. Entegre elektrikli dümen ve elektrikli trim/tilt ile kullanımı kolaydır.",
-   "IoT bağlantısı sayesinde tekneyi uygulama üzerinden uzaktan takip edebilir, durum ve geçmiş kullanım raporlarını görebilirsiniz. G102 serisi 96 V LiFePO4 bataryalarla çalışır."
+   "IoT bağlantısı sayesinde tekneyi uygulama üzerinden uzaktan takip edebilir, durum ve geçmiş kullanım raporlarını görebilirsiniz. G102 serisi 96 V LiFePO4 bataryalarla çalışır.",
+   "Gezi ve günübirlik tekneler, göl ve baraj turları ile ticari kullanım için düşünülmüştür. Motor, batarya, kumanda ve şarj tek sistem olarak birlikte planlanır; kısa ve uzun şaft seçeneği vardır."
   ],
   "keys": [
    [
@@ -1469,6 +1472,7 @@
   "tag": "Navy motorlar için 48 V ePropulsion bataryası.",
   "intro": [
    "Navy 3.0 Evo ve Navy 6.0 Evo motorlar için önerilen 48 V ePropulsion bataryası. Motorla iletişim kurarak kalan süre ve batarya seviyesinin ekranda doğru gösterilmesini sağlar.",
+   "Navy motorların kendi bataryası yoktur; bu batarya motora kabloyla bağlanır ve teknede kuru, havalandırılan bir yere sabitlenir. Kapasiteyi ortalama seyir gücünüze ve günlük kullanım sürenize göre planlayın.",
    "Kapasite ve teknik ayrıntılar için mağazadaki ürün sayfasına bakın."
   ],
   "keys": [
@@ -1733,7 +1737,8 @@
   "tag": "Hidrojenerasyonlu 1 kW Spirit: yekeli ya da uzaktan kumandalı, yüzen 1.276 Wh batarya ile.",
   "intro": [
    "Spirit 1.0 Evo, 3 HP benzinli motora denk 1 kW'lık bir elektrikli dıştan takma motordur. Spirit 1.0 Plus gibi doğrudan tahriklidir; ondan farklı olarak hidrojenerasyon özelliğine sahiptir (yelkenle seyrederken bataryayı şarj eder), Evo kumanda sistemiyle gelir ve 85°'ye kadar yatırılır (Plus'ta 70°).",
-   "Yekeli sürümde Evo Tiller, uzaktan kumandalı (Remote) sürümde Evo Top Mount kumanda ile gelir; 1.276 Wh yüzebilir lityum batarya ve 220 V şarj cihazı pakete dahildir."
+   "Yekeli sürümde Evo Tiller, uzaktan kumandalı (Remote) sürümde Evo Top Mount kumanda ile gelir; 1.276 Wh yüzebilir lityum batarya ve 220 V şarj cihazı pakete dahildir.",
+   "Hidrojenerasyon sayesinde özellikle küçük yelkenliler için uygundur; uzaktan kumandalı sürüm konsollu küçük teknelerde kullanılır. Yelkenle ilerlemeyen şişme bot ve yat botlarında Spirit 1.0 Plus yeterlidir."
   ],
   "keys": [
    [
@@ -1979,7 +1984,7 @@
   ],
   "tag": "SUP, kano ve kayak için 300 W'lık, kablosuz kumandalı elektrikli motor.",
   "intro": [
-   "Vaquita, SUP ve kanolar için tasarlanmış kompakt bir elektrikli motordur. 300 W'lık motoru kullanıcıyı yaklaşık 9–11 km/s hıza kadar çıkarır (üretici en fazla 11 km/s belirtir); tam hızda yaklaşık 70 dakika seyir sağlar.",
+   "Vaquita, SUP ve kanolar için tasarlanmış kompakt bir elektrikli motordur. 300 W'lık motoru kullanıcıyı yaklaşık 9–11 km/sa hıza kadar çıkarır (üretici en fazla 11 km/sa belirtir); tam hızda yaklaşık 70 dakika seyir sağlar.",
    "Hızın yarısında seyir süresi yaklaşık 5 saate çıkar. Kablosuz uzaktan kumandası ile hız kademelerini elinizden ayarlayabilirsiniz."
   ],
   "keys": [
@@ -1988,7 +1993,7 @@
     "Motor gücü"
    ],
    [
-    "9–11 km/s",
+    "9–11 km/sa",
     "Azami hız (yaklaşık)"
    ],
    [
@@ -2017,7 +2022,7 @@
    ],
    [
     "Azami hız",
-    "Yaklaşık 9–11 km/s (üretici: en fazla 11 km/s)"
+    "Yaklaşık 9–11 km/sa (üretici: en fazla 11 km/sa)"
    ],
    [
     "Tam hızda süre",
@@ -2048,7 +2053,7 @@
   "faq": [
    {
     "q": "Ne kadar süre gider?",
-    "a": "Tam hızda (yaklaşık 9–11 km/s) yaklaşık 70 dakika, yarım hızda yaklaşık 5 saat gider."
+    "a": "Tam hızda (yaklaşık 9–11 km/sa) yaklaşık 70 dakika, yarım hızda yaklaşık 5 saat gider."
    },
    {
     "q": "Nasıl kontrol edilir?",
@@ -2071,14 +2076,14 @@
   "gallery": [
    "p/swimn-s1-1"
   ],
-  "tag": "Çocuklar için akülü yüzme tahtası: 4 km/s hız, 5,5 kgf itki, IP67 su geçirmez.",
+  "tag": "Çocuklar için akülü yüzme tahtası: 4 km/sa hız, 5,5 kgf itki, IP67 su geçirmez.",
   "intro": [
    "SWIMN S1, çocukların daha hızlı ve daha uzağa, çok daha eğlenceli bir şekilde yüzmesine yardımcı olan elektrikli bir yüzme tahtasıdır.",
    "Büyük çalıştırma tuşları, cilt dostu panel, kaymaz dokulu EVA köpük tutuş ve V şeklinde ergonomik yolluk tasarımı vardır. Çıkarılabilir nozul ile havuzda su tabancasına dönüşür."
   ],
   "keys": [
    [
-    "4 km/s",
+    "4 km/sa",
     "Hız"
    ],
    [
@@ -2107,7 +2112,7 @@
   "specs": [
    [
     "Hız",
-    "4 km/s"
+    "4 km/sa"
    ],
    [
     "İtki",
@@ -2142,7 +2147,7 @@
   "faq": [
    {
     "q": "Ne kadar hızlı gider?",
-    "a": "4 km/s hıza ve 5,5 kgf itkiye sahiptir; çocukların daha hızlı ve daha uzağa yüzmesine yardımcı olur."
+    "a": "4 km/sa hıza ve 5,5 kgf itkiye sahiptir; çocukların daha hızlı ve daha uzağa yüzmesine yardımcı olur."
    },
    {
     "q": "Su geçirmez mi?",
@@ -2151,6 +2156,10 @@
    {
     "q": "Su tabancası özelliği nedir?",
     "a": "Çıkarılabilir nozulu takıldığında havuz oyunları için su tabancasına dönüşür."
+   },
+   {
+    "q": "Nasıl kullanılır?",
+    "a": "Ön taraftaki iki düğmeye birlikte basınca ilerler, düğmeler bırakılınca durur; dönmek için tahta eğilir. Çocuk her zaman bir yetişkinin yakın gözetiminde, sığ ve sakin suda kullanmalıdır."
    }
   ],
   "videos": []

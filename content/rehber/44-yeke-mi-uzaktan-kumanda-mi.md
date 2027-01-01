@@ -4,6 +4,7 @@ slug: yeke-mi-uzaktan-kumanda-mi
 date: 2027-02-27
 cat: Teknik
 excerpt: Elektrikli motoru kıçtan yekeyle mi, konsoldan gaz koluyla mı kullanmalısınız? Tekne tipine göre kumanda seçeneklerini karşılaştırıyoruz.
+answer: 4 metreye kadar açık tekne, şişme bot ve kayıkta yeke daha basit ve hassastır. Konsollu, 5 metre ve üstü teknede gaz kolu daha rahattır; ekran göz önünde kalır, ancak ayrı bir dümen sistemi ve daha karmaşık kurulum ister. Yelkenlide seçim teknenin dümenine bağlıdır. Satın almadan önce kumandanın motorla uyumunu kontrol edin.
 products: navy-yeke-kolu, navy-gaz-kolu, spirit-1-evo, navy-6-evo
 ---
 Motor seçildikten sonra sorulması gereken ikinci soru: Motoru nereden kullanacaksınız? Küçük teknelerde cevap genellikle bellidir, ama orta boy teknelerde iki seçenek de mantıklı olabilir.
@@ -46,3 +47,9 @@ ePropulsion'ın Evo kumanda ailesinde farklı montaj tipleri bulunur:
 - Yelkenliler: tekne dümenine bağlı olarak çoğu zaman yeke ya da sabit motor + gaz kolu
 
 Teknenize uygun kumandayı birlikte seçmek için tekne tipinizi ve dümen sisteminizi [teklif formunda](/teklif) belirtin.
+
+## Kaynaklar
+
+- [ePropulsion – Yeke ve uzaktan kumanda tipleri](https://www.epropulsion.com/news-media/electric-boating-blog/types-of-outboard-motor-controls): yeke ve uzaktan kumandanın kurulum ve kullanım farkı
+- [ePropulsion – Navy Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/navy-evo): Evo yeke, üstten, yandan ve çift motor kumandası
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): Evo Remote sürümünde kumanda seçenekleri

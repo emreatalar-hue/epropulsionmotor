@@ -2,8 +2,10 @@
 title: "Elektrikli tekne motoru almadan önce: 12 maddelik kontrol listesi"
 slug: elektrikli-motor-satin-alma-kontrol-listesi
 date: 2026-12-04
+updated: 2027-01-01
 cat: Seçim rehberi
 excerpt: Model, şaft, batarya, şarj, kumanda ve servis. Satın almadan önce cevabını bilmeniz gereken soruları tek listede topladık.
+answer: Önce tekne tipini ve boyunu, yüklü ağırlığı, ayna yüksekliğini, montaj yerini, seyir hızını ve günlük süreyi netleştirin. Bunlar motor gücünü, şaft boyunu ve batarya kapasitesini belirler. Ardından su tipini, şarj imkânını, yeke ya da gaz kolu tercihini, taşıma ihtiyacını ve Türkiye'deki servis ile yedek parça erişimini kontrol edin.
 products: spirit-1-plus, spirit-2, navy-3
 ---
 Elektrikli motor alırken çoğu karar birbirine bağlıdır: tekne boyu gücü, güç bataryayı, batarya şarj düzenini belirler. Aşağıdaki listeyi tamamladığınızda doğru ürünü seçmek için gereken her şeyi bilirsiniz.
@@ -40,3 +42,10 @@ Elektrikli motor alırken çoğu karar birbirine bağlıdır: tekne boyu gücü,
 ## Listeyi bize gönderin
 
 Bu soruların cevaplarını [teklif formuna](/teklif) yazmanız yeterli. Size uygun model, şaft boyu, batarya ve gerekirse aksesuarlar için tek bir teklif hazırlayalım. Fiyat ve stok durumunu ürün sayfalarından da anlık görebilirsiniz.
+
+## Kaynaklar
+
+- [ePropulsion – Ayna ölçümü ve şaft boyu seçimi](https://www.epropulsion.com/news-media/electric-boating-blog/how-to-measure-your-transom-and-choose-the-right-outboard-shaft-length): ayna ölçümü ve şaft boyu
+- [ePropulsion – Batarya boyutu nasıl hesaplanır](https://www.epropulsion.com/news-media/electric-boating-blog/outboard-motor-battery-guide): kullanım süresine göre batarya kapasitesi
+- [ePropulsion – Yeke ve uzaktan kumanda tipleri](https://www.epropulsion.com/news-media/electric-boating-blog/types-of-outboard-motor-controls): yeke ve uzaktan kumanda farkı
+- [ePropulsion – Bayi bulucu](https://www.epropulsion.com/contact/find-a-dealer): Türkiye distribütörü Erke Marine kaydı

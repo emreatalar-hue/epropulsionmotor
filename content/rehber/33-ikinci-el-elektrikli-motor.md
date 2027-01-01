@@ -4,6 +4,7 @@ slug: ikinci-el-elektrikli-motor
 date: 2027-01-30
 cat: Bakım ve kullanım
 excerpt: İkinci el elektrikli motorda en değerli ve en riskli parça bataryadır. Satın almadan önce kontrol etmeniz gerekenleri sıraladık.
+answer: Önce bataryaya bakın: sağlığını, yaşını, şişme ya da çatlak olup olmadığını kontrol edin; tam şarjdan sonra kısa bir seyirde tüketimi izleyin. Sonra pervane, şaft, anot, kelepçe ve hata kodlarını inceleyin. Fatura, garanti belgesi, seri numarası, orijinal şarj cihazı ve kill-switch'i isteyin; batarya yenileme maliyetini fiyata ekleyin.
 products: spirit-1-plus, spirit-plus-batarya, navy-3
 ---
 Elektrikli tekne motorları yaygınlaştıkça ikinci el piyasası da büyüyor. İkinci el bir motor bütçe açısından cazip olabilir, ama benzinli motordan farklı noktalara bakmak gerekir.
@@ -43,3 +44,9 @@ Orijinal şarj cihazı, kill-switch ve varsa taşıma çantasının pakette olup
 Yeni motorun avantajı garanti, tam kapasiteli batarya ve yetkili satış güvencesidir. İkinci el motorun fiyatını, yeni bir motor ile batarya yenileme maliyetiyle karşılaştırarak değerlendirin.
 
 Yeni motor fiyatlarını ürün sayfalarında anlık görebilir ya da paket teklif için [bize yazabilirsiniz](/teklif).
+
+## Kaynaklar
+
+- [ePropulsion – Dıştan takma motor ömrü ve bakımı](https://www.epropulsion.com/news-media/electric-boating-blog/how-long-do-outboard-motors-last): ikinci el motorda bakım kaydı ve yerinde inceleme önerisi
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): hasarlı bataryanın şarj edilmemesi, anot ve pervane kontrolü
+- [ePropulsion – Garanti koşulları](https://www.epropulsion.com/service/warranty-terms): garanti koşulları ve kapsamı

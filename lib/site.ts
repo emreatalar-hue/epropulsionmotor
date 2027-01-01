@@ -1,7 +1,7 @@
 export const SITE_URL = 'https://epropulsionmotor.com';
 export const SITE_NAME = 'ePropulsion Motor';
 /** Site içeriğinin (ürün verisi, sayfalar) son güncellenme günü — sitemap'te kullanılır; içerik değişince güncelleyin */
-export const SITE_UPDATED = '2026-12-30';
+export const SITE_UPDATED = '2027-01-01';
 
 export const STORE = 'https://magaza.atalarmakina.com/';
 export const STORE_ALL = 'https://magaza.atalarmakina.com/elektrikli-distan-takma-motorlar-pmk81?ob=0&marka=Epropulsion';

@@ -18,7 +18,7 @@
     ],
     [
      "Hız",
-     "Tam güçte ~7,5 km/s, sport modda ~8,3 km/s"
+     "Tam güçte ~7,5 km/sa, sport modda ~8,3 km/sa"
     ],
     [
      "Kullanım",
@@ -59,7 +59,7 @@
     ],
     [
      "Hız",
-     "Azami ~10 km/s"
+     "Azami ~10 km/sa"
     ],
     [
      "Menzil",
@@ -100,7 +100,7 @@
     ],
     [
      "Hız",
-     "2 kW'ta ~17,5 km/s, boost ~21 km/s"
+     "2 kW'ta ~17,5 km/sa, boost ~21 km/sa"
     ],
     [
      "Menzil",
@@ -129,7 +129,7 @@
    "s": "3,5–4,5 m, 1–3 kişi",
    "r": "s2",
    "h": "Spirit 2",
-   "w": "Balık tutarken sessizlik, limana dönüşte hız: 1 kW'ta yaklaşık 1 saat 48 dakika, 2 kW'ta 17,5 km/s. Bataryası çıkarılıp evde şarj edilir.",
+   "w": "Balık tutarken sessizlik, limana dönüşte hız: 1 kW'ta yaklaşık 1 saat 48 dakika, 2 kW'ta 17,5 km/sa. Bataryası çıkarılıp evde şarj edilir.",
    "d": [
     [
      "Tekne",
@@ -141,7 +141,7 @@
     ],
     [
      "Hız",
-     "1 kW'ta ~9,6 km/s, 2 kW'ta ~17,5 km/s"
+     "1 kW'ta ~9,6 km/sa, 2 kW'ta ~17,5 km/sa"
     ],
     [
      "Menzil",
@@ -186,7 +186,7 @@
     ],
     [
      "Hız",
-     "2 kW'ta ~17,5 km/s (test teknesinde)"
+     "2 kW'ta ~17,5 km/sa (test teknesinde)"
     ],
     [
      "Artı",
@@ -625,7 +625,7 @@
   ],
   [
    "Bataryayı arabayla ya da uçakla taşıyabilir miyim?",
-   "Arabayla taşımak sorun değil; Spirit için taşıma çantası seti var. Uçakta ise IATA kurallarına göre 160 Wh'i aşan lityum bataryalar yolcu beraberinde, kabinde de bagajda da taşınamaz; yalnızca tehlikeli madde kargosu olarak gönderilebilir. Sitedeki tüm bataryalar bu sınırın üzerindedir: eLite'ın motora gömülü 378 Wh bataryası, Spirit 1.0 Plus/Evo'nun 1.276 Wh ve Spirit 1/Spirit 2'nin 1.539 Wh bataryası."
+   "Arabayla taşımak sorun değil; Spirit için taşıma çantası seti var. Uçakta ise IATA kurallarına göre 160 Wh'i aşan lityum bataryalar yolcu beraberinde, kabinde de bagajda da taşınamaz; yalnızca tehlikeli madde kargosu olarak gönderilebilir. eLite ve Spirit bataryaları bu sınırın üzerindedir: eLite'ın motora gömülü 378 Wh bataryası, Spirit 1.0 Plus/Evo'nun 1.276 Wh ve Spirit 1/Spirit 2'nin 1.539 Wh bataryası."
   ],
   [
    "Çocuklar ve kiralama için güvenli mi?",

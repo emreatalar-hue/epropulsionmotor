@@ -1,13 +1,14 @@
-// İletişim, gizlilik, çerez politikası ve 404 içerikleri (sayfalar ve testler ortak kullanır)
+// Hakkımızda, iletişim, gizlilik, çerez politikası ve 404 içerikleri (sayfalar ve testler ortak kullanır)
 import type { ReactNode } from 'react';
 import Link from 'next/link';
+import Crumbs from './Crumbs';
 import CookieSettingsButton from './CookieSettingsButton';
 import {
   EMAIL, HOURS, IG_HANDLE, IG_URL, KARGO, LEGAL_MAIN, LEGAL_SUB, OPERATOR, PHONE, PHONE_TEL,
-  SERVIS, STORE_ALL, STORE_CO, WA_GENERAL, WHATSAPP, COMPANY,
+  SERVIS, STORE, STORE_ALL, STORE_CO, WA_GENERAL, WHATSAPP, COMPANY,
 } from '@/lib/site';
 
-const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL.split('@')[0]}@<wbr />{EMAIL.split('@')[1]}</a>;
+const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL.split('@')[0]}@<wbr /><span style={{ whiteSpace: 'nowrap' }}>{EMAIL.split('@')[1]}</span></a>;
 
 export function ContactContent() {
   const cards: [string, ReactNode][] = [
@@ -22,6 +23,7 @@ export function ContactContent() {
   ];
   return (
     <>
+      <Crumbs name="İletişim" path="/iletisim" />
       <h1>İletişim</h1>
       <p className="intro">Model seçimi, stok, fiyat ve servis için bize ulaşın. {KARGO}.</p>
       <div className="cards3">
@@ -33,6 +35,49 @@ export function ContactContent() {
       </div>
       <div className="note" style={{ marginTop: 28 }}>
         <p><b>{LEGAL_MAIN}</b></p>
+        <p>{LEGAL_SUB}</p>
+      </div>
+    </>
+  );
+}
+
+export function AboutContent() {
+  return (
+    <>
+      <Crumbs name="Hakkımızda" path="/hakkimizda" />
+      <h1>Hakkımızda</h1>
+      <p className="intro">
+        epropulsionmotor.com, ePropulsion elektrikli tekne motorlarını, bataryalarını ve aksesuarlarını Türkçe tanıtan satış ve bilgi sitesidir.
+        Siteyi, ePropulsion Türkiye distribütörü Erke Marine&apos;in yetkili bayisi {STORE_CO} işletir.
+      </p>
+      <h2>Ne yapıyoruz?</h2>
+      <ul>
+        <li><b>Ürün bilgisi:</b> <a className="link" href="/#urunler">Ürün sayfalarında</a> üreticinin teknik verileri, şaft seçenekleri, güncel fiyat ve stok durumu yer alır.</li>
+        <li><b>Seçim desteği:</b> Tekne tipinizi ve kullanımınızı <Link className="link" href="/teklif">teklif formuna</Link> yazarsanız model, şaft boyu ve batarya önerisiyle fiyat teklifi göndeririz. Hızlı bir başlangıç için <a className="link" href="/#secici">motor seçiciyi</a> kullanabilirsiniz.</li>
+        <li><b>Rehber:</b> <Link className="link" href="/rehber">Rehber yazıları</Link> motor seçimi, batarya ve menzil, bakım ve seyir konularını anlatır; dayandıkları üretici ve resmî kurum sayfaları yazının sonunda gösterilir.</li>
+      </ul>
+      <h2>Satış ve kargo</h2>
+      <p>
+        Online satışlar <a className="link" href={STORE} target="_blank" rel="noopener">magaza.atalarmakina.com</a> üzerinden yapılır. Ürün sayfalarındaki
+        “Satın al” düğmesi sizi bu mağazadaki ilgili ürüne götürür; fiyat ve stok bilgisi de mağazadan gelir. {KARGO} yapılır.
+      </p>
+      <h2>Servis</h2>
+      <p>
+        ePropulsion ürünlerinin Türkiye&apos;deki servis süreçleri distribütör <a className="link" href={SERVIS} target="_blank" rel="noopener">Erke Marine</a> üzerinden
+        yürütülür.
+      </p>
+      <h2>İletişim</h2>
+      <p>
+        {STORE_CO}<CompanyLines />
+        <br />
+        Telefon: <a className="link" href={`tel:${PHONE_TEL}`}>{PHONE}</a> · WhatsApp: <a className="link" href={WA_GENERAL} target="_blank" rel="noopener" data-ev="whatsapp_click">{WHATSAPP}</a>
+        <br />
+        E-posta: <Mail />
+        <br />
+        {HOURS}
+      </p>
+      <p>Tüm iletişim kanalları: <Link className="link" href="/iletisim">İletişim sayfası →</Link></p>
+      <div className="note" style={{ marginTop: 28 }}>
         <p>{LEGAL_SUB}</p>
       </div>
     </>
@@ -51,6 +96,7 @@ export function CompanyLines() {
 export function PrivacyContent() {
   return (
     <>
+      <Crumbs name="Gizlilik" path="/gizlilik" />
       <h1>Gizlilik ve KVKK Aydınlatma Metni</h1>
       <p className="meta">Son güncelleme: 4 Aralık 2026</p>
       <p>
@@ -117,6 +163,7 @@ export function PrivacyContent() {
 export function CookieContent() {
   return (
     <>
+      <Crumbs name="Çerez politikası" path="/cerez-politikasi" />
       <h1>Çerez Politikası</h1>
       <p className="meta">Son güncelleme: 4 Aralık 2026</p>
       <p>Bu politika, {OPERATOR} tarafından işletilen epropulsionmotor.com sitesinde kullanılan çerezleri ve benzeri teknolojileri açıklar.</p>

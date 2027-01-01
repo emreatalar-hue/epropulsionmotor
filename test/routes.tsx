@@ -4,7 +4,7 @@ import SiteShell from '@/components/SiteShell';
 import HomeView from '@/components/home/HomeView';
 import ProductView from '@/components/product/ProductView';
 import DocPage from '@/components/DocPage';
-import { ContactContent, CookieContent, NotFoundContent, PrivacyContent } from '@/components/legal';
+import { AboutContent, ContactContent, CookieContent, NotFoundContent, PrivacyContent } from '@/components/legal';
 import { buildHomeData } from '@/lib/home';
 import { PRODUCTS, getProduct } from '@/lib/products';
 import { fallbackPrices } from '@/lib/prices';
@@ -13,7 +13,7 @@ import BlogPost from '@/components/blog/BlogPost';
 import QuotePage from '@/components/quote/QuotePage';
 import { POST_BY_SLUG, livePosts } from '@/lib/blog';
 
-export const ROUTES: string[] = ['/', '/iletisim', '/gizlilik', '/cerez-politikasi', '/404', '/rehber', '/teklif',
+export const ROUTES: string[] = ['/', '/hakkimizda', '/iletisim', '/gizlilik', '/cerez-politikasi', '/404', '/rehber', '/teklif',
   ...PRODUCTS.map((p) => `/urun/${p.slug}`), ...livePosts().map((p) => `/rehber/${p.slug}`)];
 
 export function appFor(route: string): ReactElement {
@@ -24,6 +24,7 @@ export function appFor(route: string): ReactElement {
   else if (route === '/rehber') page = <BlogIndex />;
   else if (route.startsWith('/rehber/')) page = <BlogPost post={POST_BY_SLUG[route.slice(8)]} />;
   else if (route === '/teklif') page = <QuotePage />;
+  else if (route === '/hakkimizda') page = <DocPage><AboutContent /></DocPage>;
   else if (route === '/iletisim') page = <DocPage><ContactContent /></DocPage>;
   else if (route === '/gizlilik') page = <DocPage><PrivacyContent /></DocPage>;
   else if (route === '/cerez-politikasi') page = <DocPage><CookieContent /></DocPage>;

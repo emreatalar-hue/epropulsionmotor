@@ -52,6 +52,7 @@ export default function Footer() {
             <ul>
               <li><Link href="/teklif">Teklif al</Link></li>
               <li><Link href="/rehber">Rehber</Link></li>
+              <li><Link href="/hakkimizda">Hakkımızda</Link></li>
               <li><Link href="/iletisim">İletişim</Link></li>
               <li><a href={SERVIS} target="_blank" rel="noopener">Servis</a></li>
               <li><a href={IG_URL} target="_blank" rel="noopener">Instagram · {IG_HANDLE}</a></li>

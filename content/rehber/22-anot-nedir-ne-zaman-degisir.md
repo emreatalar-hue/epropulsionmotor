@@ -4,6 +4,7 @@ slug: anot-nedir-ne-zaman-degisir
 date: 2027-01-03
 cat: Bakım ve kullanım
 excerpt: Motorunuzdaki küçük metal parçalar, deniz suyunda korozyonu kendi üzerlerine çeker. Anotların görevi, kontrolü ve değişim zamanı.
+answer: Anot, deniz suyundaki galvanik korozyonu motorun asıl parçaları yerine kendi üzerine çeken kurban metaldir. Genel kural olarak yarısı aşındığında değiştirilir. Denizde düzenli kullanımda ayda bir, ayrıca sezon başında ve sonunda kontrol edin. Anodu boyamayın; boya suyla temasını keser. Değişim için modelinize ait doğru parçayı kullanın.
 products: spirit-1-plus, navy-3, x40
 ---
 Deniz suyu elektriği iletir. Farklı metaller deniz suyunda bir arada bulunduğunda aralarında küçük bir elektrik akımı oluşur ve "daha az soylu" olan metal yavaş yavaş aşınır. Buna galvanik korozyon denir. Anotlar, bu aşınmayı motorun asıl parçaları yerine kendi üzerlerine çekmek için takılan kurban metallerdir.
@@ -37,3 +38,8 @@ Anotlarınız olağandan çok hızlı aşınıyorsa, marinadaki elektrik kaçakl
 Her modelin anodu farklıdır. Doğru parçayı model ve seri numarasına göre seçmek gerekir. Yedek parça ve servis konusunda [bize yazabilirsiniz](/teklif). Kanalların tamamı [servis ve destek yazımızda](/rehber/servis-ve-destek).
 
 Genel bakım rutinini [tuzlu su sonrası bakım yazımızda](/rehber/tuzlu-su-sonrasi-bakim) bulabilirsiniz.
+
+## Kaynaklar
+
+- [ePropulsion – Dıştan takma motor anotları](https://www.epropulsion.com/news-media/electric-boating-blog/outboard-anodes-guide): görevi, yarısı aşınınca değişim, 200 saat ya da 12 ayda bir kontrol
+- [ePropulsion – X40 kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050326004_x40__20250707.pdf): X40'ta üçte biri ile yarısı arasında aşınınca değişim, boyamama uyarısı

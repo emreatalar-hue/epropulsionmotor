@@ -55,7 +55,7 @@ const BASE = `http://127.0.0.1:${PORT}`;
 
 const BLOG = JSON.parse(readFileSync(join(ROOT, 'data/blog.json'), 'utf8'));
 const LIVE = BLOG.filter((p) => Date.parse(`${p.date}T00:00:00+03:00`) <= Date.now());
-const ROUTES = ['/', '/iletisim', '/gizlilik', '/cerez-politikasi', '/404', '/rehber', '/teklif',
+const ROUTES = ['/', '/hakkimizda', '/iletisim', '/gizlilik', '/cerez-politikasi', '/404', '/rehber', '/teklif',
   ...JSON.parse(readFileSync(join(ROOT, 'data/products.json'), 'utf8')).map((p) => `/urun/${p.slug}`),
   ...LIVE.map((p) => `/rehber/${p.slug}`)];
 const routeSet = new Set(ROUTES);
@@ -319,6 +319,9 @@ for (const l of internalLinks) {
   const hrefs = await page.$$eval('.pbody a', (as) => as.map((a) => a.getAttribute('href')));
   const liveSet = new Set(LIVE.map((x) => `/rehber/${x.slug}`));
   check(hrefs.filter((h) => h.startsWith('/rehber/')).every((h) => liveSet.has(h)), 'yazıda yalnızca yayındaki rehberlere bağlantı');
+  check((await page.textContent('.pbody > .btip:first-child'))?.startsWith('Kısa cevap:'), 'yazının başında Kısa cevap kutusu');
+  check((await page.$$eval('#kaynaklar ~ ul a', (as) => as.filter((a) => a.href.startsWith('https://')).length)) === p.sources.length, 'yazının sonunda kaynak bağlantıları');
+  check((await page.$$eval('.post .bmeta time', (x) => x.length)) === (p.updated ? 2 : 1), 'yayın ve güncelleme tarihi görünür');
   check((await page.$$eval('.bpc', (x) => x.length)) === p.products.length, 'yazıda geçen ürün kartları');
   check(await page.isVisible('.bcta .qbtn'), 'yazı sonunda teklif butonu');
   await page.close();

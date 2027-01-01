@@ -2,8 +2,10 @@
 title: "Spirit 1.0 Plus, Spirit 1 ve Spirit 2: hangisi size uygun?"
 slug: spirit-1-0-plus-spirit-1-spirit-2-karsilastirma
 date: 2026-12-04
+updated: 2027-01-01
 cat: Seçim rehberi
 excerpt: ePropulsion'ın taşınabilir Spirit ailesinde üç güçlü seçenek var. Güç, batarya, ağırlık ve özellik farklarını yan yana koyduk.
+answer: Şişme botta bilinen, yaygın bir motor arıyorsanız Spirit 1.0 Plus; aynı güçte daha büyük batarya, renkli ekran ve hidrojenerasyon istiyorsanız Spirit 1; daha büyük bot, yük ya da hız için Spirit 2 uygundur. İlk ikisi 1 kW, Spirit 2 ise 2 kW sürekli güç verir. Batarya Plus'ta 1.276 Wh, diğerlerinde 1.539 Wh'dir.
 products: spirit-1-plus, spirit-1, spirit-2
 ---
 Spirit, ePropulsion'ın en çok satan taşınabilir motor ailesidir. Bugün üç model öne çıkıyor: yılların klasiği **Spirit 1.0 Plus**, yeni nesil gövdeyle gelen **Spirit 1** ve iki kat güçlü **Spirit 2**. Üçü de şişme botlar, yat botları ve küçük kayıklar için tasarlandı, ama farklı ihtiyaçlara hitap ediyor.
@@ -37,3 +39,8 @@ Yelkenle seyrederken pervanenin suyla dönüp bataryayı şarj etmesi anlamına 
 > Fiyat ve stok durumu ürün sayfalarında mağazadan anlık çekilir. Bir model stokta yoksa benzer bir alternatifi birlikte değerlendirebiliriz.
 
 Kararsız kaldıysanız botunuzun boyunu ve günlük kullanımınızı [teklif formuna](/teklif) yazın; size en uygun modeli önerelim.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): Spirit 1.0 Plus ve Evo güç, batarya, ağırlık ve hidrojenerasyon
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): Spirit 1 ve Spirit 2 güç, boost koşulları, batarya, şarj süresi ve ağırlık

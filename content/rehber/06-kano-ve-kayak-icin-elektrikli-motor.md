@@ -2,8 +2,10 @@
 title: Kano ve kayak için elektrikli motor: eLite 500 W rehberi
 slug: kano-ve-kayak-icin-elektrikli-motor
 date: 2026-12-04
+updated: 2027-01-01
 cat: Seçim rehberi
 excerpt: Kürekle gidilen hafif teknelere motor takmak mümkün mü, mantıklı mı? eLite 500 W'ın neden bu iş için tasarlandığını ve nelere dikkat etmeniz gerektiğini anlatıyoruz.
+answer: Evet, hafif bir elektrikli motor kano ve kayakta kullanılabilir; bu iş için uygun modellerden biri eLite 500 W'tır. Kelepçesiyle 7,9 kg gelir, bataryası gövdesindedir. Yarım güçte yaklaşık 1,5 saat ve 9 km gider. Çoğu kano ve kayakta düz ayna olmadığı için ayrıca uygun bir motor braketi gerekir.
 seoDesc: Kürekle gidilen hafif teknelere motor takmak mantıklı mı? eLite 500 W'ın neden bu iş için tasarlandığı ve kullanırken nelere dikkat etmeniz gerektiği.
 products: elite
 ---
@@ -17,7 +19,7 @@ Teknik olarak 500 W nominal güç verir ve sport modda bir dakikaya kadar 750 W'
 
 ## Ne kadar gider?
 
-Tam güçte yaklaşık 7,5 km/s, sport modda yaklaşık 8,3 km/s hıza ulaşılabilir. Yarım güçte yaklaşık 1,5 saat ve 9 km civarında yol alırsınız. Bunlar sakin sudaki değerlerdir; rüzgâr, akıntı ve yük menzili etkiler. Kürekle destek verdiğinizde süre belirgin şekilde uzar.
+Tam güçte yaklaşık 7,5 km/sa, sport modda yaklaşık 8,3 km/sa hıza ulaşılabilir. Yarım güçte yaklaşık 1,5 saat ve 9 km civarında yol alırsınız. Bunlar sakin sudaki değerlerdir; rüzgâr, akıntı ve yük menzili etkiler. Kürekle destek verdiğinizde süre belirgin şekilde uzar.
 
 ## Montaj
 
@@ -34,3 +36,8 @@ eLite'ın şarj cihazı 110–220 V prizle çalışır. İsteğe bağlı 12 V DC
 İki kişiden fazla, ağır yük ya da uzun mesafe söz konusuysa 1 kW sınıfına çıkmak gerekir. Bu durumda [şişme bot rehberimiz](/rehber/sisme-bota-hangi-elektrikli-motor) ve [Spirit karşılaştırmamız](/rehber/spirit-1-0-plus-spirit-1-spirit-2-karsilastirma) yol gösterir.
 
 Kanonuzun ya da kayağınızın modelini [teklif formuna](/teklif) yazın; montaj ve braket konusunda da birlikte bakalım.
+
+## Kaynaklar
+
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): ağırlık, batarya, hız ve menzil testi, ayarlanabilir şaft, şarj seçenekleri
+- [ePropulsion – Elektrikli kayak motorları](https://www.epropulsion.com/news-media/electric-boating-blog/electric-kayak-motors-explained-why-more-anglers-are-choosing-electric-propulsion): kayakta elektrikli motor kullanımı

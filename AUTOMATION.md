@@ -25,6 +25,10 @@ Site sahibinin kuralı: **hiçbir değişiklik, ayrı bir kontrol ajanı onaylam
 - Kategori şu altısından biri: Seçim rehberi, Batarya ve menzil, Bakım ve kullanım, Seyir ve rota, Teknik, Maliyet ve çevre. En az yazısı olan kategoriye öncelik ver.
 - `title` en çok 65, `excerpt` en çok 160 karakter (hedef 130–158). Sayfadaki başlık ya da özet daha uzun olacaksa yalnız arama sonuçları için `seoTitle` (≤65) ve `seoDesc` (130–158) satırları eklenir; `validate-content.mjs` denetler. Başlığa site adı yazılmaz.
 - Konu, mevcut yazıların hiçbirinin tekrarı olmamalı (önce `data/blog.json` içindeki başlık ve slugları oku). Mevsime uygun konular tercih edilir.
+- **Kısa cevap (zorunlu):** başlık bilgisine `answer:` satırı eklenir; başlıktaki soruyu doğrudan cevaplayan, tek başına anlaşılan 40–60 kelime. Yalnız yazıda geçen doğru bilgiden yazılır, yazıda olmayan iddia ya da rakam içermez. Sayfada "Kısa cevap" kutusu olarak görünür.
+- **Kaynaklar (zorunlu):** yazının en sonuna `## Kaynaklar` bölümü eklenir; her satır `- [Kaynak adı](https://...): neyi doğruladığı` biçimindedir. Yalnız üretici (epropulsion.com) ya da resmî kurum sayfaları kullanılır; başka satıcı ve marka siteleri yazılmaz. Adresin 200 açıldığı ve içeriğin iddiayı gerçekten desteklediği kontrol edilir. Kaynağı bulunamayan teknik, hukuki ya da sayısal iddia yazıya konmaz; kaynak uydurulmaz.
+- **Tarih:** yayın tarihi `date`'tir. Yayındaki yazının içeriği sonradan değişirse `updated: YYYY-AA-GG` eklenir; içerik değişmeden tarih yenilenmez.
+- Hız birimi "km/sa" yazılır ("km/s" saniye anlamına gelir).
 - 300–450 kelime, Türkçe, sade ve bilgi veren bir dil. En az iki `##` ara başlık, en az bir liste, bir `>` ipucu kutusu.
 - Teknik rakamlar yalnızca `data/products.json` içinden ya da ePropulsion'ın resmi kaynaklarından alınır; uydurma rakam, fiyat, test sonucu veya müşteri hikâyesi yazılmaz.
 - `products:` alanına ilgili 1–3 ürün slugu yaz; metinde en az bir ürün sayfasına (`/urun/...`) ve bir başka rehber yazısına (`/rehber/...`) bağlantı ver.

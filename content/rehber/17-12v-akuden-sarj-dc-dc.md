@@ -2,8 +2,10 @@
 title: "Teknede 12 V aküden şarj: DC/DC şarj cihazı nasıl çalışır?"
 slug: 12v-akuden-sarj-dc-dc
 date: 2026-12-21
+updated: 2027-01-01
 cat: Batarya ve menzil
 excerpt: Yatınızın ya da aracınızın 12 V aküsünden Spirit bataryasını şarj etmek mümkün. Spirit 1.0 Plus 12 V şarj cihazının değerleri ve pratikte ne kadar sürede doldurduğu.
+answer: DC/DC şarj cihazı, 12 V ya da 24 V aküden gelen gerilimi Spirit bataryasının ihtiyaç duyduğu düzeye yükseltir. Spirit 1.0 Plus için 70 W'lık cihaz yaklaşık 50 W verir; 1.276 Wh'lik boş bataryayı doldurmak 25 saatten uzun sürer. Bu yüzden tam şarj için değil, gün içinde ya da gece boyu takviye için uygundur.
 seoDesc: Yatınızın ya da aracınızın 12 V aküsünden Spirit bataryası şarj edilebilir. Spirit 1.0 Plus 12 V şarj cihazının değerleri ve pratikteki dolum süresi.
 products: spirit-sarj-12v, spirit-sarj-220v, spirit-1-plus
 ---
@@ -40,3 +42,8 @@ Teknedeki ya da araçtaki akü 12 V civarındadır. Spirit 1.0 Plus bataryası i
 Spirit 1 ve Spirit 2'nin 1.539 Wh bataryası için farklı şarj aksesuarları vardır; 12 V şarj cihazları modele özeldir. Uyum konusunda emin değilseniz [bize yazın](/teklif).
 
 Batarya ömrünü korumak için şarj alışkanlıklarına dair önerilerimizi [bu yazıda](/rehber/lityum-batarya-omrunu-uzatmak) topladık.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus 12 V şarj cihazı (SP-C002-00)](https://www.epropulsion.com/parts-database/SP-C002-00--spirit-1.0-plus-12v-charger): 70 W güç, 10–30 V giriş ve boyutlar
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): 1.276 Wh batarya ve 39–60 V çalışma aralığı

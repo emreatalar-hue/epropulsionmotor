@@ -48,9 +48,24 @@ export default function BlogPost({ post, now = Date.now() }: { post: Post; now?:
           <nav className="crumb" aria-label="Sayfa konumu"><Link href="/">Ana sayfa</Link> / <Link href="/rehber">Rehber</Link> / <span aria-current="page">{post.cat}</span></nav>
           <span className="k">{post.cat}</span>
           <h1>{post.title}</h1>
-          <div className="bmeta"><time dateTime={post.date}>{trDate(post.date)}</time> · {post.read} dk okuma</div>
+          <div className="bmeta">
+            Yayın: <time dateTime={post.date}>{trDate(post.date)}</time>
+            {post.updated && <> · Güncelleme: <time dateTime={post.updated}>{trDate(post.updated)}</time></>}
+            {' '}· {post.read} dk okuma
+          </div>
           <p className="blead">{post.excerpt}</p>
-          <div className="pbody"><Body blocks={liveBlocks(post.blocks, now)} /></div>
+          <div className="pbody">
+            {post.answer && <aside className="btip" aria-label="Kısa cevap"><strong>Kısa cevap:</strong> {post.answer}</aside>}
+            <Body blocks={liveBlocks(post.blocks, now)} />
+            {!!post.sources?.length && (
+              <section aria-labelledby="kaynaklar">
+                <h2 id="kaynaklar">Kaynaklar</h2>
+                <ul>
+                  {post.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener">{s.name}</a>{s.note && `: ${s.note}`}</li>)}
+                </ul>
+              </section>
+            )}
+          </div>
 
           <div className="bcta">
             <div>

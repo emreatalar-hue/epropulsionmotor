@@ -3,8 +3,10 @@ title: "Navy 3.0 mı, Navy 6.0 Evo mu? 4–8 metre tekneler için karşılaştı
 seoTitle: "Navy 3.0 mı, Navy 6.0 Evo mu? 4–8 m tekneler için karşılaştırma"
 slug: navy-3-mu-navy-6-evo-mu
 date: 2026-12-06
+updated: 2027-01-01
 cat: Seçim rehberi
 excerpt: Navy serisi, harici 48 V bataryayla çalışan orta güç sınıfıdır. 3 kW ile 6 kW arasında karar verirken bakmanız gereken farkları sıraladık.
+answer: 4–6 metre motorlu teknede ve yaklaşık 5–7 metre, 1,5 tona kadar yelkenlide 3 kW'lık Navy 3.0 uygundur. 5–7 metre motorlu teknede, yaklaşık 7–10 metre yelkenlide ya da sık sık rüzgâra karşı seyirde 6 kW'lık Navy 6.0 Evo'yu seçin. İkisi de harici 48 V bataryayla çalışır ve bataryasız satılır.
 products: navy-3, navy-6-evo, navy-batarya, navy-yeke-kolu, navy-gaz-kolu
 ---
 Spirit ailesi taşınabilir botlar için, Navy serisi ise biraz daha büyük ve ağır tekneler için tasarlanmıştır. İki model öne çıkar: 6 HP benzinliye denk [Navy 3.0](/urun/navy-3) ve 9,9 HP benzinliye denk [Navy 6.0 Evo](/urun/navy-6-evo).
@@ -31,3 +33,8 @@ Navy motorlar bataryasız satılır ve 48 V harici bataryayla çalışır. Kapas
 Navy 6.0 Evo kutusundan kısa şaftlı motor olarak çıkar; yeke ya da gaz kolu ayrıca seçilir. Kıçtan, elle kullanmak için [Navy yeke kolu](/urun/navy-yeke-kolu), konsoldan kullanmak için ekranlı [Navy gaz kolu](/urun/navy-gaz-kolu). Hangi teknede hangisinin rahat olduğunu [kumanda yazımızda](/rehber/yeke-mi-uzaktan-kumanda-mi) karşılaştırdık.
 
 Teknenizin boyunu, ağırlığını ve kumanda tercihinizi [teklif formunda](/teklif) paylaşın; motor, batarya ve kumandayı tek pakette teklif edelim.
+
+## Kaynaklar
+
+- [ePropulsion – Navy Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/navy-evo): güç, ağırlık, pervane, HP eşdeğeri ve 5 tona kadar yat
+- [ePropulsion – E-Serisi batarya sayfası](https://www.epropulsion.com/products/batteries/e-series-batteries): Navy motorlarla uyumlu 48 V E-Serisi bataryalar

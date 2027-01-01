@@ -19,6 +19,7 @@ const ig = J('data/instagram.json');
 const img = (n) => existsSync(join(ROOT, 'public/img', n + '.webp'));
 const iso = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
 const today = new Date().toISOString().slice(0, 10);
+const trToday = new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10);
 
 // ürünler: galeri ve videolar
 for (const p of products) {
@@ -47,9 +48,15 @@ for (const b of blog) {
   if (st.length > 65) bad(`${b.slug}: arama başlığı ${st.length} karakter (en çok 65); title'ı kısaltın ya da seoTitle ekleyin`);
   if (sd.length > 160) bad(`${b.slug}: arama açıklaması ${sd.length} karakter (en çok 160); excerpt'i kısaltın ya da seoDesc ekleyin`);
   if (b.words < 200) bad(`${b.slug}: 200 kelimeden kısa`);
+  // kısa cevap ve kaynaklar (AUTOMATION.md bölüm 1)
+  const aw = (b.answer || '').split(/\s+/).filter(Boolean).length;
+  if (aw < 40 || aw > 60) bad(`${b.slug}: answer (Kısa cevap) 40–60 kelime olmalı (${aw})`);
+  if (!b.sources?.length) bad(`${b.slug}: yazının sonunda "## Kaynaklar" bölümü ve en az bir kaynak olmalı`);
+  for (const s of b.sources || []) if (/epropulsionmotor\.com|atalarmakina\.com|torqeedo/i.test(s.url)) bad(`${b.slug}: kaynak üretici ya da resmî kurum olmalı (${s.url})`);
+  if (b.updated && (!iso(b.updated) || b.updated > trToday)) bad(`${b.slug}: updated tarihi`);
   for (const s of b.products) if (!bySlug[s]) bad(`${b.slug}: bilinmeyen ürün ${s}`);
 }
-const known = new Set(['/', '/teklif', '/rehber', '/iletisim', '/gizlilik', '/cerez-politikasi']);
+const known = new Set(['/', '/teklif', '/rehber', '/hakkimizda', '/iletisim', '/gizlilik', '/cerez-politikasi']);
 const linkOk = (h) => { const p = h.split('#')[0]; return /^https:\/\//.test(h) || known.has(p) || (p.startsWith('/urun/') && bySlug[p.slice(6)]) || (p.startsWith('/rehber/') && slugs.has(p.slice(8))); };
 for (const b of blog) {
   const links = [];

@@ -4,6 +4,7 @@ slug: yuzen-batarya-nedir
 date: 2027-03-04
 cat: Batarya ve menzil
 excerpt: Spirit 1.0 Plus'ın bataryası suya düştüğünde batmaz. Bu küçük gibi görünen özelliğin şişme bot ve yat botu kullanıcıları için neden büyük fark yarattığını anlatıyoruz.
+answer: Yüzen batarya, pozitif yüzerliği sayesinde suya düştüğünde batmayan bataryadır; Spirit 1.0 Plus ve Evo'nun 1.276 Wh bataryası böyledir. Bot ile yat arasında taşırken kaybetme riskini azaltır. Suya düşerse hemen alın, kurulayın, kontrol etmeden kullanmayın. Hata, ısınma ya da şişme görürseniz servise danışın.
 seoDesc: Spirit 1.0 Plus'ın bataryası suya düştüğünde batmaz. Yüzen batarya nedir, şişme bot ve yat botu kullanıcıları için neden önemlidir?
 products: spirit-1-plus, spirit-plus-batarya, spirit-1-evo
 ---
@@ -40,3 +41,8 @@ Yeni nesil Spirit 1 ve Spirit 2'nin 1.539 Wh bataryası farklı bir tasarıma sa
 - Batarya motora takılıyken kilitleme mekanizmasının kapandığından emin olun.
 
 Yat botu kullanımı için diğer önerilerimizi [tender yazımızda](/rehber/yat-botu-tender-elektrikli-motor) bulabilirsiniz.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): pozitif yüzerlik, 1.276 Wh kapasite
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): bataryanın suya daldırılmaması ve hasarlı bataryanın şarj edilmemesi

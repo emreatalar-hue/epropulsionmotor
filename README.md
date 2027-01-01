@@ -91,7 +91,7 @@ NEXT_PUBLIC_PRICE_API=/api/fiyatlar.php npm run build:static
 
 | Yol | İçerik |
 | --- | --- |
-| `app/` | Sayfalar: ana sayfa, `urun/[slug]` (23 ürün), `rehber` ve `rehber/[slug]`, `teklif`, iletişim, gizlilik, çerez politikası, 404, `api/fiyatlar`, sitemap, robots, manifest |
+| `app/` | Sayfalar: ana sayfa, `urun/[slug]` (23 ürün), `rehber` ve `rehber/[slug]`, `teklif`, hakkımızda, iletişim, gizlilik, çerez politikası, 404, `api/fiyatlar`, sitemap, robots, manifest |
 | `components/` | Menü, alt bilgi, çerez bandı, motor seçici, ürün ızgarası, tasarruf hesabı, fiyat/varyant kutusu, videolar |
 | `lib/` | Site sabitleri (telefon, e-posta, linkler), ürün verisi, fiyat okuma ve biçimlendirme |
 | `data/products.json` | Ürünler: metinler, teknik özellikler, varyantlar (mağaza yolları), sorular, videolar |
@@ -118,6 +118,7 @@ slug: yazi-adresi
 date: 2027-05-02
 cat: Seçim rehberi
 excerpt: Listede ve arama sonuçlarında görünen bir-iki cümlelik özet (en çok 160 karakter).
+answer: Başlıktaki soruyu doğrudan cevaplayan 40–60 kelime (sayfada "Kısa cevap" kutusu).
 products: spirit-2, navy-3
 ---
 Giriş paragrafı…
@@ -126,7 +127,12 @@ Giriş paragrafı…
 - madde
 > İpucu kutusu
 [bağlantı](/urun/spirit-2) ve **kalın** yazı
+
+## Kaynaklar
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): neyi doğruladığı
 ```
+
+Yayındaki bir yazının içeriği değişirse `updated: YYYY-AA-GG` satırı eklenir; sayfada "Güncelleme" tarihi görünür, sitemap ve yapısal veri de onu kullanır.
 
 Başlık 65, özet 160 karakteri aşacaksa arama sonuçları için `seoTitle:` ve `seoDesc:` satırları eklenir (sayfada görünmez).
 

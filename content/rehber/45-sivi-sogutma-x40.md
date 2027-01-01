@@ -4,6 +4,7 @@ slug: sivi-sogutma-x40
 date: 2027-03-01
 cat: Teknik
 excerpt: Yüksek güçteki elektrikli motorlarda ısı yönetimi verim ve ömür demektir. X40'ın kapalı devre sıvı soğutmasının ne işe yaradığını anlatıyoruz.
+answer: X40 40 kW güçte çalışırken oluşan ısıyı, deniz suyundan ayrı bir devrede dolaşan soğutma sıvısıyla uzaklaştırır. Böylece motor ve elektronik uzun süre yüksek güçte kararlı sıcaklıkta kalır; tuz ve kum iç kanallara girmez. X12 ve X20 daha düşük güçte oldukları için doğal soğutmayla çalışır.
 products: x40, x20, x12
 ---
 Küçük elektrikli motorlar ürettikleri ısıyı çevredeki suya doğal yolla verir. Ama güç 40 kW'a çıktığında ısı yönetimi ayrı bir mühendislik konusu haline gelir. [X40](/urun/x40), ePropulsion'ın X-Serisi'nde kapalı devre sıvı soğutmaya sahip modelidir.
@@ -37,3 +38,8 @@ Kapalı devre sıvı soğutmada motorun içinde dolaşan soğutma sıvısı, dı
 Kapalı devre sistemlerde soğutma sıvısının durumu, üreticinin belirttiği aralıklarla kontrol edilmelidir. Ayrıntılar modelin bakım kılavuzunda yer alır ve yetkili servis tarafından yapılmalıdır.
 
 X40 projeleri için [teklif formundan](/teklif) teknenizin bilgilerini paylaşın.
+
+## Kaynaklar
+
+- [ePropulsion – X-Serisi ürün sayfası](https://www.epropulsion.com/products/electric-outboards/x-series): X40'ta kapalı devre sıvı, X12 ve X20'de doğal soğutma; %88,2 verim
+- [ePropulsion – X40 kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050326004_x40__20250707.pdf): aşırı ısınmada güç sınırlama ve soğutma sıvısı kontrolü

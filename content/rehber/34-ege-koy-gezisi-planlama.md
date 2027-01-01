@@ -4,6 +4,7 @@ slug: ege-koy-gezisi-planlama
 date: 2027-02-02
 cat: Seyir ve rota
 excerpt: Rüzgar, mesafe, batarya ve dönüş payı. Ege'de elektrikli motorlu bir botla güvenli ve keyifli bir koy günü planlamak için adım adım öneriler.
+answer: Çıkmadan önce hava ve rüzgâr tahminine bakın; gidişi rüzgâra karşı, dönüşü rüzgârla planlayın. Gidiş dönüş toplamı, bataryanın o hızdaki menzilinin en fazla üçte ikisi olsun. Spirit 1.0 Plus yarı güçte yaklaşık 18–20 km gidebiliyorsa güvenli hedef en fazla 6–7 km uzaktaki koydur. Kürek, can yeleği ve kill-switch bulundurun.
 products: spirit-1-plus, spirit-2, spirit-plus-batarya
 ---
 Ege kıyıları, elektrikli motorlu küçük teknelerle gezmek için harika bir bölgedir: birbirine yakın koylar, berrak su ve yaz boyunca uzun günler. Ama Ege'nin rüzgârı da meşhurdur. İyi bir plan, keyifli bir günle yorucu bir dönüş arasındaki farktır.
@@ -41,3 +42,9 @@ Seyir sırasında ekrandaki kalan batarya ve kalan süreyi izleyin. Gidişte bek
 Can yelekleri, kill-switch ve gideceğiniz yeri birine haber vermek, kısa bir koy gezisinde bile geçerli kurallardır.
 
 Koy gezileri için en uygun motoru seçmek isterseniz [şişme bot rehberimize](/rehber/sisme-bota-hangi-elektrikli-motor) bakın ya da [teklif isteyin](/teklif).
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): 500 W'ta hız, süre ve menzil testi
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): Type-C çıkışı ve sığ su konumu
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): teknede kürek bulundurma ve seyir öncesi batarya kontrolü

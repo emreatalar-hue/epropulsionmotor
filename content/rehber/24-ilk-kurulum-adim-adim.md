@@ -4,6 +4,7 @@ slug: ilk-kurulum-adim-adim
 date: 2027-01-08
 cat: Bakım ve kullanım
 excerpt: Motor kutudan çıktı. Tekneye takmadan önce şarj, montaj yüksekliği, trim ve ilk deneme için izlemeniz gereken sıra.
+answer: Önce bataryayı tam şarj edin ve kutu içeriğini kontrol edin. Motoru aynanın ortasına takıp kelepçeyi elle sıkın, trimi şaft suya dik olacak şekilde ayarlayın. Bataryayı kilitleyin, kill-switch'i bileğinize ya da can yeleğinize bağlayın. Ardından tekne iskeleye bağlıyken düşük güçte ileri ve geri kısa bir deneme yapın.
 products: spirit-1-plus, spirit-2, elite
 ---
 Elektrikli motorun kurulumu benzinliye göre çok daha basittir, ama ilk seferde doğru yapılan birkaç ayar, sonraki tüm kullanımlarda fark yaratır.
@@ -43,3 +44,9 @@ Bataryayı yerine oturtun, kilit mekanizmasının kapandığından emin olun. Ki
 Sakin bir günde, açık ve engelsiz bir alanda deneyin. Farklı güç seviyelerinde ekrandaki tüketimi ve kalan süreyi izleyin. Bu, kendi teknenizde menzilin nasıl değiştiğini öğrenmenin en iyi yoludur.
 
 Kurulumda takıldığınız bir nokta olursa [bize yazın](/teklif) ya da WhatsApp'tan fotoğraf gönderin; birlikte bakalım.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1 / 2 kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/spirit_12__20261116.pdf): montaj, pervane derinliği, 0°/7°/14°/21° trim kademeleri
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): kill-switch bağlantısı ve çalıştırma öncesi kontroller
+- [ePropulsion – Spirit Battery Ultra kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050363001_spirit_battery_ultra_user_manual___20260915_v11.pdf): ilk kullanımdan önce tam şarj

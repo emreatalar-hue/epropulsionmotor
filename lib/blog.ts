@@ -3,10 +3,16 @@ import data from '@/data/blog.json';
 export type Inline = string | { b: string } | { a: string; h: string };
 export interface Block { t: 'h2' | 'h3' | 'p' | 'ul' | 'ol' | 'tip'; c?: Inline[]; i?: Inline[][] }
 export interface Post {
-  slug: string; title: string; date: string; cat: string; excerpt: string;
+  slug: string; title: string; date: string;
+  /** İçeriğin son güncellendiği gün; yayın tarihinden sonraysa dolu */
+  updated?: string;
+  cat: string; excerpt: string;
+  /** Yazının başındaki 40–60 kelimelik "Kısa cevap" kutusu */
+  answer?: string;
   /** Yalnız arama sonuçları için kısa başlık/açıklama; yoksa title/excerpt kullanılır */
   seoTitle?: string; seoDesc?: string;
   products: string[]; read: number; words: number; blocks: Block[];
+  sources?: { name: string; url: string; note?: string }[];
 }
 
 /** Tüm yazılar, yeniden eskiye. Gelecek tarihli olanlar o gün gelince yayına girer. */
@@ -15,6 +21,8 @@ export const POST_BY_SLUG: Record<string, Post> = Object.fromEntries(POSTS.map((
 
 /** Yayın anı: yazının tarihinde İstanbul saatiyle 00.00 */
 export const publishTime = (p: Post) => Date.parse(`${p.date}T00:00:00+03:00`);
+/** Sitemap ve yapısal veri için son değişiklik günü */
+export const modifiedDate = (p: Post) => p.updated || p.date;
 export const isLive = (p: Post, now = Date.now()) => publishTime(p) <= now;
 export const livePosts = (now = Date.now()) => POSTS.filter((p) => isLive(p, now));
 

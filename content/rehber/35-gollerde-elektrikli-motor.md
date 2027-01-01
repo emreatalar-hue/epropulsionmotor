@@ -4,6 +4,7 @@ slug: gollerde-elektrikli-motor
 date: 2027-02-04
 cat: Seyir ve rota
 excerpt: Tatlı suda elektrikli motor kullanmanın avantajları, dikkat edilecek kurallar ve göl balıkçılığı için motor seçimi.
+answer: Göl ve barajda tuz olmadığı için metal parçalar daha yavaş aşınır, dalga genellikle az olduğundan menzil artar. Kayak, kano ve küçük şişme botta eLite; 3,5–4,5 metre alüminyum kayıkta Spirit 1 veya Spirit 2; büyük teknede Navy 3.0 uygundur. Gitmeden önce motor türü ve tekne kullanımıyla ilgili yerel kuralları öğrenin.
 products: elite, spirit-2, navy-3
 ---
 Türkiye'nin dört bir yanındaki göller ve barajlar, elektrikli motorlu tekneler için ideal ortamlardır. Dalga ve akıntı genellikle denizden azdır, tuz yoktur ve sessizlik bu manzaralarda ayrıca değerlidir.
@@ -39,3 +40,9 @@ Dağ göllerinde su sıcaklığı yaz aylarında bile düşük olabilir. Can yel
 Sessiz yaklaşma ve trol balıkçılığı için önerilerimizi [sessiz motor ve balıkçılık yazımızda](/rehber/sessiz-motor-ve-balikcilik) topladık.
 
 Göl teknenize uygun motor için [teklif isteyin](/teklif).
+
+## Kaynaklar
+
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): eLite ağırlığı ve tek elle kurulum
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): Spirit 1 ve Spirit 2'nin göl suyunda alüminyum tekneyle testi
+- [ePropulsion – Dıştan takma motor anotları](https://www.epropulsion.com/news-media/electric-boating-blog/outboard-anodes-guide): tuzlu, acı ve tatlı suda anot davranışı

@@ -2,8 +2,10 @@
 title: "Tuzlu suda kullanım sonrası 5 dakikalık bakım rutini"
 slug: tuzlu-su-sonrasi-bakim
 date: 2026-12-31
+updated: 2027-01-01
 cat: Bakım ve kullanım
 excerpt: Elektrikli motorlar az bakım ister ama deniz suyu her metal parçanın düşmanıdır. Her kullanım sonrası yapmanız gereken basit adımlar.
+answer: Her kullanımdan sonra motoru sudan çıkarın; şaftı, pervaneyi, kelepçeyi ve trim mekanizmasını bol tatlı suyla durulayın. Pervaneye misina dolanmış mı bakın, bağlantı noktalarını kurulayıp kapaklarını takın. Bataryaya ve elektrik bağlantılarına su püskürtmeyin; nemli bezle silin. Anotları ayda bir ya da sezonda birkaç kez kontrol edin.
 products: spirit-1-plus, spirit-2, navy-3
 ---
 Elektrikli motorun en sevilen yanlarından biri bakım gerektirmemesidir: yağ değişimi yok, buji yok, karbüratör yok. Yine de denizde kullanılan her ekipman gibi tuzdan etkilenir. Her kullanım sonrası beş dakika ayırmak motorunuzun ömrünü uzatır.
@@ -33,3 +35,9 @@ Göl ve barajlarda tuz sorunu yoktur, ama yosun ve çamur yine pervaneye ve şaf
 Tekneniz iskelede ya da şamandırada bekliyorsa ve motor tekneye takılıysa, motoru mümkünse yatırılmış konumda, pervanesi sudan çıkmış halde bırakın. Bu, deniz canlılarının pervaneye ve şafta tutunmasını büyük ölçüde azaltır.
 
 Bakımın neden bu kadar az maliyetli olduğunu merak ediyorsanız [bakım maliyeti yazımıza](/rehber/elektrikli-motorda-bakim-maliyeti) bakın.
+
+## Kaynaklar
+
+- [ePropulsion – Spirit 1.0 Plus kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050301013-v29-spirit_10_plus_-20251030.pdf): tuzlu sudan sonra tatlı suyla yıkama, motoru sudan kaldırma ve bakım tablosu
+- [ePropulsion – Motoru tatlı suyla yıkama](https://www.epropulsion.com/news-media/electric-boating-blog/flushing-outboard-motors-guide): her tuzlu su kullanımından sonra yıkama
+- [ePropulsion – Navy 3.0 Evo kullanım kılavuzu (PDF)](https://www.epropulsion.com/epsync/products/01050318002_11_navy_30_evo_user_manual__20251029.pdf): tuzlu su sonrası yıkama ve elektrik kontaklarının temizliği

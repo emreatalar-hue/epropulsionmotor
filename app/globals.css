@@ -259,7 +259,7 @@ dd{overflow-wrap:anywhere;min-width:0}
 .cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
 .cards3 div{background:var(--soft);border-radius:16px;padding:18px;min-width:0;overflow-wrap:anywhere}.cards3 strong{display:block;color:var(--ink)}
 .pill{display:inline-block;background:#fff4e5;color:#9a5b00;font-size:13px;font-weight:600;padding:4px 12px;border-radius:30px;margin-left:8px;vertical-align:middle}
-.pg nav{position:sticky;top:0!important}.pg .pd{padding-top:0}.pg .doc{padding-top:48px}
+.pg nav{position:sticky;top:0!important}.pg nav.crumb{position:static;z-index:auto;top:auto!important}.pg .pd{padding-top:0}.pg .doc{padding-top:48px}
 /* ürün sss */
 .pcol{display:flex;flex-direction:column;gap:16px;min-width:0}
 .pfaq{background:#fff;border-radius:20px;padding:18px 20px 14px;border:1px solid var(--line)}
@@ -324,6 +324,7 @@ nav.s .logo{color:#005dab}
 .pbody p{margin:0 0 1em;max-width:none}.pbody ul,.pbody ol{margin:0 0 1.1em;padding-left:1.3em}.pbody li{margin:.35em 0}
 .pbody a{color:var(--blue)}.pbody strong{color:var(--ink)}
 .btip{background:var(--soft);border-left:4px solid var(--sky);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 1.2em;font-size:16px}
+.pbody>.btip:first-child{margin-top:16px}
 .bcta{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--deep);color:#fff;border-radius:20px;padding:24px 26px;margin:36px 0 10px}
 .bcta strong{font-size:19px;color:#fff}.bcta p{margin:6px 0 0;color:#ffffffcc;font-size:15px}.bcta>div:first-child{flex:1 1 300px}
 .bcta-b{display:flex;gap:10px;flex-wrap:wrap}.bcta .btn.o{color:#fff;border-color:#fff}.bcta .btn.p{background:#fff;color:var(--blue)}.bcta .btn.p:hover{background:var(--soft)}

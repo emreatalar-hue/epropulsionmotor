@@ -2,8 +2,10 @@
 title: Şaft boyu nasıl seçilir? Ayna yüksekliğini doğru ölçme rehberi
 slug: saft-boyu-nasil-secilir
 date: 2026-12-04
+updated: 2027-01-01
 cat: Seçim rehberi
 excerpt: Elektrikli dıştan takma motor alırken en sık yapılan hata yanlış şaft boyu seçmektir. Aynanızı nasıl ölçeceğinizi ve hangi şaftın uyduğunu anlatıyoruz.
+answer: Aynanın üst kenarından omurganın en alt noktasına kadar dikey mesafeyi ölçün ve motorun kendi tablosuna bakın. Spirit 1.0 Plus'ta 40–50 cm ayna kısa, daha yükseği uzun şaft ister. Spirit 1 ve Spirit 2'de kısa şaft yaklaşık 38 cm, uzun şaft yaklaşık 50,8 cm aynaya göredir. Arada kalırsanız genellikle uzun olanı seçin.
 products: spirit-1-plus, spirit-2, navy-3
 ---
 Motorun gücü kadar şaftın boyu da performansı belirler. Pervane suyun yeterince altında çalışmazsa hava emer, itki kaybolur ve motor boşa döner. Gereğinden derindeyse sürtünme artar, sığ suda dibe vurma riski yükselir. Neyse ki doğru boyu bulmak beş dakikalık bir ölçümdür.
@@ -45,3 +47,9 @@ Yelkenlilerde motor çoğu zaman bir ayna braketi üzerine takılır ve tekne ya
 3. Teknenin tam yüklü halde ne kadar battığını tahmin edin.
 
 Bu üç bilgiyle [teklif formunu](/teklif) doldurursanız size hangi şaftın uygun olduğunu net söyleyebiliriz. Ürün sayfalarında da her modelin şaft seçenekleri ve fiyatları ayrı ayrı görünür; örneğin [Spirit 1.0 Plus](/urun/spirit-1-plus) ekstra kısa, kısa ve uzun şaftla satılır.
+
+## Kaynaklar
+
+- [ePropulsion – Ayna ölçümü ve şaft boyu seçimi](https://www.epropulsion.com/news-media/electric-boating-blog/how-to-measure-your-transom-and-choose-the-right-outboard-shaft-length): ölçüm yöntemi, pervane derinliği, arada kalan ölçüde uzun şaft önerisi
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): Spirit 1.0 Plus ve Evo şaft tablosu
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): Spirit 1 ve Spirit 2 şaft tablosu

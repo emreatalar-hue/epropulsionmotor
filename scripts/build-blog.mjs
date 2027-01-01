@@ -1,6 +1,7 @@
 // content/rehber/*.md → data/blog.json
-// Biçim: üstte --- ile ayrılmış başlık bilgileri (title, slug, date, cat, excerpt, products; isteğe bağlı seoTitle, seoDesc), altında sade markdown:
+// Biçim: üstte --- ile ayrılmış başlık bilgileri (title, slug, date, cat, excerpt, products; answer = kısa cevap; isteğe bağlı updated, seoTitle, seoDesc), altında sade markdown:
 //   ## Başlık · ### Alt başlık · - madde · 1. sıralı madde · > ipucu kutusu · **kalın** · [bağlantı](/urun/spirit-2)
+//   En sonda "## Kaynaklar" bölümü: her satır "- [Kaynak adı](https://...): neyi doğruladığı"
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -38,10 +39,17 @@ function parse(file) {
   }
   for (const k of ['title', 'slug', 'date', 'cat', 'excerpt']) if (!meta[k]) throw new Error(`${file}: ${k} eksik`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) throw new Error(`${file}: tarih YYYY-AA-GG olmalı`);
+  if (meta.updated && !/^\d{4}-\d{2}-\d{2}$/.test(meta.updated)) throw new Error(`${file}: updated YYYY-AA-GG olmalı`);
+  const [body, src = ''] = m[2].split(/^## Kaynaklar\s*$/m);
+  const sources = src.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {
+    const s = l.match(/^- \[(.+?)\]\((https:\/\/\S+)\)(?::\s*(.+))?$/);
+    if (!s) throw new Error(`${file}: Kaynaklar satırı "- [Ad](https://...): açıklama" biçiminde olmalı → ${l}`);
+    return { name: s[1], url: s[2], ...(s[3] && { note: s[3] }) };
+  });
   const blocks = [];
   let para = [];
   const flush = () => { if (para.length) { blocks.push({ t: 'p', c: inline(para.join(' ')) }); para = []; } };
-  for (const line of m[2].split('\n')) {
+  for (const line of body.split('\n')) {
     const l = line.trim();
     if (!l) { flush(); continue; }
     let x;
@@ -53,12 +61,12 @@ function parse(file) {
     else para.push(l);
   }
   flush();
-  const words = m[2].split(/\s+/).filter(Boolean).length;
+  const words = body.split(/\s+/).filter(Boolean).length;
   return {
-    slug: meta.slug, title: meta.title, date: meta.date, cat: meta.cat, excerpt: meta.excerpt,
+    slug: meta.slug, title: meta.title, date: meta.date, ...(meta.updated > meta.date && { updated: meta.updated }), cat: meta.cat, excerpt: meta.excerpt, ...(meta.answer && { answer: meta.answer }),
     ...(meta.seoTitle && { seoTitle: meta.seoTitle }), ...(meta.seoDesc && { seoDesc: meta.seoDesc }),
     products: (meta.products || '').split(',').map((s) => s.trim()).filter(Boolean),
-    read: Math.max(2, Math.round(words / 180)), words, blocks,
+    read: Math.max(2, Math.round(words / 180)), words, blocks, ...(sources.length && { sources }),
   };
 }
 

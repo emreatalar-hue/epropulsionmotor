@@ -4,13 +4,14 @@ slug: swimn-s1-cocuklar-icin
 date: 2027-02-19
 cat: Seyir ve rota
 excerpt: Çocukların suda daha uzun ve keyifli vakit geçirmesini sağlayan akülü yüzme tahtası Swimn S1'i tanıtıyor, güvenli kullanım için önerilerimizi paylaşıyoruz.
+answer: Swimn S1, çocuklar için tasarlanmış akülü bir yüzme tahtasıdır. 4 km/sa hıza ve 5,5 kgf itkiye ulaşır, IP67 sınıfında su geçirmezdir ve su tabancası nozulu takılabilir. Yüzme yardımcısıdır, can kurtarma ekipmanı değildir; çocuk her zaman bir yetişkinin yakın gözetiminde, sığ ve sakin suda kullanmalıdır.
 products: swimn-s1
 ---
 Her motor bir tekneye takılmak zorunda değil. ePropulsion'ın [Swimn S1](/urun/swimn-s1) modeli, yüzerken insanı hafifçe çeken, çocuklar için tasarlanmış akülü bir yüzme tahtasıdır.
 
 ## Temel özellikler
 
-- **Hız:** 4 km/s
+- **Hız:** 4 km/sa
 - **İtki:** 5,5 kgf
 - **Su geçirmezlik:** IP67
 - **Ek özellik:** Çıkarılabilir su tabancası nozulu
@@ -40,3 +41,7 @@ IP67 su geçirmezlik, cihazın belli bir derinlikte belli bir süre suya dayanı
 Çocuklarla tekne gezisine çıkıyorsanız güvenlik önerilerimizi [bu yazıda](/rehber/cocuklarla-tekne-gezisi) topladık. Swimn'i koyda demirli tekne yakınında kullanacaksanız, teknenin motorunun kapalı ve kill-switch'in çıkarılmış olduğundan emin olun.
 
 Fiyat ve stok durumu [ürün sayfasında](/urun/swimn-s1) anlık olarak gösterilir.
+
+## Kaynaklar
+
+- [Dünya Sağlık Örgütü – Boğulma](https://www.who.int/news-room/fact-sheets/detail/drowning): çocukların suda etkin yetişkin gözetiminde olması

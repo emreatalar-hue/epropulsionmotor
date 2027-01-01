@@ -3,8 +3,10 @@ title: Şişme bota hangi elektrikli motor? 2,5–4 metre botlar için seçim re
 seoTitle: "Şişme bota hangi elektrikli motor? 2,5–4 m botlar için seçim"
 slug: sisme-bota-hangi-elektrikli-motor
 date: 2026-12-04
+updated: 2027-01-01
 cat: Seçim rehberi
 excerpt: Şişme botunuz için doğru elektrikli motoru seçerken bakmanız gereken dört şey: bot boyu, ayna yüksekliği, günlük kullanım süresi ve taşıma kolaylığı.
+answer: 2,5 metreden küçük, tek kişilik botta 500 W'lık eLite yeterlidir. 2,5–3,5 metrelik, iki-üç kişilik botlarda en dengeli seçim 1 kW sınıfı Spirit 1.0 Plus veya Spirit 1'dir. Bot 3,5 metreden büyükse, yük ağırsa ya da sık sık rüzgâra karşı gidiyorsanız 2 kW'lık Spirit 2'yi seçin. Siparişten önce ayna yüksekliğini ölçün.
 products: spirit-1-plus, spirit-1, spirit-2, elite
 ---
 Şişme bot, elektrikli dıştan takma motorların en doğal eşleştiği teknedir. Hafiftir, düşük hızda verimli gider ve çoğu zaman bir yata ya da arabaya taşınır. Benzinli motorun yakıt kokusu, bidon taşıma derdi ve her sezon karbüratör temizliği burada hiç yoktur. Yine de her şişme bota aynı motor uymaz. Doğru seçimi dört soruyla daraltabilirsiniz.
@@ -34,3 +36,9 @@ Spirit ailesinde motor ve batarya ayrı taşınır; tek parça olarak ağır bir
 - Büyük şişme bot, rüzgâr ve yük: **Spirit 2**
 
 Hâlâ emin değilseniz ana sayfadaki [motor seçiciyi](/#secici) deneyin ya da botunuzun ölçüleriyle [teklif isteyin](/teklif); uygun modeli ve şaft boyunu birlikte belirleyelim.
+
+## Kaynaklar
+
+- [ePropulsion – eLite ürün sayfası](https://www.epropulsion.com/products/electric-outboards/elite): ağırlık, batarya ve kelepçe
+- [ePropulsion – Spirit 1.0 Plus / Evo ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit-1): ayna yüksekliğine göre şaft önerisi, 1 kW ve 35 W testleri, yüzen batarya
+- [ePropulsion – Spirit 1 / 2 ürün sayfası](https://www.epropulsion.com/products/electric-outboards/spirit): Spirit 1 ve Spirit 2 güç, batarya ve şaft önerisi
