@@ -28,7 +28,11 @@ export default function FloatingButtons() {
         aria-label="Yukarı çık"
         tabIndex={top ? 0 : -1}
         aria-hidden={top ? undefined : true}
-        onClick={() => window.scrollTo({ top: 0, behavior: smooth() ? 'smooth' : 'auto' })}
+        onClick={(e) => {
+          // düğme 700 px'in altında gizlenir; odaktayken gizlenirse tarayıcı yumuşak kaydırmayı yarıda keser
+          e.currentTarget.blur();
+          window.scrollTo({ top: 0, behavior: smooth() ? 'smooth' : 'auto' });
+        }}
       >
         ↑
       </button>
